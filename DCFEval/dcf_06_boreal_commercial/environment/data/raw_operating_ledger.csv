@@ -1,0 +1,145 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Immunology Biologics,volume_price,Q1_2025,North_America,Immunology_No_Dir_Q1,Continuing,USD,0.7538,,272.2914
+OP-1002,Immunology Biologics,volume_price,Q1_2025,North_America,Immunology_No_Cha_Q1,Continuing,USD,0.4086,,124.1656
+OP-1003,Immunology Biologics,volume_price,Q1_2025,North_America,Immunology_No_OEM_Q1,Continuing,USD,0.3701,,127.3117
+OP-1004,Immunology Biologics,volume_price,Q1_2025,EMEA,Immunology_EM_Dir_Q1,Continuing,USD,0.4160,,133.9857
+OP-1005,Immunology Biologics,volume_price,Q1_2025,EMEA,Immunology_EM_Cha_Q1,Continuing,USD,0.4171,,138.1592
+OP-1006,Immunology Biologics,volume_price,Q1_2025,EMEA,Immunology_EM_OEM_Q1,Continuing,USD,0.4175,,141.2552
+OP-1007,Immunology Biologics,volume_price,Q1_2025,APAC,Immunology_AP_Dir_Q1,Continuing,USD,0.3161,,103.8607
+OP-1008,Immunology Biologics,volume_price,Q1_2025,APAC,Immunology_AP_Cha_Q1,Continuing,USD,0.5412,,197.9823
+OP-1009,Immunology Biologics,volume_price,Q1_2025,APAC,Immunology_AP_OEM_Q1,Continuing,USD,0.6708,,234.8252
+OP-1010,Immunology Biologics,volume_price,Q2_2025,North_America,Immunology_No_Dir_Q2,Continuing,USD,0.3698,,127.2575
+OP-1011,Immunology Biologics,volume_price,Q2_2025,North_America,Immunology_No_Cha_Q2,Continuing,USD,0.6787,,233.9042
+OP-1012,Immunology Biologics,volume_price,Q2_2025,North_America,Immunology_No_OEM_Q2,Continuing,USD,0.6105,,202.9698
+OP-1013,Immunology Biologics,volume_price,Q2_2025,EMEA,Immunology_EM_Dir_Q2,Continuing,USD,0.3280,,104.0210
+OP-1014,Immunology Biologics,volume_price,Q2_2025,EMEA,Immunology_EM_Cha_Q2,Continuing,USD,0.6495,,220.9773
+OP-1015,Immunology Biologics,volume_price,Q2_2025,EMEA,Immunology_EM_OEM_Q2,Continuing,USD,0.5441,,171.2100
+OP-1016,Immunology Biologics,volume_price,Q2_2025,APAC,Immunology_AP_Dir_Q2,Continuing,USD,0.7170,,239.1750
+OP-1017,Immunology Biologics,volume_price,Q2_2025,APAC,Immunology_AP_Cha_Q2,Continuing,USD,0.6716,,213.8845
+OP-1018,Immunology Biologics,volume_price,Q2_2025,APAC,Immunology_AP_OEM_Q2,Continuing,USD,0.5807,,209.7624
+OP-1019,Immunology Biologics,volume_price,Q3_2025,North_America,Immunology_No_Dir_Q3,Continuing,USD,0.6779,,205.8934
+OP-1020,Immunology Biologics,volume_price,Q3_2025,North_America,Immunology_No_Cha_Q3,Continuing,USD,0.5958,,217.8760
+OP-1021,Immunology Biologics,volume_price,Q3_2025,North_America,Immunology_No_OEM_Q3,Continuing,USD,0.3961,,121.9659
+OP-1022,Immunology Biologics,volume_price,Q3_2025,EMEA,Immunology_EM_Dir_Q3,Continuing,USD,0.3088,,107.5598
+OP-1023,Immunology Biologics,volume_price,Q3_2025,EMEA,Immunology_EM_Cha_Q3,Continuing,USD,0.4989,,179.5163
+OP-1024,Immunology Biologics,volume_price,Q3_2025,EMEA,Immunology_EM_OEM_Q3,Continuing,USD,0.2779,,88.8440
+OP-1025,Immunology Biologics,volume_price,Q3_2025,APAC,Immunology_AP_Dir_Q3,Continuing,USD,0.4355,,133.6261
+OP-1026,Immunology Biologics,volume_price,Q3_2025,APAC,Immunology_AP_Cha_Q3,Continuing,USD,0.4757,,158.7033
+OP-1027,Immunology Biologics,volume_price,Q3_2025,APAC,Immunology_AP_OEM_Q3,Continuing,USD,0.7622,,253.1038
+OP-1028,Immunology Biologics,volume_price,Q4_2025,North_America,Immunology_No_Dir_Q4,Continuing,USD,0.3685,,119.2263
+OP-1029,Immunology Biologics,volume_price,Q4_2025,North_America,Immunology_No_Cha_Q4,Continuing,USD,0.3705,,132.6783
+OP-1030,Immunology Biologics,volume_price,Q4_2025,North_America,Immunology_No_OEM_Q4,Continuing,USD,0.4834,,155.8455
+OP-1031,Immunology Biologics,volume_price,Q4_2025,EMEA,Immunology_EM_Dir_Q4,Continuing,USD,0.5727,,174.4076
+OP-1032,Immunology Biologics,volume_price,Q4_2025,EMEA,Immunology_EM_Cha_Q4,Continuing,USD,0.5023,,181.8289
+OP-1033,Immunology Biologics,volume_price,Q4_2025,EMEA,Immunology_EM_OEM_Q4,Continuing,USD,0.3695,,129.2019
+OP-1034,Immunology Biologics,volume_price,Q4_2025,APAC,Immunology_AP_Dir_Q4,Continuing,USD,0.2879,,97.0752
+OP-1035,Immunology Biologics,volume_price,Q4_2025,APAC,Immunology_AP_Cha_Q4,Continuing,USD,0.5925,,209.8431
+OP-1036,Immunology Biologics,volume_price,Q4_2025,APAC,Immunology_AP_OEM_Q4,Continuing,USD,0.5968,,207.4930
+OP-1037,Immunology Biologics,volume_price,Q1_2025,APAC,Divested_H_Q1,Divested_Hardware_Unit,USD,0.2705,,80.9558
+OP-1038,Immunology Biologics,volume_price,Q2_2025,North_America,Divested_H_Q2,Divested_Hardware_Unit,USD,0.2705,,80.9558
+OP-1039,Immunology Biologics,volume_price,Q3_2025,EMEA,Divested_H_Q3,Divested_Hardware_Unit,USD,0.2705,,80.9558
+OP-1040,Immunology Biologics,volume_price,Q1_2025,EMEA,Free_Pilot_Q1,Free_Pilot_Unbilled,USD,0.1924,,0.0000
+OP-1041,Immunology Biologics,volume_price,Q2_2025,APAC,Free_Pilot_Q2,Free_Pilot_Unbilled,USD,0.1924,,0.0000
+OP-1042,Immunology Biologics,volume_price,Q3_2025,EMEA,Free_Pilot_Q3,Free_Pilot_Unbilled,USD,0.1924,,0.0000
+OP-1043,Immunology Biologics,volume_price,Q1_2025,APAC,VOIDED_INV_Q1,VOIDED_INVOICE,USD,0.1683,,52.6213
+OP-1044,Immunology Biologics,volume_price,Q2_2025,EMEA,VOIDED_INV_Q2,VOIDED_INVOICE,USD,0.1683,,52.6213
+OP-1045,Immunology Biologics,volume_price,Q3_2025,EMEA,VOIDED_INV_Q3,VOIDED_INVOICE,USD,0.1683,,52.6213
+OP-1046,Immunology Biologics,volume_price,Q1_2025,APAC,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,USD,0.2164,,68.8125
+OP-1047,Immunology Biologics,volume_price,Q2_2025,EMEA,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,USD,0.2164,,68.8125
+OP-1048,Immunology Biologics,volume_price,Q3_2025,North_America,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,USD,0.2164,,68.8125
+OP-1049,Oncology Franchise,volume_price,Q1_2025,North_America,Oncology_No_Dir_Q1,Continuing,PLN,2.6761,,926.7924
+OP-1050,Oncology Franchise,volume_price,Q1_2025,North_America,Oncology_No_Cha_Q1,Continuing,PLN,1.9898,,759.1362
+OP-1051,Oncology Franchise,volume_price,Q1_2025,North_America,Oncology_No_OEM_Q1,Continuing,PLN,1.5696,,602.3589
+OP-1052,Oncology Franchise,volume_price,Q1_2025,EMEA,Oncology_EM_Dir_Q1,Continuing,PLN,2.0686,,697.6091
+OP-1053,Oncology Franchise,volume_price,Q1_2025,EMEA,Oncology_EM_Cha_Q1,Continuing,PLN,1.6674,,587.6368
+OP-1054,Oncology Franchise,volume_price,Q1_2025,EMEA,Oncology_EM_OEM_Q1,Continuing,PLN,0.9261,,352.2253
+OP-1055,Oncology Franchise,volume_price,Q1_2025,APAC,Oncology_AP_Dir_Q1,Continuing,PLN,2.7940,,985.0874
+OP-1056,Oncology Franchise,volume_price,Q1_2025,APAC,Oncology_AP_Cha_Q1,Continuing,PLN,2.4125,,958.3575
+OP-1057,Oncology Franchise,volume_price,Q1_2025,APAC,Oncology_AP_OEM_Q1,Continuing,PLN,1.8911,,641.9610
+OP-1058,Oncology Franchise,volume_price,Q2_2025,North_America,Oncology_No_Dir_Q2,Continuing,PLN,2.4358,,880.9306
+OP-1059,Oncology Franchise,volume_price,Q2_2025,North_America,Oncology_No_Cha_Q2,Continuing,PLN,2.8399,,1147.2676
+OP-1060,Oncology Franchise,volume_price,Q2_2025,North_America,Oncology_No_OEM_Q2,Continuing,PLN,2.6552,,926.8288
+OP-1061,Oncology Franchise,volume_price,Q2_2025,EMEA,Oncology_EM_Dir_Q2,Continuing,PLN,2.7264,,1021.0267
+OP-1062,Oncology Franchise,volume_price,Q2_2025,EMEA,Oncology_EM_Cha_Q2,Continuing,PLN,1.7266,,630.1150
+OP-1063,Oncology Franchise,volume_price,Q2_2025,EMEA,Oncology_EM_OEM_Q2,Continuing,PLN,0.9024,,328.1135
+OP-1064,Oncology Franchise,volume_price,Q2_2025,APAC,Oncology_AP_Dir_Q2,Continuing,PLN,0.9403,,336.5325
+OP-1065,Oncology Franchise,volume_price,Q2_2025,APAC,Oncology_AP_Cha_Q2,Continuing,PLN,0.9949,,334.2921
+OP-1066,Oncology Franchise,volume_price,Q2_2025,APAC,Oncology_AP_OEM_Q2,Continuing,PLN,2.5423,,858.5906
+OP-1067,Oncology Franchise,volume_price,Q3_2025,North_America,Oncology_No_Dir_Q3,Continuing,PLN,2.6661,,920.9975
+OP-1068,Oncology Franchise,volume_price,Q3_2025,North_America,Oncology_No_Cha_Q3,Continuing,PLN,2.1389,,843.3125
+OP-1069,Oncology Franchise,volume_price,Q3_2025,North_America,Oncology_No_OEM_Q3,Continuing,PLN,2.0274,,767.7211
+OP-1070,Oncology Franchise,volume_price,Q3_2025,EMEA,Oncology_EM_Dir_Q3,Continuing,PLN,1.9214,,710.8515
+OP-1071,Oncology Franchise,volume_price,Q3_2025,EMEA,Oncology_EM_Cha_Q3,Continuing,PLN,1.2912,,470.8976
+OP-1072,Oncology Franchise,volume_price,Q3_2025,EMEA,Oncology_EM_OEM_Q3,Continuing,PLN,2.0382,,791.6647
+OP-1073,Oncology Franchise,volume_price,Q3_2025,APAC,Oncology_AP_Dir_Q3,Continuing,PLN,1.1124,,384.5233
+OP-1074,Oncology Franchise,volume_price,Q3_2025,APAC,Oncology_AP_Cha_Q3,Continuing,PLN,2.7518,,1096.8490
+OP-1075,Oncology Franchise,volume_price,Q3_2025,APAC,Oncology_AP_OEM_Q3,Continuing,PLN,1.0849,,427.0787
+OP-1076,Oncology Franchise,volume_price,Q4_2025,North_America,Oncology_No_Dir_Q4,Continuing,PLN,2.4127,,806.5700
+OP-1077,Oncology Franchise,volume_price,Q4_2025,North_America,Oncology_No_Cha_Q4,Continuing,PLN,2.1808,,831.5801
+OP-1078,Oncology Franchise,volume_price,Q4_2025,North_America,Oncology_No_OEM_Q4,Continuing,PLN,2.2247,,823.5332
+OP-1079,Oncology Franchise,volume_price,Q4_2025,EMEA,Oncology_EM_Dir_Q4,Continuing,PLN,2.7794,,937.7754
+OP-1080,Oncology Franchise,volume_price,Q4_2025,EMEA,Oncology_EM_Cha_Q4,Continuing,PLN,2.6947,,942.8283
+OP-1081,Oncology Franchise,volume_price,Q4_2025,EMEA,Oncology_EM_OEM_Q4,Continuing,PLN,1.2275,,440.0568
+OP-1082,Oncology Franchise,volume_price,Q4_2025,APAC,Oncology_AP_Dir_Q4,Continuing,PLN,1.3568,,485.8936
+OP-1083,Oncology Franchise,volume_price,Q4_2025,APAC,Oncology_AP_Cha_Q4,Continuing,PLN,2.5621,,1041.9140
+OP-1084,Oncology Franchise,volume_price,Q4_2025,APAC,Oncology_AP_OEM_Q4,Continuing,PLN,1.6730,,608.2413
+OP-1085,Oncology Franchise,volume_price,Q1_2025,EMEA,Divested_H_Q1,Divested_Hardware_Unit,PLN,1.0785,,350.7620
+OP-1086,Oncology Franchise,volume_price,Q2_2025,EMEA,Divested_H_Q2,Divested_Hardware_Unit,PLN,1.0785,,350.7620
+OP-1087,Oncology Franchise,volume_price,Q3_2025,EMEA,Divested_H_Q3,Divested_Hardware_Unit,PLN,1.0785,,350.7620
+OP-1088,Oncology Franchise,volume_price,Q1_2025,APAC,Free_Pilot_Q1,Free_Pilot_Unbilled,PLN,0.7670,,0.0000
+OP-1089,Oncology Franchise,volume_price,Q2_2025,EMEA,Free_Pilot_Q2,Free_Pilot_Unbilled,PLN,0.7670,,0.0000
+OP-1090,Oncology Franchise,volume_price,Q3_2025,APAC,Free_Pilot_Q3,Free_Pilot_Unbilled,PLN,0.7670,,0.0000
+OP-1091,Oncology Franchise,volume_price,Q1_2025,APAC,VOIDED_INV_Q1,VOIDED_INVOICE,PLN,0.6711,,227.9953
+OP-1092,Oncology Franchise,volume_price,Q2_2025,APAC,VOIDED_INV_Q2,VOIDED_INVOICE,PLN,0.6711,,227.9953
+OP-1093,Oncology Franchise,volume_price,Q3_2025,APAC,VOIDED_INV_Q3,VOIDED_INVOICE,PLN,0.6711,,227.9953
+OP-1094,Oncology Franchise,volume_price,Q1_2025,EMEA,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,PLN,0.8628,,298.1477
+OP-1095,Oncology Franchise,volume_price,Q2_2025,North_America,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,PLN,0.8628,,298.1477
+OP-1096,Oncology Franchise,volume_price,Q3_2025,APAC,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,PLN,0.8628,,298.1477
+OP-1097,Rare Disease Therapies,volume_price,Q1_2025,North_America,Rare_No_Dir_Q1,Continuing,EUR,0.5481,,219.9082
+OP-1098,Rare Disease Therapies,volume_price,Q1_2025,North_America,Rare_No_Cha_Q1,Continuing,EUR,0.2282,,87.8722
+OP-1099,Rare Disease Therapies,volume_price,Q1_2025,North_America,Rare_No_OEM_Q1,Continuing,EUR,0.4863,,203.1547
+OP-1100,Rare Disease Therapies,volume_price,Q1_2025,EMEA,Rare_EM_Dir_Q1,Continuing,EUR,0.5691,,232.6865
+OP-1101,Rare Disease Therapies,volume_price,Q1_2025,EMEA,Rare_EM_Cha_Q1,Continuing,EUR,0.6112,,236.7652
+OP-1102,Rare Disease Therapies,volume_price,Q1_2025,EMEA,Rare_EM_OEM_Q1,Continuing,EUR,0.2259,,91.7948
+OP-1103,Rare Disease Therapies,volume_price,Q1_2025,APAC,Rare_AP_Dir_Q1,Continuing,EUR,0.3619,,147.2436
+OP-1104,Rare Disease Therapies,volume_price,Q1_2025,APAC,Rare_AP_Cha_Q1,Continuing,EUR,0.5239,,218.7326
+OP-1105,Rare Disease Therapies,volume_price,Q1_2025,APAC,Rare_AP_OEM_Q1,Continuing,EUR,0.4348,,164.7996
+OP-1106,Rare Disease Therapies,volume_price,Q2_2025,North_America,Rare_No_Dir_Q2,Continuing,EUR,0.5048,,209.1048
+OP-1107,Rare Disease Therapies,volume_price,Q2_2025,North_America,Rare_No_Cha_Q2,Continuing,EUR,0.6308,,262.3785
+OP-1108,Rare Disease Therapies,volume_price,Q2_2025,North_America,Rare_No_OEM_Q2,Continuing,EUR,0.3233,,119.2819
+OP-1109,Rare Disease Therapies,volume_price,Q2_2025,EMEA,Rare_EM_Dir_Q2,Continuing,EUR,0.5810,,236.1751
+OP-1110,Rare Disease Therapies,volume_price,Q2_2025,EMEA,Rare_EM_Cha_Q2,Continuing,EUR,0.4993,,186.7597
+OP-1111,Rare Disease Therapies,volume_price,Q2_2025,EMEA,Rare_EM_OEM_Q2,Continuing,EUR,0.6364,,262.9361
+OP-1112,Rare Disease Therapies,volume_price,Q2_2025,APAC,Rare_AP_Dir_Q2,Continuing,EUR,0.5651,,229.9629
+OP-1113,Rare Disease Therapies,volume_price,Q2_2025,APAC,Rare_AP_Cha_Q2,Continuing,EUR,0.2181,,90.8594
+OP-1114,Rare Disease Therapies,volume_price,Q2_2025,APAC,Rare_AP_OEM_Q2,Continuing,EUR,0.3869,,146.6946
+OP-1115,Rare Disease Therapies,volume_price,Q3_2025,North_America,Rare_No_Dir_Q3,Continuing,EUR,0.6488,,250.6319
+OP-1116,Rare Disease Therapies,volume_price,Q3_2025,North_America,Rare_No_Cha_Q3,Continuing,EUR,0.6128,,224.5527
+OP-1117,Rare Disease Therapies,volume_price,Q3_2025,North_America,Rare_No_OEM_Q3,Continuing,EUR,0.3016,,126.5721
+OP-1118,Rare Disease Therapies,volume_price,Q3_2025,EMEA,Rare_EM_Dir_Q3,Continuing,EUR,0.6432,,259.7509
+OP-1119,Rare Disease Therapies,volume_price,Q3_2025,EMEA,Rare_EM_Cha_Q3,Continuing,EUR,0.3971,,170.9402
+OP-1120,Rare Disease Therapies,volume_price,Q3_2025,EMEA,Rare_EM_OEM_Q3,Continuing,EUR,0.4398,,172.4684
+OP-1121,Rare Disease Therapies,volume_price,Q3_2025,APAC,Rare_AP_Dir_Q3,Continuing,EUR,0.3945,,167.2613
+OP-1122,Rare Disease Therapies,volume_price,Q3_2025,APAC,Rare_AP_Cha_Q3,Continuing,EUR,0.2776,,108.0850
+OP-1123,Rare Disease Therapies,volume_price,Q3_2025,APAC,Rare_AP_OEM_Q3,Continuing,EUR,0.2233,,95.5626
+OP-1124,Rare Disease Therapies,volume_price,Q4_2025,North_America,Rare_No_Dir_Q4,Continuing,EUR,0.5537,,224.6084
+OP-1125,Rare Disease Therapies,volume_price,Q4_2025,North_America,Rare_No_Cha_Q4,Continuing,EUR,0.3565,,141.8479
+OP-1126,Rare Disease Therapies,volume_price,Q4_2025,North_America,Rare_No_OEM_Q4,Continuing,EUR,0.6649,,247.5231
+OP-1127,Rare Disease Therapies,volume_price,Q4_2025,EMEA,Rare_EM_Dir_Q4,Continuing,EUR,0.3659,,160.9391
+OP-1128,Rare Disease Therapies,volume_price,Q4_2025,EMEA,Rare_EM_Cha_Q4,Continuing,EUR,0.4734,,186.3416
+OP-1129,Rare Disease Therapies,volume_price,Q4_2025,EMEA,Rare_EM_OEM_Q4,Continuing,EUR,0.3491,,129.9352
+OP-1130,Rare Disease Therapies,volume_price,Q4_2025,APAC,Rare_AP_Dir_Q4,Continuing,EUR,0.5208,,194.6137
+OP-1131,Rare Disease Therapies,volume_price,Q4_2025,APAC,Rare_AP_Cha_Q4,Continuing,EUR,0.6561,,272.5820
+OP-1132,Rare Disease Therapies,volume_price,Q4_2025,APAC,Rare_AP_OEM_Q4,Continuing,EUR,0.3118,,136.3449
+OP-1133,Rare Disease Therapies,volume_price,Q1_2025,APAC,Divested_H_Q1,Divested_Hardware_Unit,EUR,0.2479,,88.2356
+OP-1134,Rare Disease Therapies,volume_price,Q2_2025,EMEA,Divested_H_Q2,Divested_Hardware_Unit,EUR,0.2479,,88.2356
+OP-1135,Rare Disease Therapies,volume_price,Q3_2025,APAC,Divested_H_Q3,Divested_Hardware_Unit,EUR,0.2479,,88.2356
+OP-1136,Rare Disease Therapies,volume_price,Q1_2025,North_America,Free_Pilot_Q1,Free_Pilot_Unbilled,EUR,0.1763,,0.0000
+OP-1137,Rare Disease Therapies,volume_price,Q2_2025,EMEA,Free_Pilot_Q2,Free_Pilot_Unbilled,EUR,0.1763,,0.0000
+OP-1138,Rare Disease Therapies,volume_price,Q3_2025,North_America,Free_Pilot_Q3,Free_Pilot_Unbilled,EUR,0.1763,,0.0000
+OP-1139,Rare Disease Therapies,volume_price,Q1_2025,EMEA,VOIDED_INV_Q1,VOIDED_INVOICE,EUR,0.1542,,57.3532
+OP-1140,Rare Disease Therapies,volume_price,Q2_2025,North_America,VOIDED_INV_Q2,VOIDED_INVOICE,EUR,0.1542,,57.3532
+OP-1141,Rare Disease Therapies,volume_price,Q3_2025,EMEA,VOIDED_INV_Q3,VOIDED_INVOICE,EUR,0.1542,,57.3532
+OP-1142,Rare Disease Therapies,volume_price,Q1_2025,APAC,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,EUR,0.1983,,75.0003
+OP-1143,Rare Disease Therapies,volume_price,Q2_2025,EMEA,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,EUR,0.1983,,75.0003
+OP-1144,Rare Disease Therapies,volume_price,Q3_2025,APAC,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,EUR,0.1983,,75.0003

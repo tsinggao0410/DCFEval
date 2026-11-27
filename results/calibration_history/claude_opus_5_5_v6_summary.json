@@ -1,0 +1,542 @@
+{
+  "job": "jobs/claude_opus_5_5_v6",
+  "mean_reward": 0.6545333333333333,
+  "trials": [
+    {
+      "trial": "dcf_01_helios_industrial__2miwH96",
+      "trial_dir": "jobs/claude_opus_5_5_v6/dcf_01_helios_industrial/dcf_01_helios_industrial__2miwH96",
+      "task": "dcfeval/dcf_01_helios_industrial",
+      "reward": 1.0,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 1.0,
+      "l2a": 1.0,
+      "l2b": 1.0,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "25/25",
+        "forecast_tax_nol": "15/15",
+        "forecast_nwc_capex_ufcf": "20/20",
+        "forecast_discounting": "20/20",
+        "proforma_bridge": "6/6",
+        "sensitivity_5x5": "35/35",
+        "three_stmt_is_cfs": "65/65",
+        "three_stmt_bs": "70/70"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2416,
+          "gt": 0.2416,
+          "rel_err": 1.1488234940243757e-16
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0851515383692906,
+          "gt": 0.085152,
+          "rel_err": 3.259550695990574e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 27304.1790772552,
+          "gt": 27304.182939,
+          "rel_err": 1.4143224669934845e-07
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 156488.739045461,
+          "gt": 156488.766387,
+          "rel_err": 1.747213041506174e-07
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 106146.025345749,
+          "gt": 106146.043892,
+          "rel_err": 1.747213074927316e-07
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 133450.204423004,
+          "gt": 133450.226831,
+          "rel_err": 1.6791030066819674e-07
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 12.383516187701,
+          "gt": 12.383516,
+          "rel_err": 8.452954925563956e-09
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 103979.495573004,
+          "gt": 103979.517981,
+          "rel_err": 2.1550078478046339e-07
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 385.286447580559,
+          "gt": 385.286457,
+          "rel_err": 2.3872853241686092e-08
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 269.87581895484,
+          "gt": 269.875871,
+          "rel_err": 1.9162793236445648e-07
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 269.87581895484,
+          "gt": 269.875871,
+          "rel_err": 1.9162793236445648e-07
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 27304.1790772552,
+          "gt": 27304.182939,
+          "rel_err": 1.4143224669934845e-07
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 152021.405082557,
+          "gt": 152021.432929,
+          "rel_err": 1.8317425757036414e-07
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 103115.840893202,
+          "gt": 103115.859781,
+          "rel_err": 1.8317425521544788e-07
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 130420.019970457,
+          "gt": 130420.04272,
+          "rel_err": 1.744353281847465e-07
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0281560759481758,
+          "gt": 0.028156,
+          "rel_err": 1.621232710185926e-08
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 100949.311120457,
+          "gt": 100949.33387,
+          "rel_err": 2.2535921829424032e-07
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 384.009529008631,
+          "gt": 384.009539,
+          "rel_err": 2.5629105978129432e-08
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 262.882307585101,
+          "gt": 262.88236,
+          "rel_err": 1.9973012045223048e-07
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 262.882307585101,
+          "gt": 262.88236,
+          "rel_err": 1.9973012045223048e-07
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 11086.105452,
+              "expected_delta": 11086.107389
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 8571.557846,
+              "expected_delta": 8571.559417
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.007787,
+              "expected_delta": 0.007787
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -16628.679403,
+              "expected_delta": -16628.682302
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 1074.238545,
+              "expected_delta": 1074.238545
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    },
+    {
+      "trial": "dcf_04_meridian_specialty__iJjAU5K",
+      "trial_dir": "jobs/claude_opus_5_5_v6/dcf_04_meridian_specialty/dcf_04_meridian_specialty__iJjAU5K",
+      "task": "dcfeval/dcf_04_meridian_specialty",
+      "reward": 0.0,
+      "l0": false,
+      "l1": 0.0,
+      "l2": 0.0,
+      "l2a": 0.0,
+      "l2b": 0.0,
+      "l3_err": 0.0,
+      "l3_fml": 0.0,
+      "l3_bs": 0.0,
+      "l4": 0.0,
+      "failure_reason": "Output file missing or empty: /workspace/output.xlsx",
+      "error_cells": [],
+      "l2_summary": {},
+      "l1_checks": {},
+      "l3_bs_imbalances": [],
+      "l4_checks": {},
+      "exception": {
+        "exception_type": "UnknownApiError",
+        "exception_message": "Command failed (exit 1): export PATH=\"$HOME/.local/bin:$PATH\"; claude_code_instruction_a835b16f41fb42b892fd1fc2bc93c019=\"$CLAUDE_CODE_INSTRUCTION_A835B16F41FB42B892FD1FC2BC93C019\"; unset CLAUDE_CODE_INSTRUCTION_A835B16F41FB42B892FD1FC2BC93C019; printf \"%s\" \"$claude_code_instruction_a835b16f41fb42b892fd1fc2bc93c019\" | claude --verbose --output-format=stream-json --max-turns 45 --disallowedTools WebSearch,WebFetch --permission-mode=bypassPermissions --print 2>&1 | tee /logs/agent/claude-code.txt\nstdout: {\"duration_api_ms\":34494,\"stop_reason\":\"stop_sequence\",\"session_id\":\"4301df24-ab79-4fb5-ab17-77bf7768a51b\",\"total_cost_usd\":0.7781688,\"usage\":{\"input_tokens\":16,\"cache_creation_input_tokens\":66881,\"cache_read_input_tokens\":290984,\"output_tokens\":1751 ... [1216 chars truncated] ... atus\":null,\"api_error\":\"connection_failed\",\"result\":\"API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.\",\"type\":\"result\",\"duration_ms\":1029153,\"uuid\":\"6a12e708-c5d2-4b5c-aa34-787fb6853298\",\"queued_turn_count\":0,\"result_index\":0,\"model_usage_since_last_result\":{\"claude-opus-5-5\":{\"inputTokens\":16,\"outputTokens\":9243,\"cacheReadInputTokens\":290984,\"cacheCreationInputTokens\":66881,\"webSearchRequests\":0,\"costUSD\":0.7781688,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":95,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":66881,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}}}\nstderr: None",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 202, in wrapper\n    return await fn(self, instruction, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/claude_code.py\", line 2192, in run\n    await self.exec_as_agent(\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 1126, in exec_as_agent\n    return await self._exec(\n           ^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 1093, in _exec\n    raise self._classify_exec_error(command, result)\nharbor.agents.installed.base.UnknownApiError: Command failed (exit 1): export PATH=\"$HOME/.local/bin:$PATH\"; claude_code_instruction_a835b16f41fb42b892fd1fc2bc93c019=\"$CLAUDE_CODE_INSTRUCTION_A835B16F41FB42B892FD1FC2BC93C019\"; unset CLAUDE_CODE_INSTRUCTION_A835B16F41FB42B892FD1FC2BC93C019; printf \"%s\" \"$claude_code_instruction_a835b16f41fb42b892fd1fc2bc93c019\" | claude --verbose --output-format=stream-json --max-turns 45 --disallowedTools WebSearch,WebFetch --permission-mode=bypassPermissions --print 2>&1 | tee /logs/agent/claude-code.txt\nstdout: {\"duration_api_ms\":34494,\"stop_reason\":\"stop_sequence\",\"session_id\":\"4301df24-ab79-4fb5-ab17-77bf7768a51b\",\"total_cost_usd\":0.7781688,\"usage\":{\"input_tokens\":16,\"cache_creation_input_tokens\":66881,\"cache_read_input_tokens\":290984,\"output_tokens\":1751 ... [1216 chars truncated] ... atus\":null,\"api_error\":\"connection_failed\",\"result\":\"API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.\",\"type\":\"result\",\"duration_ms\":1029153,\"uuid\":\"6a12e708-c5d2-4b5c-aa34-787fb6853298\",\"queued_turn_count\":0,\"result_index\":0,\"model_usage_since_last_result\":{\"claude-opus-5-5\":{\"inputTokens\":16,\"outputTokens\":9243,\"cacheReadInputTokens\":290984,\"cacheCreationInputTokens\":66881,\"webSearchRequests\":0,\"costUSD\":0.7781688,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":95,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":66881,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}}}\nstderr: None\n",
+        "occurred_at": "2026-11-26T16:41:53.061572Z",
+        "policy": {
+          "should_retry": true,
+          "should_grade": true,
+          "has_valid_reward": false
+        }
+      }
+    },
+    {
+      "trial": "dcf_09_stratos_rail__jU3habj",
+      "trial_dir": "jobs/claude_opus_5_5_v6/dcf_09_stratos_rail/dcf_09_stratos_rail__jU3habj",
+      "task": "dcfeval/dcf_09_stratos_rail",
+      "reward": 0.9636,
+      "l0": true,
+      "l1": 0.909091,
+      "l2": 1.0,
+      "l2a": 1.0,
+      "l2b": 1.0,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "35/35",
+        "forecast_tax_nol": "21/21",
+        "forecast_nwc_capex_ufcf": "28/28",
+        "forecast_discounting": "28/28",
+        "proforma_bridge": "6/6",
+        "sensitivity_5x5": "35/35",
+        "three_stmt_is_cfs": "91/91",
+        "three_stmt_bs": "98/98"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2495,
+          "gt": 0.2495,
+          "rel_err": 0.0
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0896638170907322,
+          "gt": 0.089664,
+          "rel_err": 6.645561510338354e-11
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 62487.7595301618,
+          "gt": 62487.762912,
+          "rel_err": 5.411964297069857e-08
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 212354.445115184,
+          "gt": 212354.456999,
+          "rel_err": 5.596173413973252e-08
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 125429.211266297,
+          "gt": 125429.218279,
+          "rel_err": 5.5908535153835565e-08
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 187916.970796459,
+          "gt": 187916.981191,
+          "rel_err": 5.531367640780063e-08
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 8.38848485996193,
+          "gt": 8.388485,
+          "rel_err": 1.3155828148392198e-09
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": false,
+          "pred": 3922.32793841291,
+          "gt": 4063.833769,
+          "rel_err": 0.03482077247259855
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 159104.865408046,
+          "gt": 158963.369971,
+          "rel_err": 0.0008901134689038712
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 899.900234881141,
+          "gt": 899.87731,
+          "rel_err": 2.5475344703561623e-05
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 176.802782398496,
+          "gt": 176.650048,
+          "rel_err": 0.0008646160978060408
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 198.019116286316,
+          "gt": 197.848054,
+          "rel_err": 0.0008646160978084542
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 62487.7595301618,
+          "gt": 62487.762912,
+          "rel_err": 5.411964297069857e-08
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 216949.499822473,
+          "gt": 216949.511678,
+          "rel_err": 5.464615091331356e-08
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 122757.977088525,
+          "gt": 122757.98379,
+          "rel_err": 5.4590213231509615e-08
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 185245.736618686,
+          "gt": 185245.746702,
+          "rel_err": 5.443148309568107e-08
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0152126008253293,
+          "gt": 0.015213,
+          "rel_err": 1.6554485599608604e-08
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": false,
+          "pred": 3922.32793841291,
+          "gt": 4063.833769,
+          "rel_err": 0.03482077247259855
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 156433.631230273,
+          "gt": 156292.135482,
+          "rel_err": 0.0009053286489140866
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 899.460654093314,
+          "gt": 899.436963,
+          "rel_err": 2.6340383841181643e-05
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 173.919371034594,
+          "gt": 173.766636,
+          "rel_err": 0.0008789651127990161
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 194.789695558745,
+          "gt": 194.618633,
+          "rel_err": 0.000878965112797433
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 6132.887424,
+              "expected_delta": 6132.887766
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 14324.151352,
+              "expected_delta": 14324.152134
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.008381,
+              "expected_delta": 0.008381
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -20113.208319,
+              "expected_delta": -20113.209443
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 2258.653388,
+              "expected_delta": 2258.653391
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    }
+  ]
+}

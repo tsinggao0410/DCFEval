@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+KRO1,Krona Digital Group,2023-12-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+HAL4,Halcyon Digital Group,2024-06-18,1-for-2 Reverse Stock Split,0.5,Board-approved 1-for-2 reverse stock split (2 old shares consolidated into 1 new share) effective 2024-06-18; historical prices prior to effective date are unadjusted.
+ORI3,Orion Digital Group,2024-06-18,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+OMN2,Omni Digital Group,2024-10-22,3-for-1 Forward Stock Split,3,Board-approved 3-for-1 forward stock split effective 2024-10-22; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+APE6,Apex Digital Group,2024-10-29,20% Common Stock Dividend,1.2,Board-declared 20% stock dividend (0.20 new shares issued per share held) effective 2024-10-29; historical prices prior to effective date are unadjusted.
+VEC5,Vector Digital Group,2024-12-31,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+TIT7,Titan Digital Group,2025-07-15,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

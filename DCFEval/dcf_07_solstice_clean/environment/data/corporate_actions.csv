@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+ORI1,Orion Clean Group,2024-03-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+NOV2,Nova Clean Group,2024-08-20,3-for-1 Forward Stock Split,3,Board-approved 3-for-1 forward stock split effective 2024-08-20; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+OMN3,Omni Clean Group,2024-09-17,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+VER5,Vertex Clean Group,2025-04-01,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+VEK4,Vektor Clean Group,2025-06-17,1-for-2 Reverse Stock Split,0.5,Board-approved 1-for-2 reverse stock split (2 old shares consolidated into 1 new share) effective 2025-06-17; historical prices prior to effective date are unadjusted.
+VEC6,Vector Clean Group,2025-09-23,20% Common Stock Dividend,1.2,Board-declared 20% stock dividend (0.20 new shares issued per share held) effective 2025-09-23; historical prices prior to effective date are unadjusted.
+APE7,Apex Clean Group,2025-10-14,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

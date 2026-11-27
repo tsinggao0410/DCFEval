@@ -1,0 +1,63 @@
+GL_Code,Account_Name,Currency_Unit,FY2022A,FY2023A,FY2024A,FY2025A
+4010,Product & Hardware Sales - Continuing,USD Millions,37515.43,37621.64,33920.42,33985.60
+4020,Subscription & Lifecycle Services Revenue - Continuing,USD Millions,20767.47,20826.26,18777.37,18813.46
+4030,Maintenance & Ancillary Revenue - Continuing,USD Millions,8708.94,8733.60,7874.38,7889.52
+4910,Discontinued Operations Revenue (Divested Hardware Unit),USD Millions,0.00,0.00,5363.44,5635.36
+5010,Direct Materials & Components COGS (ex-D&A),USD Millions,20430.31,20112.46,18730.90,18708.29
+5020,Direct Manufacturing & Fulfillment Labor COGS (ex-D&A),USD Millions,10971.83,10801.14,10059.19,10047.05
+5030,Factory & Cloud Hosting Overhead COGS (ex-D&A),USD Millions,6431.76,6331.70,5896.76,5889.65
+5910,Discontinued Operations COGS (ex-D&A),USD Millions,0.00,0.00,3217.92,3576.65
+6110,R&D Engineering Payroll & Benefits (ex-D&A),USD Millions,777.23,716.10,573.37,527.49
+6120,R&D Stock-Based Compensation,USD Millions,207.26,190.96,152.90,140.66
+6130,"R&D Prototyping, Lab & Cloud Compute",USD Millions,310.89,286.44,229.34,211.00
+6185,One-Time Acquired IPR&D Write-Off & Lab Closure,USD Millions,0.00,0.00,0.00,822.20
+6190,Discontinued Operations R&D Expense,USD Millions,0.00,0.00,268.17,281.77
+6210,Sales Force Salaries & Commissions (ex-D&A),USD Millions,2259.09,2190.55,2128.73,1981.73
+6220,S&M Stock-Based Compensation,USD Millions,575.04,557.59,541.86,504.44
+6230,Commercial Marketing & Trade Shows,USD Millions,1273.30,1234.67,1199.82,1116.97
+6285,One-Time Distributor Contract Termination Fee,USD Millions,0.00,0.00,0.00,916.78
+6290,Discontinued Operations S&M Expense,USD Millions,0.00,0.00,482.71,507.18
+6310,Corporate G&A Salaries & Executive Comp (ex-D&A),USD Millions,2963.84,2730.72,2186.44,2011.49
+6320,G&A Stock-Based Compensation,USD Millions,1025.94,945.25,756.85,696.28
+6330,"Audit, Legal, IT & Corporate Facilities",USD Millions,1709.91,1575.42,1261.41,1160.48
+6385,One-Time Antitrust Settlement & M&A Advisory Fees,USD Millions,0.00,0.00,705.75,1036.33
+6390,Discontinued Operations G&A Expense,USD Millions,0.00,0.00,321.81,338.12
+6510,"Depreciation Expense - Property, Plant & Equipment",USD Millions,1567.61,1572.04,1417.39,1420.11
+6520,Amortization Expense - Finite-Lived Intangibles,USD Millions,442.15,443.40,399.78,400.55
+7910,Cash Capital Expenditures (Supplemental CFS Memo),USD Millions,2009.76,2015.44,1817.17,1820.66
+1011,Operating Bank Cash (Unrestricted),USD Millions,8548.16,8572.36,7729.01,9151.84
+1012,Treasury Money Market Equivalents (Unrestricted),USD Millions,6190.04,6207.57,5596.87,6627.19
+1020,Restricted Cash (Customs & Customer Escrow),USD Millions,2760.91,1841.73,2470.38,1607.60
+1030,Short-Term Marketable Investments (91d-12m),USD Millions,2322.49,2459.11,2595.72,2732.34
+1110,Trade Accounts Receivable - Gross,USD Millions,5592.47,5993.19,6385.78,8029.27
+1120,Allowance for Doubtful Accounts (Contra-Asset),USD Millions,-189.12,-202.67,-215.94,-271.52
+1210,Inventory - Raw Materials,USD Millions,3759.66,3343.85,3330.51,3335.85
+1220,Inventory - Work in Process,USD Millions,2653.88,2360.36,2350.95,2354.71
+1230,Inventory - Finished Goods,USD Millions,4644.29,4130.64,4114.15,4120.75
+1310,Prepaid Operating Expenses,USD Millions,1574.89,1503.52,1625.97,1738.70
+1320,Other Current Operating Assets,USD Millions,965.25,921.51,996.57,1065.65
+1510,"Property, Plant & Equipment - Gross",USD Millions,22509.26,22572.98,20352.24,20391.37
+1520,Accumulated Depreciation - PP&E (Contra-Asset),USD Millions,-9110.89,-9136.68,-8237.81,-8253.65
+1610,Finite-Lived Intangibles - Acquired Customer Relationships (Net),USD Millions,3317.84,2990.73,2663.62,2336.51
+1620,Finite-Lived Intangibles - Developed Core Technology (Net),USD Millions,2485.20,2294.03,2102.86,1911.69
+1650,Goodwill,USD Millions,25196.59,25196.59,25196.59,25196.59
+1710,Equity-Method Investments in Unconsolidated Associates (Book Cost),USD Millions,5189.02,5189.02,5189.02,5189.02
+1810,Deferred Tax Assets (NOL + Sec 174 + ASC 460 Warranty),USD Millions,7013.16,6656.56,6299.96,5943.36
+2010,Trade Accounts Payable,USD Millions,3743.50,3729.11,4550.53,4708.80
+2020,Accrued Compensation & Payroll Liabilities,USD Millions,2404.73,2308.05,2607.63,4248.20
+2030,Other Accrued Operating Liabilities,USD Millions,1889.43,1813.46,2048.85,3337.87
+2040,Deferred Revenue (Current),USD Millions,0.00,0.00,0.00,9734.09
+2080,Product Warranty Liability Reserve (ASC 460),USD Millions,1672.00,1748.00,1824.00,1900.00
+2100,Senior Revolving Credit Facility Drawn,USD Millions,0.00,0.00,0.00,0.00
+2210,Senior Secured Term Loan B - Principal Face Value,USD Millions,7210.00,7230.40,6519.08,14783.74
+2220,Senior Unsecured Notes - Principal Face Value,USD Millions,5665.00,5681.03,5122.14,11615.79
+2230,Convertible Senior Notes (Net Share Settled) - Principal Face Value,USD Millions,4291.66,4303.82,3880.41,8799.84
+2290,Unamortized Debt Issuance Costs & OID (Contra-Liability),USD Millions,-418.70,-419.88,-378.58,-993.14
+2310,Finance Lease Liabilities (ASC 842 PV),USD Millions,3198.75,3198.75,3198.75,3198.75
+2410,Unfunded Defined Benefit Pension Liability (Pre-Tax),USD Millions,1901.71,1901.71,1901.71,1901.71
+2450,Deferred Tax Liabilities (PP&E Book-Tax Timing Diff),USD Millions,695.81,719.00,742.20,773.12
+3010,Common Stock (Par Value),USD Millions,16.72,16.72,16.72,16.72
+3020,Additional Paid-In Capital (APIC),USD Millions,9491.27,9808.20,10125.13,10547.71
+3100,Retained Earnings,USD Millions,47939.24,45134.05,42665.90,12912.09
+3200,Preferred Stock (Liquidation Preference),USD Millions,3482.47,3482.47,3482.47,3482.47
+3300,Non-Controlling Interest (Historical Book Carrying Value),USD Millions,2239.51,2239.51,2239.51,2239.51

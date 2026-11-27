@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+APE1,Apex Enterprise Group,2023-12-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+VEC4,Vector Enterprise Group,2024-06-11,1-for-4 Reverse Stock Split,0.25,Board-approved 1-for-4 reverse stock split (4 old shares consolidated into 1 new share) effective 2024-06-11; historical prices prior to effective date are unadjusted.
+ATL3,Atlas Enterprise Group,2024-06-18,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+PRI6,Prism Enterprise Group,2024-12-10,20% Common Stock Dividend,1.2,Board-declared 20% stock dividend (0.20 new shares issued per share held) effective 2024-12-10; historical prices prior to effective date are unadjusted.
+SOL5,Solis Enterprise Group,2024-12-31,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+VER2,Vertex Enterprise Group,2025-06-24,3-for-1 Forward Stock Split,3,Board-approved 3-for-1 forward stock split effective 2025-06-24; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+TIT7,Titan Enterprise Group,2025-07-15,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

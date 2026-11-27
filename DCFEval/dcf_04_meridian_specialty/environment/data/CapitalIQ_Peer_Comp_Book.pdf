@@ -1,0 +1,125 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3400 >>
+stream
+BT
+/F2 9 Tf
+42 758 Td (S&P Capital IQ -- Specialty Semiconductors Peer Capitalization Book) Tj
+ET
+BT
+/F1 8 Tf
+410 758 Td (As of 2026-03-31) Tj
+ET
+0.6 w 42 752 m 570 752 l S
+BT /F1 8.5 Tf 42 736.0 Td (S&P CAPITAL IQ PRO -- COMPARABLE PUBLIC COMPANY CAPITALIZATION BOOK) Tj ET
+BT /F1 8.5 Tf 42 723.8 Td (Subject Peer Universe: Specialty Semiconductors | Benchmark Reference: Meridian Silicon) Tj ET
+BT /F1 8.5 Tf 42 711.6 Td (    Solutions Inc. \(MERS\)) Tj ET
+BT /F1 8.5 Tf 42 699.4 Td (As of Market Close: 2026-03-31 | Note: Check Currency & Scale Units Carefully per Issuer!) Tj ET
+BT /F1 8.5 Tf 42 687.2 Td (==============================================================================================) Tj ET
+BT /F1 8.5 Tf 42 675.0 Td () Tj ET
+BT /F1 8.5 Tf 42 662.8 Td (TABLE 1: PUBLIC COMPARABLE CAPITALIZATION, TAX & CURRENCY SUMMARY) Tj ET
+BT /F1 8.5 Tf 42 650.6 Td (\(Weekly unadjusted equity price history in `peer_weekly_prices.csv`; corporate actions in) Tj ET
+BT /F1 8.5 Tf 42 638.4 Td (    `corporate_actions.csv`\)) Tj ET
+BT /F1 8.5 Tf 42 626.2 Td () Tj ET
+BT /F1 8.5 Tf 42 614.0 Td ( Tkr   | Issuer            |      Debt \(Rep.\) |       Cash & ST |      FX | MCap\($B\) |    Tax) Tj ET
+BT /F1 8.5 Tf 42 601.8 Td ( -------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 589.6 Td ( SOL1  | Solis Special     |   39,536.4 USD M |  34,217.0 USD M |  1.0000 |  104.031 | 26.00%) Tj ET
+BT /F1 8.5 Tf 42 577.4 Td ( VEK2  | Vektor Specia     |   19,135.4 EUR M |  11,082.9 EUR M |  1.0850 |   85.621 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 565.2 Td ( APE3  | Apex Specialt     |   20,191.9 GBP M |  15,459.1 GBP M |  1.2650 |   59.419 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 553.0 Td ( VER4  | Vertex Specia     |    46.0174 CHF B |   28.5181 CHF B |  1.1200 |  105.081 | 25.00%) Tj ET
+BT /F1 8.5 Tf 42 540.8 Td ( KRO5  | Krona Special     |   35,938.0 USD M |  14,717.5 USD M |  1.0000 |   70.351 | 21.00%) Tj ET
+BT /F1 8.5 Tf 42 528.6 Td ( VEC6  | Vector Specia     |   28,167.7 EUR M |  14,102.6 EUR M |  1.0850 |   86.229 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 516.4 Td ( HAL7  | Halcyon Speci     |   30,075.6 GBP M |  17,105.7 GBP M |  1.2650 |   93.042 | 25.00%) Tj ET
+BT /F1 8.5 Tf 42 504.2 Td ( ZEN8  | Zenith Specia     |    27.0237 CHF B |   15.5317 CHF B |  1.1200 |   66.717 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 492.0 Td ( NOV9  | Nova Specialt [1] |   17,181.1 USD M |  10,689.2 USD M |  1.0000 |   44.750 | 25.00%) Tj ET
+BT /F1 8.5 Tf 42 479.8 Td ( AEG10 | Aegis Special [2] |   36,074.4 EUR M |  22,926.5 EUR M |  1.0850 |   79.559 | 26.00%) Tj ET
+BT /F1 8.5 Tf 42 467.6 Td ( ORI11 | Orion Special [3] |   30,342.6 GBP M |  12,084.6 GBP M |  1.2650 |   81.603 | 21.00%) Tj ET
+BT /F1 8.5 Tf 42 455.4 Td ( -------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 443.2 Td (  Scale Legend: 'M' = Millions of stated local currency; 'B' = Billions \(1,000 Millions\) of) Tj ET
+BT /F1 8.5 Tf 42 431.0 Td (    stated) Tj ET
+BT /F1 8.5 Tf 42 418.8 Td (  local currency \(applies to both Total Debt and Total Cash & ST Inv incl. Restricted Cash\).) Tj ET
+BT /F1 8.5 Tf 42 406.6 Td (  Market Cap in USD Billions. FX\(USD/L\) quotes US Dollars per 1 unit of stated local currency.) Tj ET
+BT /F1 8.5 Tf 42 394.4 Td () Tj ET
+0.4 w 42 36 m 570 36 l S
+BT /F1 8 Tf 265 24 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2562 >>
+stream
+BT
+/F2 9 Tf
+42 758 Td (S&P Capital IQ -- Specialty Semiconductors Peer Capitalization Book) Tj
+ET
+BT
+/F1 8 Tf
+410 758 Td (As of 2026-03-31) Tj
+ET
+0.6 w 42 752 m 570 752 l S
+BT /F1 8.5 Tf 42 736.0 Td (ISSUER FOOTNOTES & CORPORATE STATUS DISCLOSURES) Tj ET
+BT /F1 8.5 Tf 42 723.8 Td () Tj ET
+BT /F1 8.5 Tf 42 711.6 Td (  [1] Pending Cash Acquisition: NOV9 \(Nova Specialty Group\).) Tj ET
+BT /F1 8.5 Tf 42 699.4 Td (      Entered into a definitive all-cash merger agreement on February 4, 2026 at a fixed) Tj ET
+BT /F1 8.5 Tf 42 687.2 Td (    per-share) Tj ET
+BT /F1 8.5 Tf 42 675.0 Td (      takeout price; shares have traded tightly around the merger-arbitrage spread since) Tj ET
+BT /F1 8.5 Tf 42 662.8 Td (    announcement.) Tj ET
+BT /F1 8.5 Tf 42 650.6 Td () Tj ET
+BT /F1 8.5 Tf 42 638.4 Td (  [2] Restructuring / Credit Distress: AEG10 \(Aegis Specialty Group\).) Tj ET
+BT /F1 8.5 Tf 42 626.2 Td (      Operating under lender covenant forbearance with negative book equity \(-$1.4B\) and) Tj ET
+BT /F1 8.5 Tf 42 614.0 Td (    ongoing) Tj ET
+BT /F1 8.5 Tf 42 601.8 Td (      Chapter 11 restructuring negotiations.) Tj ET
+BT /F1 8.5 Tf 42 589.6 Td () Tj ET
+BT /F1 8.5 Tf 42 577.4 Td (  [3] Industry Classification Note: ORI11 \(Orion Specialty Group\).) Tj ET
+BT /F1 8.5 Tf 42 565.2 Td (      Generates >80% of revenue from regulated municipal water distribution and retail grocery) Tj ET
+BT /F1 8.5 Tf 42 553.0 Td (      franchises rather than Specialty Semiconductors.) Tj ET
+BT /F1 8.5 Tf 42 540.8 Td () Tj ET
+BT /F1 8.5 Tf 42 528.6 Td (  [4] Restricted Operating Escrow Cash Included Inside 'Cash & ST' Above:) Tj ET
+BT /F1 8.5 Tf 42 516.4 Td (      Per each peer's latest Form 10-K/20-F Balance Sheet footnotes, the reported 'Cash & ST') Tj ET
+BT /F1 8.5 Tf 42 504.2 Td (      column in Table 1 includes legally restricted operating escrow and customs deposit cash) Tj ET
+BT /F1 8.5 Tf 42 492.0 Td (      \(NOT non-operating excess cash\) for the following active peers:) Tj ET
+BT /F1 8.5 Tf 42 479.8 Td (        * SOL1: 11,400.9 USD M) Tj ET
+BT /F1 8.5 Tf 42 467.6 Td (        * APE3: 5,566.1 GBP M) Tj ET
+BT /F1 8.5 Tf 42 455.4 Td (        * KRO5: 4,387.8 USD M) Tj ET
+BT /F1 8.5 Tf 42 443.2 Td (        * HAL7: 5,225.8 GBP M) Tj ET
+BT /F1 8.5 Tf 42 431.0 Td (      All other active peers hold $0.0 restricted cash.) Tj ET
+BT /F1 8.5 Tf 42 418.8 Td () Tj ET
+BT /F1 8.5 Tf 42 406.6 Td (  All unflagged issuers in Table 1 represent active pure-play public peers within the sector.) Tj ET
+0.4 w 42 36 m 570 36 l S
+BT /F1 8 Tf 265 24 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000195 00000 n 
+0000000270 00000 n 
+0000000406 00000 n 
+0000003857 00000 n 
+0000003993 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6606
+%%EOF

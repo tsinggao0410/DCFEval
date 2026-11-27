@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/output.xlsx"]
+
+[task]
+name = "dcfeval/dcf_06_boreal_commercial"
+version = "1.0.0"
+description = "Build a complete institutional DCF valuation workbook from scratch for Boreal BioSciences Corp. (Commercial Biopharma)."
+keywords = ["finance", "dcf", "excel", "valuation", "tier-2"]
+
+[metadata]
+category = "financial-modeling"
+difficulty = "hard"
+tier = 2
+sector = "Commercial Biopharma"
+company = "Boreal BioSciences Corp."
+forecast_years = 5
+stub_fraction = 0.75
+features = ["tier_2", "form_10ka_asc985_rd_to_cogs_restatement", "trace_bond_trade_log_dirty_to_clean_block_vwap_ytm", "capiq_mixed_unit_pdf_peer_comp_book", "exhibit10_1_credit_covenants_gaap_ebitda_commit_fee_stepup_pik_toggle", "asc805_stock_acquisition_ppa_nondeductible_dtl_synergies", "irc_163j_30pct_cap_dta_ex_oplease_incl_finlease", "weekly_prices_noisy_corp_actions_split_adj_ols_blume_beta", "tlb_leverage_pricing_grid_3tier_dynamic", "book_vs_tax_bonus_depreciation_and_dtl", "asc842_finance_lease_npv_interest_and_kd", "unlabelled_raw_gl_and_noisy_ops_ledger", "22file_exhibit_scattered_sec_dataroom_zero_forecast_csvs", "form_8ka_asc805_measurement_period_ppa_and_synergy_revision", "asc460_irc461h_product_warranty_reserve_nwc_and_dta", "irc162m_permanent_executive_sbc_tax_addback", "economic_fair_value_bridge_assoc_fmv_repat_wht_pref_arrears", "feb_to_may_conversational_superseding_guidance", "seasonal_q1_2026_cfs_actual_stub", "dual_nol_sec382_expiry_tcja80_rd_credit", "l4_5way_incl_recession_minus25pct_stress_bs_balance", "damodaran_rd_capitalization_4yr_5leg", "irc_sec174_5yr_midyear_rd_tax_amortization_and_dta", "callable_senior_notes_yield_to_worst_ytw", "damodaran_cash_adjusted_pureplay_peer_beta", "asc606_seg1_billings_deferred_rev_waterfall_40pct", "lifo_to_fifo_4leg_inventory_cogs_dtl_re", "damodaran_sovereign_crp_ringfenced_foreign_tax_poland_subco_nci", "fx_segment_EUR_forward_curve", "time_varying_deleveraging_wacc_compound_df", "mckinsey_value_driver_ronic_tv", "capacity_ceiling_and_expansion_capex", "convertible_preferred_max_liq_vs_conv", "convertible_physical"]
+
+[agent]
+timeout_sec = 1500.0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"

@@ -1,0 +1,87 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3921 >>
+stream
+BT
+/F2 9 Tf
+42 758 Td (Solstice Grid Power Holdings \(SOLC\) -- FY2025 Form 10-K/A \(Amendment No. 1\)) Tj
+ET
+BT
+/F1 8 Tf
+410 758 Td (Filed Mar 22, 2026) Tj
+ET
+0.6 w 42 752 m 570 752 l S
+BT /F1 8.5 Tf 42 736.0 Td (UNITED STATES SECURITIES AND EXCHANGE COMMISSION -- FORM 10-K/A \(AMENDMENT NO. 1\)) Tj ET
+BT /F1 8.5 Tf 42 723.8 Td (Registrant: Solstice Grid Power Holdings \(SOLC\) | Fiscal Year Ended December 31, 2025) Tj ET
+BT /F1 8.5 Tf 42 711.6 Td (Filing Date: March 22, 2026 | Reporting Currency: USD Millions) Tj ET
+BT /F1 8.5 Tf 42 699.4 Td (============================================================================================) Tj ET
+BT /F1 8.5 Tf 42 687.2 Td () Tj ET
+BT /F1 8.5 Tf 42 675.0 Td (EXPLANATORY NOTE -- ASC 985-20 / ASC 250 STATEMENT OF OPERATIONS RECLASSIFICATION) Tj ET
+BT /F1 8.5 Tf 42 662.8 Td (This Amendment No. 1 on Form 10-K/A amends the Company's Annual Report on Form 10-K for the) Tj ET
+BT /F1 8.5 Tf 42 650.6 Td (fiscal year ended December 31, 2025 originally filed on February 20, 2026 \(and the) Tj ET
+BT /F1 8.5 Tf 42 638.4 Td (    accompanying) Tj ET
+BT /F1 8.5 Tf 42 626.2 Td (original ERP general ledger extract `Raw_GL_Trial_Balance.csv`\).) Tj ET
+BT /F1 8.5 Tf 42 614.0 Td () Tj ET
+BT /F1 8.5 Tf 42 601.8 Td (During routine first-quarter internal audit review of cloud infrastructure cost allocations,) Tj ET
+BT /F1 8.5 Tf 42 589.6 Td (management and the Audit Committee determined that certain FY2025 production hosting and) Tj ET
+BT /F1 8.5 Tf 42 577.4 Td (internal-use software deployment expenses supporting live commercial delivery were) Tj ET
+BT /F1 8.5 Tf 42 565.2 Td (inadvertently classified within Continuing Research & Development \(GL 6130\) rather than) Tj ET
+BT /F1 8.5 Tf 42 553.0 Td (Continuing Cost of Goods Sold \(GL 5030\) under ASC 985-20.) Tj ET
+BT /F1 8.5 Tf 42 540.8 Td () Tj ET
+BT /F1 8.5 Tf 42 528.6 Td (SUMMARY OF AUDITED FY2025 CONTINUING RECLASSIFICATION \(USD Millions\):) Tj ET
+BT /F1 8.5 Tf 42 516.4 Td (  FY2025 Continuing Line Item \(Excl. Disc Ops & One-Time\)  |    As Filed |       Adj. |   ) Tj ET
+BT /F1 8.5 Tf 42 504.2 Td (    Restated) Tj ET
+BT /F1 8.5 Tf 42 492.0 Td (  --------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 479.8 Td (    --) Tj ET
+BT /F1 8.5 Tf 42 467.6 Td (  Continuing Cost of Goods Sold \(GL 5010-5030, ex-D&A\)     |    8,892.27 |    +115.21 |   ) Tj ET
+BT /F1 8.5 Tf 42 455.4 Td (    9,007.48) Tj ET
+BT /F1 8.5 Tf 42 443.2 Td (  Continuing R&D Expense \(GL 6110-6130, ex-D&A\)            |      596.21 |    -115.21 |     ) Tj ET
+BT /F1 8.5 Tf 42 431.0 Td (    481.00) Tj ET
+BT /F1 8.5 Tf 42 418.8 Td (  --------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 406.6 Td (    --) Tj ET
+BT /F1 8.5 Tf 42 394.4 Td (  Net Impact on Continuing EBITDA, EBIT, Net Income & Cash |        0.00 |       0.00 |      ) Tj ET
+BT /F1 8.5 Tf 42 382.2 Td (    0.00) Tj ET
+BT /F1 8.5 Tf 42 370.0 Td () Tj ET
+BT /F1 8.5 Tf 42 357.8 Td (Scope of Amendment:) Tj ET
+BT /F1 8.5 Tf 42 345.6 Td (  * Reclassification Amount: 115.21 USDM reclassified from FY2025 Continuing R&D \(GL 6130\)) Tj ET
+BT /F1 8.5 Tf 42 333.4 Td (    to FY2025 Continuing COGS \(GL 5030\). Consolidated continuing revenue, operating income,) Tj ET
+BT /F1 8.5 Tf 42 321.2 Td (    EBITDA,) Tj ET
+BT /F1 8.5 Tf 42 309.0 Td (    net income, cash flows, balance sheet accounts, and `raw_operating_ledger.csv` are) Tj ET
+BT /F1 8.5 Tf 42 296.8 Td (    unchanged.) Tj ET
+BT /F1 8.5 Tf 42 284.6 Td (  * Prospective Presentation: Forward segment gross margins published in) Tj ET
+BT /F1 8.5 Tf 42 272.4 Td (    `Q4_2025_Investor_Day_Guidance.txt`) Tj ET
+BT /F1 8.5 Tf 42 260.2 Td (    Appendix A were prepared prospectively on the corrected cost-of-sales presentation.) Tj ET
+0.4 w 42 36 m 570 36 l S
+BT /F1 8 Tf 265 24 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000000264 00000 n 
+0000000400 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4372
+%%EOF

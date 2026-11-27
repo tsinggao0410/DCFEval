@@ -1,0 +1,542 @@
+{
+  "job": "jobs/claude_opus_5_5_v5",
+  "mean_reward": 0.6666666666666666,
+  "trials": [
+    {
+      "trial": "dcf_01_helios_industrial__2G7dBj3",
+      "trial_dir": "jobs/claude_opus_5_5_v5/dcf_01_helios_industrial/dcf_01_helios_industrial__2G7dBj3",
+      "task": "dcfeval/dcf_01_helios_industrial",
+      "reward": 1.0,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 1.0,
+      "l2a": 1.0,
+      "l2b": 1.0,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "25/25",
+        "forecast_tax_nol": "15/15",
+        "forecast_nwc_capex_ufcf": "20/20",
+        "forecast_discounting": "20/20",
+        "proforma_bridge": "6/6",
+        "sensitivity_5x5": "35/35",
+        "three_stmt_is_cfs": "65/65",
+        "three_stmt_bs": "70/70"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2416,
+          "gt": 0.2416,
+          "rel_err": 1.1488234940243757e-16
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0851515383692906,
+          "gt": 0.085152,
+          "rel_err": 3.259550695990574e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 25964.3684718872,
+          "gt": 25964.372099,
+          "rel_err": 1.3971334820692543e-07
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 149189.811402683,
+          "gt": 149189.83744,
+          "rel_err": 1.7452187385978963e-07
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 101195.176081496,
+          "gt": 101195.193742,
+          "rel_err": 1.7452187722677643e-07
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 127159.544553384,
+          "gt": 127159.565842,
+          "rel_err": 1.6741441045331747e-07
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 12.3107759006651,
+          "gt": 12.310776,
+          "rel_err": 8.83960711627147e-09
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 104838.245703384,
+          "gt": 104838.266992,
+          "rel_err": 2.0305890549080148e-07
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 413.735244033325,
+          "gt": 413.735246,
+          "rel_err": 5.663013524575356e-09
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 253.394525159039,
+          "gt": 253.394575,
+          "rel_err": 1.9739589780666156e-07
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 253.394525159039,
+          "gt": 253.394575,
+          "rel_err": 1.9739589780666156e-07
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 25964.3684718872,
+          "gt": 25964.372099,
+          "rel_err": 1.3971334820692543e-07
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 149665.15398299,
+          "gt": 149665.181426,
+          "rel_err": 1.833614849814314e-07
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 101517.60008392,
+          "gt": 101517.618698,
+          "rel_err": 1.8336147944835925e-07
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 127481.968555807,
+          "gt": 127481.990798,
+          "rel_err": 1.7447162662782137e-07
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0298671438625519,
+          "gt": 0.029867,
+          "rel_err": 1.5528616581051198e-08
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 105160.669705807,
+          "gt": 105160.691948,
+          "rel_err": 2.1150479235946532e-07
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 413.77062414348,
+          "gt": 413.770627,
+          "rel_err": 5.880974776727506e-09
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 254.152091931352,
+          "gt": 254.152144,
+          "rel_err": 2.056238222702177e-07
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 254.152091931352,
+          "gt": 254.152144,
+          "rel_err": 2.056238222702177e-07
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 10569.028747,
+              "expected_delta": 10569.030591
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 8220.04859,
+              "expected_delta": 8220.050097
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.007787,
+              "expected_delta": 0.007787
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -15853.346832,
+              "expected_delta": -15853.349593
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 985.203397,
+              "expected_delta": 985.203397
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    },
+    {
+      "trial": "dcf_05_kestrel_global__TM4WWjk",
+      "trial_dir": "jobs/claude_opus_5_5_v5/dcf_05_kestrel_global/dcf_05_kestrel_global__TM4WWjk",
+      "task": "dcfeval/dcf_05_kestrel_global",
+      "reward": 1.0,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 1.0,
+      "l2a": 1.0,
+      "l2b": 1.0,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "25/25",
+        "forecast_tax_nol": "15/15",
+        "forecast_nwc_capex_ufcf": "20/20",
+        "forecast_discounting": "20/20",
+        "proforma_bridge": "6/6",
+        "sensitivity_5x5": "35/35",
+        "three_stmt_is_cfs": "65/65",
+        "three_stmt_bs": "70/70"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2416,
+          "gt": 0.2416,
+          "rel_err": 1.1488234940243757e-16
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0914272128583124,
+          "gt": 0.091427,
+          "rel_err": 6.071622386355058e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 77573.9908808728,
+          "gt": 77573.990892,
+          "rel_err": 1.4569306303164654e-10
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 299289.97068068,
+          "gt": 299289.970737,
+          "rel_err": 1.8915342577995749e-10
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 211930.191765989,
+          "gt": 211930.191806,
+          "rel_err": 1.891522050572552e-10
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 289504.182646861,
+          "gt": 289504.182698,
+          "rel_err": 1.7750989059766828e-10
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 8.45433886595047,
+          "gt": 8.454339,
+          "rel_err": 2.926437945146307e-11
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 7754.19306968666,
+          "gt": 7754.19307,
+          "rel_err": 2.345813919254605e-16
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 247584.501377175,
+          "gt": 247584.501429,
+          "rel_err": 2.0756232808413983e-10
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 1787.75745480889,
+          "gt": 1787.757455,
+          "rel_err": 1.1414613286735335e-11
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 138.488865316264,
+          "gt": 138.488865,
+          "rel_err": 1.9614649570682288e-10
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 138.488865316264,
+          "gt": 138.488865,
+          "rel_err": 1.9614649570682288e-10
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 77573.9908808728,
+          "gt": 77573.990892,
+          "rel_err": 1.4569306303164654e-10
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 333121.0954233,
+          "gt": 333121.095477,
+          "rel_err": 1.5988846803814866e-10
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 225790.369537194,
+          "gt": 225790.369573,
+          "rel_err": 1.598882865457939e-10
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 303364.360418067,
+          "gt": 303364.360465,
+          "rel_err": 1.5625757817758694e-10
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0144713915818466,
+          "gt": 0.014471,
+          "rel_err": 3.86821719369006e-11
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 7754.19306968666,
+          "gt": 7754.19307,
+          "rel_err": 2.345813919254605e-16
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 261444.67914838,
+          "gt": 261444.679196,
+          "rel_err": 1.8131315109314075e-10
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 1792.98466949831,
+          "gt": 1792.98467,
+          "rel_err": 9.468108481112621e-12
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 145.815345549795,
+          "gt": 145.815346,
+          "rel_err": 1.7184085586062283e-10
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 145.815345549795,
+          "gt": 145.815346,
+          "rel_err": 1.7184085586062283e-10
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 11751.745391,
+              "expected_delta": 11751.745393
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 23994.725774,
+              "expected_delta": 23994.725778
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.008208,
+              "expected_delta": 0.008208
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -30537.69056,
+              "expected_delta": -30537.690566
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 5188.138874,
+              "expected_delta": 5188.138874
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    },
+    {
+      "trial": "dcf_09_stratos_rail__bY6vHwr",
+      "trial_dir": "jobs/claude_opus_5_5_v5/dcf_09_stratos_rail/dcf_09_stratos_rail__bY6vHwr",
+      "task": "dcfeval/dcf_09_stratos_rail",
+      "reward": 0.0,
+      "l0": false,
+      "l1": 0.0,
+      "l2": 0.0,
+      "l2a": 0.0,
+      "l2b": 0.0,
+      "l3_err": 0.0,
+      "l3_fml": 0.0,
+      "l3_bs": 0.0,
+      "l4": 0.0,
+      "failure_reason": "Output file missing or empty: /workspace/output.xlsx",
+      "error_cells": [],
+      "l2_summary": {},
+      "l1_checks": {},
+      "l3_bs_imbalances": [],
+      "l4_checks": {},
+      "exception": {
+        "exception_type": "AgentTimeoutError",
+        "exception_message": "Agent execution timed out after 900.0 seconds",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 202, in wrapper\n    return await fn(self, instruction, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/claude_code.py\", line 2192, in run\n    await self.exec_as_agent(\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 1126, in exec_as_agent\n    return await self._exec(\n           ^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 1077, in _exec\n    result = await environment.exec(\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 1407, in exec\n    return await self._compose_exec(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 1484, in _compose_exec\n    return await self._run_docker_compose_command(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 801, in _run_docker_compose_command\n    result = await self._collect_buffered_output(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 831, in _collect_buffered_output\n    stdout_bytes, stderr_bytes = await process.communicate(input=stdin_data)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/subprocess.py\", line 201, in communicate\n    stdin, stdout, stderr = await tasks.gather(stdin, stdout, stderr)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/subprocess.py\", line 181, in _read_stream\n    output = await stream.read()\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/streams.py\", line 706, in read\n    block = await self.read(self._limit)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/streams.py\", line 713, in read\n    await self._wait_for_data('read')\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/streams.py\", line 545, in _wait_for_data\n    await self._waiter\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py\", line 519, in wait_for\n    async with timeouts.timeout(timeout):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yqgao/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/timeouts.py\", line 115, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/Users/yqgao/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 793, in _run_agent_phase\n    raise AgentTimeoutError(\nharbor.trial.errors.AgentTimeoutError: Agent execution timed out after 900.0 seconds\n",
+        "occurred_at": "2026-11-26T15:53:45.797372Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      }
+    }
+  ]
+}

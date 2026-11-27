@@ -1,0 +1,28 @@
+{
+  "job": "jobs/nop_final_check",
+  "mean_reward": 0.0,
+  "trials": [
+    {
+      "trial": "dcf_01_helios_industrial__6ZbjDCh",
+      "trial_dir": "jobs/nop_final_check/dcf_01_helios_industrial__6ZbjDCh",
+      "task": "dcfeval/dcf_01_helios_industrial",
+      "reward": 0.0,
+      "l0": false,
+      "l1": 0.0,
+      "l2": 0.0,
+      "l2a": 0.0,
+      "l2b": 0.0,
+      "l3_err": 0.0,
+      "l3_fml": 0.0,
+      "l3_bs": 0.0,
+      "l4": 0.0,
+      "failure_reason": "Output file missing or empty: /workspace/output.xlsx",
+      "error_cells": [],
+      "l2_summary": {},
+      "l1_checks": {},
+      "l3_bs_imbalances": [],
+      "l4_checks": {},
+      "exception": null
+    }
+  ]
+}

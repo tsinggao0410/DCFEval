@@ -1,0 +1,105 @@
+TRANSCRIPT -- MERIDIAN SILICON SOLUTIONS INC. (MERS) Q4 2025 RESULTS & ANNUAL INVESTOR DAY
+Date: February 20, 2026 | Currency: USD (millions unless stated)
+==========================================================================================
+
+[CEO PREPARED REMARKS -- MULTI-YEAR OPERATING PLAN]
+"Entering FY2026E, our continuing Parent platform is well-positioned for durable top-line
+compounding alongside our newly closed January 1 acquisition of Veloce Specialty Solutions Inc.. Audited FY2025
+granular shipment, customer cohort, and facility utilization baselines for our Parent segments
+are published in `raw_operating_ledger.csv` (continuing status records only), and our Parent
+multi-year segment operating framework (volume/customer/capacity drivers, pricing, margins, and
+forward FX curves) is tabulated in Appendix A below. Standalone financial projections for
+Veloce Specialty Solutions Inc. are disclosed in our SEC Form 8-K Item 2.01 filing (as subsequently amended)."
+
+"Regarding capacity constraints in `Analog Power Management`: existing manufacturing lines impose a physical
+shipment ceiling of 23.077 million units/year prior to FY2029E. Before FY2029E,
+annual shipped volume is capped at 23.077M units while underlying unconstrained demand
+continues compounding off prior-year unconstrained demand. Once our expansion commissions at
+the start of FY2029E, the ceiling lifts completely and shipped volume tracks full unconstrained demand."
+
+[APPENDIX A -- PARENT SEGMENT MULTI-YEAR OPERATING FRAMEWORK (FEB 20 INVESTOR DAY BASELINE)]
+  (All rates shown as decimals unless noted; Gross Margin reflects initial Feb 20 deck prior to
+   subsequent Q1/H1 supplier contract updates.)
+
+  Segment 1: Analog Power Management | Driver: volume_price | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.0876 |    0.0770 |    0.0666 |    0.0587 |    0.0481
+  ASP Growth (decimal)                         |    0.0211 |    0.0143 |    0.0221 |    0.0168 |    0.0242
+  Segment Gross Margin - Feb Deck (decimal)    |    0.5747 |    0.5665 |    0.5583 |    0.5571 |    0.5559
+
+  Segment 2: Embedded Processing MCUs | Driver: capacity_util | Billing Ccy: BRL
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Capacity Growth (decimal)                    |    0.0528 |    0.0809 |    0.0714 |    0.0574 |    0.0615
+  Utilization Rate (decimal)                   |    0.8090 |    0.8230 |    0.8370 |    0.8510 |    0.8650
+  Rate Growth (decimal)                        |    0.0222 |    0.0277 |    0.0249 |    0.0179 |    0.0165
+  Segment Gross Margin - Feb Deck (decimal)    |    0.6162 |    0.6219 |    0.6276 |    0.6332 |    0.6389
+  Forward FX (USD per 1 BRL)                   |    0.2020 |    0.2040 |    0.2061 |    0.2081 |    0.2102
+
+  Segment 3: Automotive Sensor Modules | Driver: volume_price | Billing Ccy: GBP
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.1028 |    0.0949 |    0.0852 |    0.0731 |    0.0690
+  ASP Growth (decimal)                         |    0.0148 |    0.0181 |    0.0293 |    0.0273 |    0.0209
+  Segment Gross Margin - Feb Deck (decimal)    |    0.5991 |    0.5998 |    0.6005 |    0.6011 |    0.6018
+  Forward FX (USD per 1 GBP)                   |    1.2523 |    1.2398 |    1.2274 |    1.2152 |    1.2030
+
+[CFO PREPARED REMARKS -- PARENT OPEX LEVERAGE, CAPEX & WORKING CAPITAL GUIDANCE]
+"For Parent operating expenses, anchor on FY2025A Continuing Adjusted OpEx ratios (excluding
+Discontinued Operations and One-Time charges in Form 10-K Notes 4 and 15). Sequential annual
+Parent OpEx margin steps below apply to Parent Continuing Revenue (excluding TargetCo, whose
+standalone OpEx, phased cost synergies, and FY2026E integration cost are modeled separately per
+Form 8-K Item 2.01 and any subsequent Form 8-K/A amendments):"
+
+  Year       | Parent R&D YoY | Parent S&M YoY | Parent G&A YoY
+  -----------+----------------+----------------+---------------
+  FY2026E    |      -25.0 bps |      -35.0 bps |      -15.0 bps
+  FY2027E    |      -20.0 bps |      -30.0 bps |      -10.0 bps
+  FY2028E    |      -20.0 bps |      -30.0 bps |      -20.0 bps
+  FY2029E    |       +0.0 bps |      -35.0 bps |       +0.0 bps
+  FY2030E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+
+"Parent Capital Expenditures (initial February budget): Maintenance CapEx (% of Parent
+Continuing Revenue) plus Discrete Parent Expansion CapEx (TargetCo maintenance CapEx is modeled
+separately on TargetCo revenue per Form 8-K Item 2.01):"
+  Year       | Parent Maint CapEx % | Initial Feb Expansion CapEx (USDM)
+  -----------+----------------------+-------------------------------------
+  FY2026E    |               8.80% |                                0.00
+  FY2027E    |               8.70% |                            1,102.08
+  FY2028E    |               8.60% |                              425.45
+  FY2029E    |               8.50% |                                0.00
+  FY2030E    |               8.40% |                                0.00
+
+"Consolidated Operating Net Working Capital Guidance (365-day convention):"
+  * Anchor FY2025A Parent Continuing DSO (AR / Parent Cont. Rev x 365), DIO (Inv / Parent Cont.
+    COGS x 365), and DPO (AP / Parent Cont. COGS x 365). Apply the annual step changes below to
+    derive forward consolidated DSO, DIO, and DPO applied to Consolidated Revenue and Consolidated
+    COGS (Parent + TargetCo), measuring FY2026E Change in NWC relative to the January 1, 2026
+    Pro Forma Post-Acquisition Opening NWC (Parent FY2025A + acquired TargetCo AR/Inventory less AP):
+      - DSO annual change: -0.50 days/yr (floor 15.0 days).
+      - DIO annual change: -1.00 days/yr (if FY2025A DIO <= 5.0 days, hold constant; floor 0.0 days).
+      - DPO annual change: +1.00 days/yr (floor 15.0 days).
+  * Other Current Operating Assets % and Accrued Operating Liabilities % apply to Consolidated
+    Revenue (Parent + TargetCo); Deferred Revenue follows Form 10-K Note 1 (ASC 606):
+  Year       | Other_CA% | Accrued% | Deferred Revenue
+  -----------+-----------+----------+-----------------------------
+  FY2026E    |    0.0600 |   0.0502 | Per Form 10-K Note 1 ASC 606
+  FY2027E    |    0.0600 |   0.0502 | Per Form 10-K Note 1 ASC 606
+  FY2028E    |    0.0600 |   0.0502 | Per Form 10-K Note 1 ASC 606
+  FY2029E    |    0.0600 |   0.0502 | Per Form 10-K Note 1 ASC 606
+  FY2030E    |    0.0600 |   0.0502 | Per Form 10-K Note 1 ASC 606
+
+[CFO Q&A -- INITIAL CAPITAL STRUCTURE & VALUATION PARAMETERS]
+Initial February Target Debt-to-Total-Capital weight (w_D) trajectory:
+  FY2026E: w_D=36.78%, FY2027E: w_D=32.26%, FY2028E: w_D=27.74%, FY2029E: w_D=23.21%, FY2030E: w_D=18.69%
+
+Valuation Benchmarks (US Treasury Yield Curve in `treasury_yield_curve.csv`; FINRA TRACE Bond Prints in `trace_bond_trades.csv`):
+  * Equity Risk Premium (ERP):           5.1300%
+  * Size Premium (SP):                   1.0000%
+  * Sovereign Country Risk Premium (CRP): Per Form 10-K Item 7A (Brazil sovereign spread & vol ratio)
+  * Benchmark SOFR (Feb 20 quote):       3.9100%
+  * Perpetuity Terminal Growth Rate (g): 2.3100%
+  * Terminal Exit EV/EBITDA Multiple:    4.66x
+  * Steady-State Terminal RONIC:         18.2000%
+  * Valuation-Date Spot FX Rate:         1.0000 USD per 1 USD

@@ -1,0 +1,126 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3522 >>
+stream
+BT
+/F2 9 Tf
+42 758 Td (S&P Capital IQ -- Rail Logistics & Freight Peer Capitalization Book) Tj
+ET
+BT
+/F1 8 Tf
+410 758 Td (As of 2026-03-31) Tj
+ET
+0.6 w 42 752 m 570 752 l S
+BT /F1 8.5 Tf 42 736.0 Td (S&P CAPITAL IQ PRO -- COMPARABLE PUBLIC COMPANY CAPITALIZATION BOOK) Tj ET
+BT /F1 8.5 Tf 42 723.8 Td (Subject Peer Universe: Rail Logistics & Freight | Benchmark Reference: Stratos Freightways) Tj ET
+BT /F1 8.5 Tf 42 711.6 Td (    Corp. \(STRR\)) Tj ET
+BT /F1 8.5 Tf 42 699.4 Td (As of Market Close: 2026-03-31 | Note: Check Currency & Scale Units Carefully per Issuer!) Tj ET
+BT /F1 8.5 Tf 42 687.2 Td (==============================================================================================) Tj ET
+BT /F1 8.5 Tf 42 675.0 Td () Tj ET
+BT /F1 8.5 Tf 42 662.8 Td (TABLE 1: PUBLIC COMPARABLE CAPITALIZATION, TAX & CURRENCY SUMMARY) Tj ET
+BT /F1 8.5 Tf 42 650.6 Td (\(Weekly unadjusted equity price history in `peer_weekly_prices.csv`; corporate actions in) Tj ET
+BT /F1 8.5 Tf 42 638.4 Td (    `corporate_actions.csv`\)) Tj ET
+BT /F1 8.5 Tf 42 626.2 Td () Tj ET
+BT /F1 8.5 Tf 42 614.0 Td ( Tkr   | Issuer            |      Debt \(Rep.\) |       Cash & ST |      FX | MCap\($B\) |    Tax) Tj ET
+BT /F1 8.5 Tf 42 601.8 Td ( -------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 589.6 Td ( ORI1  | Orion Rail Gr     |   49,318.8 USD M |  22,299.8 USD M |  1.0000 |   94.488 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 577.4 Td ( ZEN2  | Zenith Rail G     |   32,732.1 EUR M |  20,720.1 EUR M |  1.0850 |   81.331 | 26.00%) Tj ET
+BT /F1 8.5 Tf 42 565.2 Td ( HAL3  | Halcyon Rail      |   18,620.3 GBP M |  14,322.2 GBP M |  1.2650 |   62.222 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 553.0 Td ( CRE4  | Crest Rail Gr     |    38.8587 CHF B |   18.5662 CHF B |  1.1200 |   97.962 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 540.8 Td ( PRI5  | Prism Rail Gr     |   54,446.0 USD M |  20,547.8 USD M |  1.0000 |  130.969 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 528.6 Td ( SOL6  | Solis Rail Gr     |   65,425.2 EUR M |  20,145.8 EUR M |  1.0850 |  137.927 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 516.4 Td ( NOV7  | Nova Rail Gro     |    8,187.6 GBP M |   6,609.8 GBP M |  1.2650 |   54.368 | 21.00%) Tj ET
+BT /F1 8.5 Tf 42 504.2 Td ( ATL8  | Atlas Rail Gr     |    14.3919 CHF B |   13.8086 CHF B |  1.1200 |   78.025 | 26.00%) Tj ET
+BT /F1 8.5 Tf 42 492.0 Td ( KRO9  | Krona Rail Gr     |   30,732.7 USD M |  26,810.5 USD M |  1.0000 |   85.232 | 21.00%) Tj ET
+BT /F1 8.5 Tf 42 479.8 Td ( APE10 | Apex Rail Gro [1] |   13,054.2 EUR M |  16,455.7 EUR M |  1.0850 |   78.584 | 21.00%) Tj ET
+BT /F1 8.5 Tf 42 467.6 Td ( TIT11 | Titan Rail Gr [2] |   17,562.0 GBP M |  12,548.8 GBP M |  1.2650 |   89.484 | 23.00%) Tj ET
+BT /F1 8.5 Tf 42 455.4 Td ( VER12 | Vertex Rail G [3] |    32.6505 CHF B |   29.0330 CHF B |  1.1200 |  117.126 | 25.00%) Tj ET
+BT /F1 8.5 Tf 42 443.2 Td ( -------------------------------------------------------------------------------------------) Tj ET
+BT /F1 8.5 Tf 42 431.0 Td (  Scale Legend: 'M' = Millions of stated local currency; 'B' = Billions \(1,000 Millions\) of) Tj ET
+BT /F1 8.5 Tf 42 418.8 Td (    stated) Tj ET
+BT /F1 8.5 Tf 42 406.6 Td (  local currency \(applies to both Total Debt and Total Cash & ST Inv incl. Restricted Cash\).) Tj ET
+BT /F1 8.5 Tf 42 394.4 Td (  Market Cap in USD Billions. FX\(USD/L\) quotes US Dollars per 1 unit of stated local currency.) Tj ET
+BT /F1 8.5 Tf 42 382.2 Td () Tj ET
+0.4 w 42 36 m 570 36 l S
+BT /F1 8 Tf 265 24 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2548 >>
+stream
+BT
+/F2 9 Tf
+42 758 Td (S&P Capital IQ -- Rail Logistics & Freight Peer Capitalization Book) Tj
+ET
+BT
+/F1 8 Tf
+410 758 Td (As of 2026-03-31) Tj
+ET
+0.6 w 42 752 m 570 752 l S
+BT /F1 8.5 Tf 42 736.0 Td (ISSUER FOOTNOTES & CORPORATE STATUS DISCLOSURES) Tj ET
+BT /F1 8.5 Tf 42 723.8 Td () Tj ET
+BT /F1 8.5 Tf 42 711.6 Td (  [1] Pending Cash Acquisition: APE10 \(Apex Rail Group\).) Tj ET
+BT /F1 8.5 Tf 42 699.4 Td (      Entered into a definitive all-cash merger agreement on February 4, 2026 at a fixed) Tj ET
+BT /F1 8.5 Tf 42 687.2 Td (    per-share) Tj ET
+BT /F1 8.5 Tf 42 675.0 Td (      takeout price; shares have traded tightly around the merger-arbitrage spread since) Tj ET
+BT /F1 8.5 Tf 42 662.8 Td (    announcement.) Tj ET
+BT /F1 8.5 Tf 42 650.6 Td () Tj ET
+BT /F1 8.5 Tf 42 638.4 Td (  [2] Restructuring / Credit Distress: TIT11 \(Titan Rail Group\).) Tj ET
+BT /F1 8.5 Tf 42 626.2 Td (      Operating under lender covenant forbearance with negative book equity \(-$1.4B\) and) Tj ET
+BT /F1 8.5 Tf 42 614.0 Td (    ongoing) Tj ET
+BT /F1 8.5 Tf 42 601.8 Td (      Chapter 11 restructuring negotiations.) Tj ET
+BT /F1 8.5 Tf 42 589.6 Td () Tj ET
+BT /F1 8.5 Tf 42 577.4 Td (  [3] Industry Classification Note: VER12 \(Vertex Rail Group\).) Tj ET
+BT /F1 8.5 Tf 42 565.2 Td (      Generates >80% of revenue from regulated municipal water distribution and retail grocery) Tj ET
+BT /F1 8.5 Tf 42 553.0 Td (      franchises rather than Rail Logistics & Freight.) Tj ET
+BT /F1 8.5 Tf 42 540.8 Td () Tj ET
+BT /F1 8.5 Tf 42 528.6 Td (  [4] Restricted Operating Escrow Cash Included Inside 'Cash & ST' Above:) Tj ET
+BT /F1 8.5 Tf 42 516.4 Td (      Per each peer's latest Form 10-K/20-F Balance Sheet footnotes, the reported 'Cash & ST') Tj ET
+BT /F1 8.5 Tf 42 504.2 Td (      column in Table 1 includes legally restricted operating escrow and customs deposit cash) Tj ET
+BT /F1 8.5 Tf 42 492.0 Td (      \(NOT non-operating excess cash\) for the following active peers:) Tj ET
+BT /F1 8.5 Tf 42 479.8 Td (        * ORI1: 7,363.8 USD M) Tj ET
+BT /F1 8.5 Tf 42 467.6 Td (        * HAL3: 3,830.8 GBP M) Tj ET
+BT /F1 8.5 Tf 42 455.4 Td (        * PRI5: 7,511.7 USD M) Tj ET
+BT /F1 8.5 Tf 42 443.2 Td (        * NOV7: 2,444.8 GBP M) Tj ET
+BT /F1 8.5 Tf 42 431.0 Td (      All other active peers hold $0.0 restricted cash.) Tj ET
+BT /F1 8.5 Tf 42 418.8 Td () Tj ET
+BT /F1 8.5 Tf 42 406.6 Td (  All unflagged issuers in Table 1 represent active pure-play public peers within the sector.) Tj ET
+0.4 w 42 36 m 570 36 l S
+BT /F1 8 Tf 265 24 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000195 00000 n 
+0000000270 00000 n 
+0000000406 00000 n 
+0000003979 00000 n 
+0000004115 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6714
+%%EOF

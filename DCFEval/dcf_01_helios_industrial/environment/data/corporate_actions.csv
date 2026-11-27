@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+VER1,Vertex Industrial Group,2023-12-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+CRE3,Crest Industrial Group,2024-06-18,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+SOL2,Solis Industrial Group,2024-06-18,2-for-1 Forward Stock Split,2,Board-approved 2-for-1 forward stock split effective 2024-06-18; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+ATL4,Atlas Industrial Group,2024-07-16,1-for-2 Reverse Stock Split,0.5,Board-approved 1-for-2 reverse stock split (2 old shares consolidated into 1 new share) effective 2024-07-16; historical prices prior to effective date are unadjusted.
+PRI5,Prism Industrial Group,2024-12-31,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+HAL6,Halcyon Industrial Group,2025-07-01,10% Common Stock Dividend,1.1,Board-declared 10% stock dividend (0.10 new shares issued per share held) effective 2025-07-01; historical prices prior to effective date are unadjusted.
+AEG7,Aegis Industrial Group,2025-07-15,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

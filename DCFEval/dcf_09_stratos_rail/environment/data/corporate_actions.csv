@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+ORI1,Orion Rail Group,2023-12-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+HAL3,Halcyon Rail Group,2024-06-18,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+CRE4,Crest Rail Group,2024-10-29,1-for-2 Reverse Stock Split,0.5,Board-approved 1-for-2 reverse stock split (2 old shares consolidated into 1 new share) effective 2024-10-29; historical prices prior to effective date are unadjusted.
+SOL6,Solis Rail Group,2024-11-19,20% Common Stock Dividend,1.2,Board-declared 20% stock dividend (0.20 new shares issued per share held) effective 2024-11-19; historical prices prior to effective date are unadjusted.
+ZEN2,Zenith Rail Group,2024-12-24,2-for-1 Forward Stock Split,2,Board-approved 2-for-1 forward stock split effective 2024-12-24; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+PRI5,Prism Rail Group,2024-12-31,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+NOV7,Nova Rail Group,2025-07-15,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

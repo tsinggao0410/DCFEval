@@ -1,0 +1,8 @@
+ticker,company_name,effective_date,action_type,split_factor,details
+OMN1,Omni Commercial Group,2023-12-05,Quarterly Cash Dividend,1,Regular quarterly cash dividend of $0.38/share declared; price feed reflects price-return close.
+APE2,Apex Commercial Group,2024-05-14,2-for-1 Forward Stock Split,2,Board-approved 2-for-1 forward stock split effective 2024-05-14; historical price feed prior to effective date reflects unadjusted pre-split quotation basis.
+SOL3,Solis Commercial Group,2024-06-18,Annual General Meeting,1,Shareholders ratified independent auditors and elected slate of nine directors.
+HAL6,Halcyon Commercial Group,2024-07-09,10% Common Stock Dividend,1.1,Board-declared 10% stock dividend (0.10 new shares issued per share held) effective 2024-07-09; historical prices prior to effective date are unadjusted.
+VER4,Vertex Commercial Group,2024-09-10,1-for-4 Reverse Stock Split,0.25,Board-approved 1-for-4 reverse stock split (4 old shares consolidated into 1 new share) effective 2024-09-10; historical prices prior to effective date are unadjusted.
+PRI5,Prism Commercial Group,2024-12-31,Shelf Registration (Form S-3),1,Automatic mixed-securities shelf registration filed with SEC; no immediate issuance.
+VEK7,Vektor Commercial Group,2025-07-15,Share Repurchase Authorization,1,Board authorized $500M open-market buyback program over 24 months.

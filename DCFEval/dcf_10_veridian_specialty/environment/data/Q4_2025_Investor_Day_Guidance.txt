@@ -1,0 +1,117 @@
+TRANSCRIPT -- VERIDIAN SPECIALTY CHEM INC. (VERS) Q4 2025 RESULTS & ANNUAL INVESTOR DAY
+Date: February 20, 2026 | Currency: USD (millions unless stated)
+==========================================================================================
+
+[CEO PREPARED REMARKS -- MULTI-YEAR OPERATING PLAN]
+"Entering FY2026E, our continuing Parent platform is well-positioned for durable top-line
+compounding alongside our newly closed January 1 acquisition of Arboris Specialty Solutions Inc.. Audited FY2025
+granular shipment, customer cohort, and facility utilization baselines for our Parent segments
+are published in `raw_operating_ledger.csv` (continuing status records only), and our Parent
+multi-year segment operating framework (volume/customer/capacity drivers, pricing, margins, and
+forward FX curves) is tabulated in Appendix A below. Standalone financial projections for
+Arboris Specialty Solutions Inc. are disclosed in our SEC Form 8-K Item 2.01 filing (as subsequently amended)."
+
+"Regarding capacity constraints in `Industrial Water Treatment`: existing manufacturing lines impose a physical
+shipment ceiling of 47.562 million units/year prior to FY2029E. Before FY2029E,
+annual shipped volume is capped at 47.562M units while underlying unconstrained demand
+continues compounding off prior-year unconstrained demand. Once our expansion commissions at
+the start of FY2029E, the ceiling lifts completely and shipped volume tracks full unconstrained demand."
+
+[APPENDIX A -- PARENT SEGMENT MULTI-YEAR OPERATING FRAMEWORK (FEB 20 INVESTOR DAY BASELINE)]
+  (All rates shown as decimals unless noted; Gross Margin reflects initial Feb 20 deck prior to
+   subsequent Q1/H1 supplier contract updates.)
+
+  Segment 1: Industrial Water Treatment | Driver: volume_price | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.1245 |    0.1146 |    0.1012 |    0.0910 |    0.0809 |    0.0797
+  ASP Growth (decimal)                         |    0.0139 |    0.0253 |    0.0260 |    0.0221 |    0.0225 |    0.0184
+  Segment Gross Margin - Feb Deck (decimal)    |    0.5110 |    0.5042 |    0.4975 |    0.4962 |    0.4950 |    0.4938
+
+  Segment 2: Institutional Hygiene Solutions | Driver: customer_arpu | Billing Ccy: GBP
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Annual Retention Rate (decimal)              |    0.8985 |    0.9010 |    0.9035 |    0.9060 |    0.9085 |    0.9110
+  New Customer Additions (Thousands)           |    119.28 |    115.51 |    159.41 |    171.50 |    163.75 |    109.74
+  ARPU Growth (decimal)                        |    0.0224 |    0.0411 |    0.0478 |    0.0233 |    0.0309 |    0.0243
+  Segment Gross Margin - Feb Deck (decimal)    |    0.4493 |    0.4511 |    0.4529 |    0.4547 |    0.4565 |    0.4583
+  Forward FX (USD per 1 GBP)                   |    1.2498 |    1.2348 |    1.2200 |    1.2054 |    1.1909 |    1.1766
+
+  Segment 3: Performance Polymers | Driver: capacity_util | Billing Ccy: GBP
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Capacity Growth (decimal)                    |    0.0479 |    0.0782 |    0.0493 |    0.0615 |    0.0451 |    0.0721
+  Utilization Rate (decimal)                   |    0.8110 |    0.8250 |    0.8390 |    0.8530 |    0.8670 |    0.8810
+  Rate Growth (decimal)                        |    0.0263 |    0.0297 |    0.0226 |    0.0206 |    0.0219 |    0.0197
+  Segment Gross Margin - Feb Deck (decimal)    |    0.4375 |    0.4427 |    0.4479 |    0.4532 |    0.4584 |    0.4636
+  Forward FX (USD per 1 GBP)                   |    1.2802 |    1.2955 |    1.3111 |    1.3268 |    1.3427 |    1.3589
+
+  Segment 4: Emerging Specialty Platform | Driver: customer_arpu | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Annual Retention Rate (decimal)              |    0.9216 |    0.9241 |    0.9266 |    0.9291 |    0.9316 |    0.9341
+  New Customer Additions (Thousands)           |    307.01 |    286.80 |    342.61 |    294.35 |    237.21 |    395.34
+  ARPU Growth (decimal)                        |    0.0296 |    0.0294 |    0.0296 |    0.0475 |    0.0382 |    0.0443
+  Segment Gross Margin - Feb Deck (decimal)    |    0.4322 |    0.4318 |    0.4315 |    0.4311 |    0.4308 |    0.4304
+
+[CFO PREPARED REMARKS -- PARENT OPEX LEVERAGE, CAPEX & WORKING CAPITAL GUIDANCE]
+"For Parent operating expenses, anchor on FY2025A Continuing Adjusted OpEx ratios (excluding
+Discontinued Operations and One-Time charges in Form 10-K Notes 4 and 15). Sequential annual
+Parent OpEx margin steps below apply to Parent Continuing Revenue (excluding TargetCo, whose
+standalone OpEx, phased cost synergies, and FY2026E integration cost are modeled separately per
+Form 8-K Item 2.01 and any subsequent Form 8-K/A amendments):"
+
+  Year       | Parent R&D YoY | Parent S&M YoY | Parent G&A YoY
+  -----------+----------------+----------------+---------------
+  FY2026E    |      -25.0 bps |      -20.0 bps |      -15.0 bps
+  FY2027E    |      -25.0 bps |      -35.0 bps |      -10.0 bps
+  FY2028E    |      -20.0 bps |      -35.0 bps |      -15.0 bps
+  FY2029E    |       +0.0 bps |      -20.0 bps |       +0.0 bps
+  FY2030E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+  FY2031E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+
+"Parent Capital Expenditures (initial February budget): Maintenance CapEx (% of Parent
+Continuing Revenue) plus Discrete Parent Expansion CapEx (TargetCo maintenance CapEx is modeled
+separately on TargetCo revenue per Form 8-K Item 2.01):"
+  Year       | Parent Maint CapEx % | Initial Feb Expansion CapEx (USDM)
+  -----------+----------------------+-------------------------------------
+  FY2026E    |               6.52% |                                0.00
+  FY2027E    |               6.42% |                            1,296.13
+  FY2028E    |               6.32% |                              460.44
+  FY2029E    |               6.22% |                                0.00
+  FY2030E    |               6.12% |                                0.00
+  FY2031E    |               6.02% |                                0.00
+
+"Consolidated Operating Net Working Capital Guidance (365-day convention):"
+  * Anchor FY2025A Parent Continuing DSO (AR / Parent Cont. Rev x 365), DIO (Inv / Parent Cont.
+    COGS x 365), and DPO (AP / Parent Cont. COGS x 365). Apply the annual step changes below to
+    derive forward consolidated DSO, DIO, and DPO applied to Consolidated Revenue and Consolidated
+    COGS (Parent + TargetCo), measuring FY2026E Change in NWC relative to the January 1, 2026
+    Pro Forma Post-Acquisition Opening NWC (Parent FY2025A + acquired TargetCo AR/Inventory less AP):
+      - DSO annual change: -0.50 days/yr (floor 15.0 days).
+      - DIO annual change: -1.00 days/yr (if FY2025A DIO <= 5.0 days, hold constant; floor 0.0 days).
+      - DPO annual change: +1.00 days/yr (floor 15.0 days).
+  * Other Current Operating Assets % and Accrued Operating Liabilities % apply to Consolidated
+    Revenue (Parent + TargetCo); Deferred Revenue follows Form 10-K Note 1 (ASC 606):
+  Year       | Other_CA% | Accrued% | Deferred Revenue
+  -----------+-----------+----------+-----------------------------
+  FY2026E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+  FY2027E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+  FY2028E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+  FY2029E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+  FY2030E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+  FY2031E    |    0.0200 |   0.1080 | Per Form 10-K Note 1 ASC 606
+
+[CFO Q&A -- INITIAL CAPITAL STRUCTURE & VALUATION PARAMETERS]
+Initial February Target Debt-to-Total-Capital weight (w_D) trajectory:
+  FY2026E: w_D=33.07%, FY2027E: w_D=31.31%, FY2028E: w_D=29.56%, FY2029E: w_D=27.80%, FY2030E: w_D=26.05%, FY2031E: w_D=24.29%
+
+Valuation Benchmarks (US Treasury Yield Curve in `treasury_yield_curve.csv`; FINRA TRACE Bond Prints in `trace_bond_trades.csv`):
+  * Equity Risk Premium (ERP):           5.5200%
+  * Size Premium (SP):                   1.0000%
+  * Sovereign Country Risk Premium (CRP): Per Form 10-K Item 7A (United Kingdom sovereign spread & vol ratio)
+  * Benchmark SOFR (Feb 20 quote):       4.7600%
+  * Perpetuity Terminal Growth Rate (g): 2.8500%
+  * Terminal Exit EV/EBITDA Multiple:    7.88x
+  * Steady-State Terminal RONIC:         18.3400%
+  * Valuation-Date Spot FX Rate:         1.0000 USD per 1 USD

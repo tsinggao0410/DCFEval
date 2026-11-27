@@ -1,0 +1,756 @@
+{
+  "job": "jobs/claude_opus_5_5_v4",
+  "mean_reward": 0.9605,
+  "trials": [
+    {
+      "trial": "dcf_01_helios_industrial__UjVgcMN",
+      "trial_dir": "jobs/claude_opus_5_5_v4/dcf_01_helios_industrial/dcf_01_helios_industrial__UjVgcMN",
+      "task": "dcfeval/dcf_01_helios_industrial",
+      "reward": 0.9333,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 0.733068,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "25/25",
+        "forecast_tax_nol": "15/15",
+        "forecast_nwc_capex_ufcf": "20/20",
+        "forecast_discounting": "20/20",
+        "proforma_bridge": "6/6",
+        "three_stmt_is_cfs": "28/60",
+        "three_stmt_bs": "30/65",
+        "sensitivity_5x5": "35/35"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2416,
+          "gt": 0.2416,
+          "rel_err": 1.1488234940243757e-16
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0843966379993432,
+          "gt": 0.084397,
+          "rel_err": 1.6443531563333665e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 23042.5804382676,
+          "gt": 23042.584183,
+          "rel_err": 1.6250185651990016e-07
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 133984.045809143,
+          "gt": 133984.072205,
+          "rel_err": 1.970102878431803e-07
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 91182.0424551326,
+          "gt": 91182.060419,
+          "rel_err": 1.9701028673302085e-07
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 114224.6228934,
+          "gt": 114224.644602,
+          "rel_err": 1.9004888880312707e-07
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 12.4821700160197,
+          "gt": 12.48217,
+          "rel_err": 1.0003298840132404e-08
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 98823.5712051289,
+          "gt": 98823.595752,
+          "rel_err": 2.4838741883192137e-07
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 409.805131836617,
+          "gt": 409.805135,
+          "rel_err": 6.50586138842875e-09
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 241.147715164603,
+          "gt": 241.147773,
+          "rel_err": 2.4188155694855654e-07
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 241.147715164603,
+          "gt": 241.147773,
+          "rel_err": 2.4188155694855654e-07
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 23042.5804382676,
+          "gt": 23042.584183,
+          "rel_err": 1.6250185651990016e-07
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 126017.567120186,
+          "gt": 126017.593208,
+          "rel_err": 2.0701358654235108e-07
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 85760.502945353,
+          "gt": 85760.520699,
+          "rel_err": 2.070135856376698e-07
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 108803.083383621,
+          "gt": 108803.104882,
+          "rel_err": 1.9758678059077136e-07
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0264270763232244,
+          "gt": 0.026427,
+          "rel_err": 2.07698895108347e-08
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 1216.31,
+          "gt": 1216.31,
+          "rel_err": 0.0
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 93402.0316953492,
+          "gt": 93402.056032,
+          "rel_err": 2.605545105993797e-07
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 409.183033273452,
+          "gt": 409.183036,
+          "rel_err": 7.209718305408958e-09
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 228.264673997198,
+          "gt": 228.264732,
+          "rel_err": 2.533447947043924e-07
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 228.264673997198,
+          "gt": 228.264732,
+          "rel_err": 2.533447947043924e-07
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 9661.170812,
+              "expected_delta": 9661.172715
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 7304.983215,
+              "expected_delta": 7304.984727
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.007787,
+              "expected_delta": 0.007787
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -14411.836803,
+              "expected_delta": -14411.839636
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 1001.771518,
+              "expected_delta": 1001.771461
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    },
+    {
+      "trial": "dcf_05_kestrel_global__jMveTKa",
+      "trial_dir": "jobs/claude_opus_5_5_v4/dcf_05_kestrel_global/dcf_05_kestrel_global__jMveTKa",
+      "task": "dcfeval/dcf_05_kestrel_global",
+      "reward": 0.9482,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 0.792829,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "25/25",
+        "forecast_tax_nol": "15/15",
+        "forecast_nwc_capex_ufcf": "20/20",
+        "forecast_discounting": "20/20",
+        "proforma_bridge": "6/6",
+        "three_stmt_is_cfs": "33/60",
+        "three_stmt_bs": "40/65",
+        "sensitivity_5x5": "35/35"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2416,
+          "gt": 0.2416,
+          "rel_err": 1.1488234940243757e-16
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.0897663097047885,
+          "gt": 0.089766,
+          "rel_err": 3.091981357695083e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 70140.4175736276,
+          "gt": 70140.417585,
+          "rel_err": 1.6205268187123242e-10
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 302535.429992108,
+          "gt": 302535.43005,
+          "rel_err": 1.9220554624497024e-10
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 216191.528060485,
+          "gt": 216191.528102,
+          "rel_err": 1.9220467796878618e-10
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 286331.945634112,
+          "gt": 286331.945687,
+          "rel_err": 1.8482072221843868e-10
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 9.2337101664636,
+          "gt": 9.23371,
+          "rel_err": 1.9450890712045512e-11
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 9574.56349933919,
+          "gt": 9574.563499,
+          "rel_err": 3.7996288889230275e-16
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 257235.822198361,
+          "gt": 257235.823988,
+          "rel_err": 6.955998095755597e-09
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 1742.44064940662,
+          "gt": 1742.44065,
+          "rel_err": 3.9003305890339387e-10
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 147.629603502398,
+          "gt": 147.629604,
+          "rel_err": 6.565968252692873e-09
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 147.629603502398,
+          "gt": 147.629604,
+          "rel_err": 6.565968252692873e-09
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 70140.4175736276,
+          "gt": 70140.417585,
+          "rel_err": 1.6205268187123242e-10
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 290618.745407052,
+          "gt": 290618.745457,
+          "rel_err": 1.7275644467573875e-10
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 198938.740352936,
+          "gt": 198938.740387,
+          "rel_err": 1.7275399379094777e-10
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 269079.157926563,
+          "gt": 269079.157972,
+          "rel_err": 1.6996677194898804e-10
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.00968250744648179,
+          "gt": 0.009683,
+          "rel_err": 4.637087414428663e-11
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 9574.56349933919,
+          "gt": 9574.563499,
+          "rel_err": 3.7996288889230275e-16
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 239983.034490812,
+          "gt": 239983.036273,
+          "rel_err": 7.426134527154134e-09
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 1735.44496181289,
+          "gt": 1735.444963,
+          "rel_err": 4.445376903095358e-10
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 138.283287440081,
+          "gt": 138.283288,
+          "rel_err": 6.9815956521434866e-09
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 138.283287440081,
+          "gt": 138.283288,
+          "rel_err": 6.9815956521434866e-09
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 12525.032304,
+              "expected_delta": 12525.032306
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 22428.26836,
+              "expected_delta": 22428.268364
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.008208,
+              "expected_delta": 0.008208
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -31626.307297,
+              "expected_delta": -31626.307303
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 5365.433547,
+              "expected_delta": 5365.433547
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    },
+    {
+      "trial": "dcf_09_stratos_rail__XtXd2Rv",
+      "trial_dir": "jobs/claude_opus_5_5_v4/dcf_09_stratos_rail/dcf_09_stratos_rail__XtXd2Rv",
+      "task": "dcfeval/dcf_09_stratos_rail",
+      "reward": 1.0,
+      "l0": true,
+      "l1": 1.0,
+      "l2": 1.0,
+      "l3_err": 1.0,
+      "l3_fml": 1.0,
+      "l3_bs": 1.0,
+      "l4": 1.0,
+      "failure_reason": null,
+      "error_cells": [],
+      "l2_summary": {
+        "wacc_intermediates": "5/5",
+        "forecast_operating": "35/35",
+        "forecast_tax_nol": "21/21",
+        "forecast_nwc_capex_ufcf": "28/28",
+        "forecast_discounting": "28/28",
+        "proforma_bridge": "6/6",
+        "three_stmt_is_cfs": "84/84",
+        "three_stmt_bs": "91/91",
+        "sensitivity_5x5": "35/35"
+      },
+      "l1_checks": {
+        "blended_tax": {
+          "cell": "B10",
+          "passed": true,
+          "pred": 0.2495,
+          "gt": 0.2495,
+          "rel_err": 0.0
+        },
+        "terminal_wacc": {
+          "cell": "B16",
+          "passed": true,
+          "pred": 0.089027104264971,
+          "gt": 0.089027,
+          "rel_err": 1.5588272720305556e-16
+        },
+        "pgm_sum_pv_ufcf": {
+          "cell": "B39",
+          "passed": true,
+          "pred": 57842.9088649189,
+          "gt": 57842.91196,
+          "rel_err": 5.350357103039238e-08
+        },
+        "pgm_tv": {
+          "cell": "B40",
+          "passed": true,
+          "pred": 203436.836713036,
+          "gt": 203436.848568,
+          "rel_err": 5.827338915942226e-08
+        },
+        "pgm_pv_tv": {
+          "cell": "B41",
+          "passed": true,
+          "pred": 120847.282967867,
+          "gt": 120847.29001,
+          "rel_err": 5.8273386104595095e-08
+        },
+        "pgm_ev": {
+          "cell": "B42",
+          "passed": true,
+          "pred": 178690.191832786,
+          "gt": 178690.20197,
+          "rel_err": 5.672937254244499e-08
+        },
+        "implied_exit_mult": {
+          "cell": "B43",
+          "passed": true,
+          "pred": 8.44802122626318,
+          "gt": 8.448021,
+          "rel_err": 1.5014202104492276e-09
+        },
+        "pgm_nci_in_bridge": {
+          "cell": "B47",
+          "passed": true,
+          "pred": 5148.96870573914,
+          "gt": 5148.969975,
+          "rel_err": 2.46593693424454e-07
+        },
+        "pgm_equity_value": {
+          "cell": "B49",
+          "passed": true,
+          "pred": 152464.415677046,
+          "gt": 152464.424544,
+          "rel_err": 5.815966845794027e-08
+        },
+        "pgm_diluted_shares": {
+          "cell": "B50",
+          "passed": true,
+          "pred": 885.365614469623,
+          "gt": 885.365616,
+          "rel_err": 1.685299089458956e-09
+        },
+        "pgm_price_rc": {
+          "cell": "B51",
+          "passed": true,
+          "pred": 172.205033926442,
+          "gt": 172.205044,
+          "rel_err": 5.647436547066652e-08
+        },
+        "pgm_price_final": {
+          "cell": "B52",
+          "passed": true,
+          "pred": 192.869637997615,
+          "gt": 192.869649,
+          "rel_err": 5.647436585380841e-08
+        },
+        "exit_sum_pv_ufcf": {
+          "cell": "C39",
+          "passed": true,
+          "pred": 57842.9088649189,
+          "gt": 57842.91196,
+          "rel_err": 5.350357103039238e-08
+        },
+        "exit_tv": {
+          "cell": "C40",
+          "passed": true,
+          "pred": 202762.057438799,
+          "gt": 202762.06895,
+          "rel_err": 5.6771966224281946e-08
+        },
+        "exit_pv_tv": {
+          "cell": "C41",
+          "passed": true,
+          "pred": 115418.291480413,
+          "gt": 115418.298033,
+          "rel_err": 5.6771964437351416e-08
+        },
+        "exit_ev": {
+          "cell": "C42",
+          "passed": true,
+          "pred": 173261.200345331,
+          "gt": 173261.209993,
+          "rel_err": 5.568082305997204e-08
+        },
+        "implied_tgr": {
+          "cell": "C43",
+          "passed": true,
+          "pred": 0.0149179993173194,
+          "gt": 0.014918,
+          "rel_err": 1.7860584915316835e-09
+        },
+        "exit_nci_in_bridge": {
+          "cell": "C47",
+          "passed": true,
+          "pred": 5148.96870573914,
+          "gt": 5148.969975,
+          "rel_err": 2.46593693424454e-07
+        },
+        "exit_equity_value": {
+          "cell": "C49",
+          "passed": true,
+          "pred": 147035.424189592,
+          "gt": 147035.432567,
+          "rel_err": 5.6976899770026315e-08
+        },
+        "exit_diluted_shares": {
+          "cell": "C50",
+          "passed": true,
+          "pred": 884.419354194166,
+          "gt": 884.419356,
+          "rel_err": 1.710157116928755e-09
+        },
+        "exit_price_rc": {
+          "cell": "C51",
+          "passed": true,
+          "pred": 166.25079889117,
+          "gt": 166.250808,
+          "rel_err": 5.5266737765561546e-08
+        },
+        "exit_price_final": {
+          "cell": "C52",
+          "passed": true,
+          "pred": 186.20089475811,
+          "gt": 186.200905,
+          "rel_err": 5.5266740116217815e-08
+        }
+      },
+      "l3_bs_imbalances": [],
+      "l4_checks": {
+        "tgr_plus_50bps": {
+          "input_cell": "B6",
+          "delta_input": 0.005,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 6009.300628,
+              "expected_delta": 6009.300979
+            }
+          },
+          "passed": true
+        },
+        "exit_mult_plus_1x": {
+          "input_cell": "B7",
+          "delta_input": 1.0,
+          "targets": {
+            "ev_exit": {
+              "passed": true,
+              "cell": "C42",
+              "actual_delta": 13707.635568,
+              "expected_delta": 13707.636346
+            }
+          },
+          "passed": true
+        },
+        "rf_plus_100bps": {
+          "input_cell": "B4",
+          "delta_input": 0.01,
+          "targets": {
+            "terminal_wacc": {
+              "passed": true,
+              "cell": "B16",
+              "actual_delta": 0.008381,
+              "expected_delta": 0.008381
+            },
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": -19448.848227,
+              "expected_delta": -19448.849356
+            }
+          },
+          "passed": true
+        },
+        "seg0_growth_plus_100bps": {
+          "input_cell": "B8",
+          "delta_input": 0.01,
+          "targets": {
+            "ev_pgm": {
+              "passed": true,
+              "cell": "B42",
+              "actual_delta": 2257.727475,
+              "expected_delta": 2257.727478
+            }
+          },
+          "post_shock_bs_balance": {
+            "passed": true,
+            "all_balanced": true,
+            "assets_moved": true,
+            "max_diff": 0.0
+          },
+          "passed": true
+        }
+      },
+      "exception": null
+    }
+  ]
+}

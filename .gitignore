@@ -1,0 +1,27 @@
+# Python & Virtualenvs
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Raw SEC cache & temp build files
+.cache/
+tmp/
+*.tmp
+*.log
+
+# Harbor run logs & local artifacts (keep summary reports in results/)
+jobs/
+.harbor/
+
+# macOS AppleDouble & Finder files (especially on exFAT)
+.DS_Store
+._*
+
+# Secrets / local env
+.env
+.env.local
+*.key
+*.pem

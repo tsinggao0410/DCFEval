@@ -1,0 +1,151 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Industrial Water Treatment,volume_price,Q1_2025,North_America,Industrial_No_Dir_Q1,Continuing,USD,1.7172,,299.9021
+OP-1002,Industrial Water Treatment,volume_price,Q1_2025,North_America,Industrial_No_Cha_Q1,Continuing,USD,1.7554,,286.8106
+OP-1003,Industrial Water Treatment,volume_price,Q1_2025,North_America,Industrial_No_OEM_Q1,Continuing,USD,0.9428,,156.9419
+OP-1004,Industrial Water Treatment,volume_price,Q1_2025,EMEA,Industrial_EM_Dir_Q1,Continuing,USD,1.5986,,288.6457
+OP-1005,Industrial Water Treatment,volume_price,Q1_2025,EMEA,Industrial_EM_Cha_Q1,Continuing,USD,0.6129,,96.1639
+OP-1006,Industrial Water Treatment,volume_price,Q1_2025,EMEA,Industrial_EM_OEM_Q1,Continuing,USD,1.1732,,189.3430
+OP-1007,Industrial Water Treatment,volume_price,Q1_2025,APAC,Industrial_AP_Dir_Q1,Continuing,USD,1.6133,,287.6313
+OP-1008,Industrial Water Treatment,volume_price,Q1_2025,APAC,Industrial_AP_Cha_Q1,Continuing,USD,1.7247,,281.8025
+OP-1009,Industrial Water Treatment,volume_price,Q1_2025,APAC,Industrial_AP_OEM_Q1,Continuing,USD,0.9897,,170.8501
+OP-1010,Industrial Water Treatment,volume_price,Q2_2025,North_America,Industrial_No_Dir_Q2,Continuing,USD,0.6401,,114.2172
+OP-1011,Industrial Water Treatment,volume_price,Q2_2025,North_America,Industrial_No_Cha_Q2,Continuing,USD,1.3983,,231.7008
+OP-1012,Industrial Water Treatment,volume_price,Q2_2025,North_America,Industrial_No_OEM_Q2,Continuing,USD,1.1514,,187.5715
+OP-1013,Industrial Water Treatment,volume_price,Q2_2025,EMEA,Industrial_EM_Dir_Q2,Continuing,USD,0.8843,,135.6247
+OP-1014,Industrial Water Treatment,volume_price,Q2_2025,EMEA,Industrial_EM_Cha_Q2,Continuing,USD,1.2723,,225.3031
+OP-1015,Industrial Water Treatment,volume_price,Q2_2025,EMEA,Industrial_EM_OEM_Q2,Continuing,USD,1.1595,,208.1901
+OP-1016,Industrial Water Treatment,volume_price,Q2_2025,APAC,Industrial_AP_Dir_Q2,Continuing,USD,0.6213,,94.5496
+OP-1017,Industrial Water Treatment,volume_price,Q2_2025,APAC,Industrial_AP_Cha_Q2,Continuing,USD,0.6881,,112.7946
+OP-1018,Industrial Water Treatment,volume_price,Q2_2025,APAC,Industrial_AP_OEM_Q2,Continuing,USD,0.7442,,129.2429
+OP-1019,Industrial Water Treatment,volume_price,Q3_2025,North_America,Industrial_No_Dir_Q3,Continuing,USD,1.2519,,229.1966
+OP-1020,Industrial Water Treatment,volume_price,Q3_2025,North_America,Industrial_No_Cha_Q3,Continuing,USD,1.1016,,177.2559
+OP-1021,Industrial Water Treatment,volume_price,Q3_2025,North_America,Industrial_No_OEM_Q3,Continuing,USD,1.3798,,228.5452
+OP-1022,Industrial Water Treatment,volume_price,Q3_2025,EMEA,Industrial_EM_Dir_Q3,Continuing,USD,0.8872,,156.8781
+OP-1023,Industrial Water Treatment,volume_price,Q3_2025,EMEA,Industrial_EM_Cha_Q3,Continuing,USD,0.6918,,112.5424
+OP-1024,Industrial Water Treatment,volume_price,Q3_2025,EMEA,Industrial_EM_OEM_Q3,Continuing,USD,0.9381,,152.7560
+OP-1025,Industrial Water Treatment,volume_price,Q3_2025,APAC,Industrial_AP_Dir_Q3,Continuing,USD,1.3550,,236.7854
+OP-1026,Industrial Water Treatment,volume_price,Q3_2025,APAC,Industrial_AP_Cha_Q3,Continuing,USD,1.0803,,168.2612
+OP-1027,Industrial Water Treatment,volume_price,Q3_2025,APAC,Industrial_AP_OEM_Q3,Continuing,USD,0.9456,,149.4997
+OP-1028,Industrial Water Treatment,volume_price,Q4_2025,North_America,Industrial_No_Dir_Q4,Continuing,USD,0.5918,,99.7052
+OP-1029,Industrial Water Treatment,volume_price,Q4_2025,North_America,Industrial_No_Cha_Q4,Continuing,USD,1.7328,,295.4717
+OP-1030,Industrial Water Treatment,volume_price,Q4_2025,North_America,Industrial_No_OEM_Q4,Continuing,USD,1.3583,,231.4488
+OP-1031,Industrial Water Treatment,volume_price,Q4_2025,EMEA,Industrial_EM_Dir_Q4,Continuing,USD,1.4181,,219.0845
+OP-1032,Industrial Water Treatment,volume_price,Q4_2025,EMEA,Industrial_EM_Cha_Q4,Continuing,USD,1.2694,,202.6615
+OP-1033,Industrial Water Treatment,volume_price,Q4_2025,EMEA,Industrial_EM_OEM_Q4,Continuing,USD,1.4722,,240.1160
+OP-1034,Industrial Water Treatment,volume_price,Q4_2025,APAC,Industrial_AP_Dir_Q4,Continuing,USD,1.3822,,221.5960
+OP-1035,Industrial Water Treatment,volume_price,Q4_2025,APAC,Industrial_AP_Cha_Q4,Continuing,USD,0.5992,,105.3621
+OP-1036,Industrial Water Treatment,volume_price,Q4_2025,APAC,Industrial_AP_OEM_Q4,Continuing,USD,1.0014,,167.1681
+OP-1037,Industrial Water Treatment,volume_price,Q1_2025,EMEA,Divested_H_Q1,Divested_Hardware_Unit,USD,0.6172,,91.8883
+OP-1038,Industrial Water Treatment,volume_price,Q2_2025,APAC,Divested_H_Q2,Divested_Hardware_Unit,USD,0.6172,,91.8883
+OP-1039,Industrial Water Treatment,volume_price,Q3_2025,EMEA,Divested_H_Q3,Divested_Hardware_Unit,USD,0.6172,,91.8883
+OP-1040,Industrial Water Treatment,volume_price,Q1_2025,North_America,Free_Pilot_Q1,Free_Pilot_Unbilled,USD,0.4389,,0.0000
+OP-1041,Industrial Water Treatment,volume_price,Q2_2025,APAC,Free_Pilot_Q2,Free_Pilot_Unbilled,USD,0.4389,,0.0000
+OP-1042,Industrial Water Treatment,volume_price,Q3_2025,EMEA,Free_Pilot_Q3,Free_Pilot_Unbilled,USD,0.4389,,0.0000
+OP-1043,Industrial Water Treatment,volume_price,Q1_2025,North_America,VOIDED_INV_Q1,VOIDED_INVOICE,USD,0.3840,,59.7274
+OP-1044,Industrial Water Treatment,volume_price,Q2_2025,North_America,VOIDED_INV_Q2,VOIDED_INVOICE,USD,0.3840,,59.7274
+OP-1045,Industrial Water Treatment,volume_price,Q3_2025,North_America,VOIDED_INV_Q3,VOIDED_INVOICE,USD,0.3840,,59.7274
+OP-1046,Industrial Water Treatment,volume_price,Q1_2025,North_America,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,USD,0.4937,,78.1050
+OP-1047,Industrial Water Treatment,volume_price,Q2_2025,APAC,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,USD,0.4937,,78.1050
+OP-1048,Industrial Water Treatment,volume_price,Q3_2025,APAC,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,USD,0.4937,,78.1050
+OP-1049,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,GBP,47.5980,,280.9943
+OP-1050,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,GBP,26.4077,,154.1023
+OP-1051,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,GBP,26.6214,,129.8193
+OP-1052,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,GBP,24.6193,,133.5051
+OP-1053,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,GBP,46.5826,,265.1549
+OP-1054,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,GBP,31.9582,,198.9393
+OP-1055,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,GBP,44.7701,,253.4956
+OP-1056,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,GBP,27.0829,,177.5977
+OP-1057,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,GBP,37.7678,,211.9011
+OP-1058,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,GBP,19.2148,,98.9841
+OP-1059,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,GBP,36.5338,,243.6728
+OP-1060,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,GBP,25.0232,,158.9313
+OP-1061,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,GBP,23.0183,,117.8709
+OP-1062,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,GBP,17.8941,,108.2577
+OP-1063,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,GBP,45.7845,,241.7062
+OP-1064,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,GBP,20.2438,,112.5212
+OP-1065,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,GBP,23.8601,,114.6622
+OP-1066,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,GBP,23.1709,,121.2789
+OP-1067,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,GBP,21.7558,,117.1266
+OP-1068,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,GBP,21.9850,,126.5356
+OP-1069,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,GBP,31.4990,,159.5175
+OP-1070,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,GBP,38.9282,,194.4548
+OP-1071,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,GBP,38.9388,,221.9931
+OP-1072,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,GBP,18.3035,,120.1073
+OP-1073,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,GBP,26.0601,,168.4873
+OP-1074,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,GBP,26.4166,,144.8072
+OP-1075,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,GBP,29.0115,,146.4482
+OP-1076,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,GBP,17.3561,,0.0000
+OP-1077,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,GBP,17.3561,,0.0000
+OP-1078,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,GBP,17.3561,,0.0000
+OP-1079,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,GBP,12.8168,,0.0000
+OP-1080,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,GBP,12.8168,,0.0000
+OP-1081,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,GBP,12.8168,,0.0000
+OP-1082,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,GBP,5.8744,,31.6601
+OP-1083,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,GBP,5.8744,,31.6601
+OP-1084,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,GBP,5.8744,,31.6601
+OP-1085,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,GBP,4.8063,,25.6296
+OP-1086,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,GBP,4.8063,,25.6296
+OP-1087,Institutional Hygiene Solutions,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,GBP,4.8063,,25.6296
+OP-1088,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_01_North_America,Continuing,GBP,1.4242,1.1228,140.3837
+OP-1089,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_02_EMEA,Continuing,GBP,2.7298,2.0848,275.0838
+OP-1090,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_03_APAC,Continuing,GBP,1.6260,1.2429,164.3222
+OP-1091,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_04_North_America,Continuing,GBP,1.8023,1.4188,176.0399
+OP-1092,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_05_EMEA,Continuing,GBP,1.9091,1.4751,190.3369
+OP-1093,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_06_APAC,Continuing,GBP,2.3754,1.9082,261.5621
+OP-1094,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_07_North_America,Continuing,GBP,2.5031,2.0008,247.6577
+OP-1095,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_08_EMEA,Continuing,GBP,1.9731,1.6962,219.4057
+OP-1096,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_09_APAC,Continuing,GBP,2.4153,1.9552,254.0371
+OP-1097,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_10_North_America,Continuing,GBP,2.3538,1.9360,261.7605
+OP-1098,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_11_EMEA,Continuing,GBP,1.2908,1.0498,134.4321
+OP-1099,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_12_APAC,Continuing,GBP,2.1153,1.6219,217.9302
+OP-1100,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_13_North_America,Continuing,GBP,2.7272,2.1817,288.5272
+OP-1101,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_14_EMEA,Continuing,GBP,1.8924,1.5377,202.4216
+OP-1102,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_15_APAC,Continuing,GBP,1.1882,0.9321,127.6168
+OP-1103,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Facility_16_North_America,Continuing,GBP,1.9238,1.4995,197.1088
+OP-1104,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Facility_17_EMEA,Continuing,GBP,1.7862,1.5006,198.5616
+OP-1105,Performance Polymers,capacity_util,FY2025_FullYear,APAC,Facility_18_APAC,Continuing,GBP,2.6290,2.0579,271.1870
+OP-1106,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Fac_Divested_North_America,Divested_Hardware_Unit,GBP,1.0999,0.8767,114.8512
+OP-1107,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Fac_Divested_EMEA,Divested_Hardware_Unit,GBP,1.0999,0.8767,114.8512
+OP-1108,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Fac_INTERCOM_North_America,INTERCOMPANY_TRANSFER,GBP,0.7333,0.5844,76.5675
+OP-1109,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Fac_INTERCOM_EMEA,INTERCOMPANY_TRANSFER,GBP,0.7333,0.5844,76.5675
+OP-1110,Performance Polymers,capacity_util,FY2025_FullYear,North_America,Fac_VOIDED_I_North_America,VOIDED_INVOICE,GBP,0.4583,0.3653,47.8547
+OP-1111,Performance Polymers,capacity_util,FY2025_FullYear,EMEA,Fac_VOIDED_I_EMEA,VOIDED_INVOICE,GBP,0.4583,0.3653,47.8547
+OP-1112,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,USD,56.4801,,142.7495
+OP-1113,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,USD,51.3720,,160.0602
+OP-1114,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,USD,74.7003,,231.0998
+OP-1115,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,USD,89.3675,,281.9852
+OP-1116,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,USD,56.8486,,150.9254
+OP-1117,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,USD,49.3932,,132.7872
+OP-1118,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,USD,39.6051,,116.6904
+OP-1119,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,USD,38.2343,,115.2934
+OP-1120,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,USD,102.6003,,362.7566
+OP-1121,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,USD,53.3930,,176.2047
+OP-1122,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,USD,81.4951,,253.1949
+OP-1123,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,USD,69.1731,,234.5887
+OP-1124,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,USD,43.3337,,128.5101
+OP-1125,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,USD,87.1151,,245.7311
+OP-1126,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,USD,67.9697,,244.1714
+OP-1127,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,USD,89.1031,,293.4391
+OP-1128,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,USD,45.3028,,142.2858
+OP-1129,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,USD,93.3902,,322.2825
+OP-1130,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,USD,96.4184,,244.7588
+OP-1131,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,USD,53.7472,,138.3514
+OP-1132,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,USD,66.2627,,221.1102
+OP-1133,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,USD,36.9923,,125.6962
+OP-1134,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,USD,82.1457,,227.1882
+OP-1135,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,USD,88.1200,,272.0625
+OP-1136,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,USD,40.6137,,117.4914
+OP-1137,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,USD,72.5010,,207.1091
+OP-1138,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,USD,68.5118,,240.6315
+OP-1139,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,USD,38.8741,,0.0000
+OP-1140,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,USD,38.8741,,0.0000
+OP-1141,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,USD,38.8741,,0.0000
+OP-1142,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,USD,28.7070,,0.0000
+OP-1143,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,USD,28.7070,,0.0000
+OP-1144,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,USD,28.7070,,0.0000
+OP-1145,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,USD,13.1574,,38.7041
+OP-1146,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,USD,13.1574,,38.7041
+OP-1147,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,USD,13.1574,,38.7041
+OP-1148,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,USD,10.7651,,31.3319
+OP-1149,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,USD,10.7651,,31.3319
+OP-1150,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,USD,10.7651,,31.3319

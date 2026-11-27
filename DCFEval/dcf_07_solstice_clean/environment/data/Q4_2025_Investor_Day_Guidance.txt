@@ -1,0 +1,109 @@
+TRANSCRIPT -- SOLSTICE GRID POWER HOLDINGS (SOLC) Q4 2025 RESULTS & ANNUAL INVESTOR DAY
+Date: February 20, 2026 | Currency: USD (millions unless stated)
+==========================================================================================
+
+[CEO PREPARED REMARKS -- MULTI-YEAR OPERATING PLAN]
+"Entering FY2026E, our continuing Parent platform is well-positioned for durable top-line
+compounding alongside our newly closed January 1 acquisition of Solvex Clean Solutions Inc.. Audited FY2025
+granular shipment, customer cohort, and facility utilization baselines for our Parent segments
+are published in `raw_operating_ledger.csv` (continuing status records only), and our Parent
+multi-year segment operating framework (volume/customer/capacity drivers, pricing, margins, and
+forward FX curves) is tabulated in Appendix A below. Standalone financial projections for
+Solvex Clean Solutions Inc. are disclosed in our SEC Form 8-K Item 2.01 filing (as subsequently amended)."
+
+"Regarding capacity constraints in `Grid Battery Storage`: existing manufacturing lines impose a physical
+shipment ceiling of 21.774 million units/year prior to FY2029E. Before FY2029E,
+annual shipped volume is capped at 21.774M units while underlying unconstrained demand
+continues compounding off prior-year unconstrained demand. Once our expansion commissions at
+the start of FY2029E, the ceiling lifts completely and shipped volume tracks full unconstrained demand."
+
+[APPENDIX A -- PARENT SEGMENT MULTI-YEAR OPERATING FRAMEWORK (FEB 20 INVESTOR DAY BASELINE)]
+  (All rates shown as decimals unless noted; Gross Margin reflects initial Feb 20 deck prior to
+   subsequent Q1/H1 supplier contract updates.)
+
+  Segment 1: Utility-Scale Solar & Wind | Driver: capacity_util | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Capacity Growth (decimal)                    |    0.0645 |    0.0549 |    0.0608 |    0.0794 |    0.0845 |    0.0615
+  Utilization Rate (decimal)                   |    0.7980 |    0.8120 |    0.8260 |    0.8400 |    0.8540 |    0.8680
+  Rate Growth (decimal)                        |    0.0235 |    0.0270 |    0.0250 |    0.0199 |    0.0223 |    0.0200
+  Segment Gross Margin - Feb Deck (decimal)    |    0.6912 |    0.6871 |    0.6829 |    0.6830 |    0.6831 |    0.6832
+
+  Segment 2: Grid Battery Storage | Driver: volume_price | Billing Ccy: EUR
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.0858 |    0.0774 |    0.0690 |    0.0632 |    0.0565 |    0.0402
+  ASP Growth (decimal)                         |    0.0156 |    0.0195 |    0.0148 |    0.0135 |    0.0174 |    0.0226
+  Segment Gross Margin - Feb Deck (decimal)    |    0.5956 |    0.5937 |    0.5917 |    0.5898 |    0.5879 |    0.5859
+  Forward FX (USD per 1 EUR)                   |    1.0655 |    1.0463 |    1.0275 |    1.0090 |    0.9908 |    0.9730
+
+  Segment 3: Commercial PPA Services | Driver: customer_arpu | Billing Ccy: GBP
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E |   FY2031E
+  ----------------------------------------------------------------------------------------------------------------------
+  Annual Retention Rate (decimal)              |    0.9473 |    0.9498 |    0.9523 |    0.9548 |    0.9573 |    0.9598
+  New Customer Additions (Thousands)           |    210.31 |    159.25 |    180.65 |    167.11 |    169.37 |    242.01
+  ARPU Growth (decimal)                        |    0.0257 |    0.0381 |    0.0411 |    0.0460 |    0.0455 |    0.0364
+  Segment Gross Margin - Feb Deck (decimal)    |    0.5968 |    0.5987 |    0.6007 |    0.6026 |    0.6045 |    0.6064
+  Forward FX (USD per 1 GBP)                   |    1.2802 |    1.2955 |    1.3111 |    1.3268 |    1.3427 |    1.3589
+
+[CFO PREPARED REMARKS -- PARENT OPEX LEVERAGE, CAPEX & WORKING CAPITAL GUIDANCE]
+"For Parent operating expenses, anchor on FY2025A Continuing Adjusted OpEx ratios (excluding
+Discontinued Operations and One-Time charges in Form 10-K Notes 4 and 15). Sequential annual
+Parent OpEx margin steps below apply to Parent Continuing Revenue (excluding TargetCo, whose
+standalone OpEx, phased cost synergies, and FY2026E integration cost are modeled separately per
+Form 8-K Item 2.01 and any subsequent Form 8-K/A amendments):"
+
+  Year       | Parent R&D YoY | Parent S&M YoY | Parent G&A YoY
+  -----------+----------------+----------------+---------------
+  FY2026E    |      -15.0 bps |      -30.0 bps |      -20.0 bps
+  FY2027E    |      -15.0 bps |      -35.0 bps |      -20.0 bps
+  FY2028E    |      -15.0 bps |      -35.0 bps |      -20.0 bps
+  FY2029E    |       +0.0 bps |      -20.0 bps |       +0.0 bps
+  FY2030E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+  FY2031E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+
+"Parent Capital Expenditures (initial February budget): Maintenance CapEx (% of Parent
+Continuing Revenue) plus Discrete Parent Expansion CapEx (TargetCo maintenance CapEx is modeled
+separately on TargetCo revenue per Form 8-K Item 2.01):"
+  Year       | Parent Maint CapEx % | Initial Feb Expansion CapEx (USDM)
+  -----------+----------------------+-------------------------------------
+  FY2026E    |               8.80% |                                0.00
+  FY2027E    |               8.70% |                            1,402.39
+  FY2028E    |               8.60% |                              398.88
+  FY2029E    |               8.50% |                                0.00
+  FY2030E    |               8.40% |                                0.00
+  FY2031E    |               8.30% |                                0.00
+
+"Consolidated Operating Net Working Capital Guidance (365-day convention):"
+  * Anchor FY2025A Parent Continuing DSO (AR / Parent Cont. Rev x 365), DIO (Inv / Parent Cont.
+    COGS x 365), and DPO (AP / Parent Cont. COGS x 365). Apply the annual step changes below to
+    derive forward consolidated DSO, DIO, and DPO applied to Consolidated Revenue and Consolidated
+    COGS (Parent + TargetCo), measuring FY2026E Change in NWC relative to the January 1, 2026
+    Pro Forma Post-Acquisition Opening NWC (Parent FY2025A + acquired TargetCo AR/Inventory less AP):
+      - DSO annual change: -0.75 days/yr (floor 15.0 days).
+      - DIO annual change: +0.00 days/yr (if FY2025A DIO <= 5.0 days, hold constant; floor 0.0 days).
+      - DPO annual change: +0.75 days/yr (floor 15.0 days).
+  * Other Current Operating Assets % and Accrued Operating Liabilities % apply to Consolidated
+    Revenue (Parent + TargetCo); Deferred Revenue follows Form 10-K Note 1 (ASC 606):
+  Year       | Other_CA% | Accrued% | Deferred Revenue
+  -----------+-----------+----------+-----------------------------
+  FY2026E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2027E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2028E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2029E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2030E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2031E    |    0.0600 |   0.1250 | Per Form 10-K Note 1 ASC 606
+
+[CFO Q&A -- INITIAL CAPITAL STRUCTURE & VALUATION PARAMETERS]
+Initial February Target Debt-to-Total-Capital weight (w_D) trajectory:
+  FY2026E: w_D=39.18%, FY2027E: w_D=36.78%, FY2028E: w_D=34.37%, FY2029E: w_D=31.97%, FY2030E: w_D=29.56%, FY2031E: w_D=27.16%
+
+Valuation Benchmarks (US Treasury Yield Curve in `treasury_yield_curve.csv`; FINRA TRACE Bond Prints in `trace_bond_trades.csv`):
+  * Equity Risk Premium (ERP):           5.2600%
+  * Size Premium (SP):                   0.7500%
+  * Sovereign Country Risk Premium (CRP): Per Form 10-K Item 7A (Italy sovereign spread & vol ratio)
+  * Benchmark SOFR (Feb 20 quote):       3.9500%
+  * Perpetuity Terminal Growth Rate (g): 2.7100%
+  * Terminal Exit EV/EBITDA Multiple:    8.01x
+  * Steady-State Terminal RONIC:         19.0900%
+  * Valuation-Date Spot FX Rate:         1.0000 USD per 1 USD

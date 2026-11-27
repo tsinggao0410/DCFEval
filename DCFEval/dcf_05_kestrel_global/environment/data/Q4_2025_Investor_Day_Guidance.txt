@@ -1,0 +1,105 @@
+TRANSCRIPT -- KESTREL APPAREL & LIFESTYLE GROUP (KESG) Q4 2025 RESULTS & ANNUAL INVESTOR DAY
+Date: February 20, 2026 | Currency: USD (millions unless stated)
+==========================================================================================
+
+[CEO PREPARED REMARKS -- MULTI-YEAR OPERATING PLAN]
+"Entering FY2026E, our continuing Parent platform is well-positioned for durable top-line
+compounding alongside our newly closed January 1 acquisition of Aethel Global Solutions Inc.. Audited FY2025
+granular shipment, customer cohort, and facility utilization baselines for our Parent segments
+are published in `raw_operating_ledger.csv` (continuing status records only), and our Parent
+multi-year segment operating framework (volume/customer/capacity drivers, pricing, margins, and
+forward FX curves) is tabulated in Appendix A below. Standalone financial projections for
+Aethel Global Solutions Inc. are disclosed in our SEC Form 8-K Item 2.01 filing (as subsequently amended)."
+
+"Regarding capacity constraints in `Performance Footwear`: existing manufacturing lines impose a physical
+shipment ceiling of 63.277 million units/year prior to FY2029E. Before FY2029E,
+annual shipped volume is capped at 63.277M units while underlying unconstrained demand
+continues compounding off prior-year unconstrained demand. Once our expansion commissions at
+the start of FY2029E, the ceiling lifts completely and shipped volume tracks full unconstrained demand."
+
+[APPENDIX A -- PARENT SEGMENT MULTI-YEAR OPERATING FRAMEWORK (FEB 20 INVESTOR DAY BASELINE)]
+  (All rates shown as decimals unless noted; Gross Margin reflects initial Feb 20 deck prior to
+   subsequent Q1/H1 supplier contract updates.)
+
+  Segment 1: Performance Footwear | Driver: volume_price | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.1096 |    0.0986 |    0.0895 |    0.0825 |    0.0758
+  ASP Growth (decimal)                         |    0.0235 |    0.0125 |    0.0138 |    0.0142 |    0.0149
+  Segment Gross Margin - Feb Deck (decimal)    |    0.3889 |    0.3986 |    0.4084 |    0.4119 |    0.4154
+
+  Segment 2: Technical Apparel | Driver: volume_price | Billing Ccy: INR
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.0681 |    0.0618 |    0.0535 |    0.0457 |    0.0351
+  ASP Growth (decimal)                         |    0.0291 |    0.0125 |    0.0189 |    0.0200 |    0.0207
+  Segment Gross Margin - Feb Deck (decimal)    |    0.3987 |    0.3999 |    0.4011 |    0.4023 |    0.4035
+  Forward FX (USD per 1 INR)                   |    0.0119 |    0.0117 |    0.0116 |    0.0114 |    0.0113
+
+  Segment 3: Direct-to-Consumer Membership | Driver: customer_arpu | Billing Ccy: EUR
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Annual Retention Rate (decimal)              |    0.8931 |    0.8956 |    0.8981 |    0.9006 |    0.9031
+  New Customer Additions (Thousands)           |    182.60 |    193.83 |    173.16 |    178.49 |    190.13
+  ARPU Growth (decimal)                        |    0.0399 |    0.0266 |    0.0352 |    0.0326 |    0.0307
+  Segment Gross Margin - Feb Deck (decimal)    |    0.3860 |    0.3855 |    0.3849 |    0.3843 |    0.3837
+  Forward FX (USD per 1 EUR)                   |    1.1045 |    1.1244 |    1.1447 |    1.1653 |    1.1862
+
+[CFO PREPARED REMARKS -- PARENT OPEX LEVERAGE, CAPEX & WORKING CAPITAL GUIDANCE]
+"For Parent operating expenses, anchor on FY2025A Continuing Adjusted OpEx ratios (excluding
+Discontinued Operations and One-Time charges in Form 10-K Notes 4 and 15). Sequential annual
+Parent OpEx margin steps below apply to Parent Continuing Revenue (excluding TargetCo, whose
+standalone OpEx, phased cost synergies, and FY2026E integration cost are modeled separately per
+Form 8-K Item 2.01 and any subsequent Form 8-K/A amendments):"
+
+  Year       | Parent R&D YoY | Parent S&M YoY | Parent G&A YoY
+  -----------+----------------+----------------+---------------
+  FY2026E    |      -20.0 bps |      -20.0 bps |      -10.0 bps
+  FY2027E    |      -20.0 bps |      -30.0 bps |      -20.0 bps
+  FY2028E    |      -15.0 bps |      -20.0 bps |      -15.0 bps
+  FY2029E    |       +0.0 bps |      -30.0 bps |       +0.0 bps
+  FY2030E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+
+"Parent Capital Expenditures (initial February budget): Maintenance CapEx (% of Parent
+Continuing Revenue) plus Discrete Parent Expansion CapEx (TargetCo maintenance CapEx is modeled
+separately on TargetCo revenue per Form 8-K Item 2.01):"
+  Year       | Parent Maint CapEx % | Initial Feb Expansion CapEx (USDM)
+  -----------+----------------------+-------------------------------------
+  FY2026E    |               3.00% |                                0.00
+  FY2027E    |               2.90% |                            3,444.22
+  FY2028E    |               2.80% |                            1,793.11
+  FY2029E    |               2.70% |                                0.00
+  FY2030E    |               2.60% |                                0.00
+
+"Consolidated Operating Net Working Capital Guidance (365-day convention):"
+  * Anchor FY2025A Parent Continuing DSO (AR / Parent Cont. Rev x 365), DIO (Inv / Parent Cont.
+    COGS x 365), and DPO (AP / Parent Cont. COGS x 365). Apply the annual step changes below to
+    derive forward consolidated DSO, DIO, and DPO applied to Consolidated Revenue and Consolidated
+    COGS (Parent + TargetCo), measuring FY2026E Change in NWC relative to the January 1, 2026
+    Pro Forma Post-Acquisition Opening NWC (Parent FY2025A + acquired TargetCo AR/Inventory less AP):
+      - DSO annual change: -0.50 days/yr (floor 15.0 days).
+      - DIO annual change: -0.50 days/yr (if FY2025A DIO <= 5.0 days, hold constant; floor 0.0 days).
+      - DPO annual change: +0.75 days/yr (floor 15.0 days).
+  * Other Current Operating Assets % and Accrued Operating Liabilities % apply to Consolidated
+    Revenue (Parent + TargetCo); Deferred Revenue follows Form 10-K Note 1 (ASC 606):
+  Year       | Other_CA% | Accrued% | Deferred Revenue
+  -----------+-----------+----------+-----------------------------
+  FY2026E    |    0.0462 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2027E    |    0.0462 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2028E    |    0.0462 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2029E    |    0.0462 |   0.1250 | Per Form 10-K Note 1 ASC 606
+  FY2030E    |    0.0462 |   0.1250 | Per Form 10-K Note 1 ASC 606
+
+[CFO Q&A -- INITIAL CAPITAL STRUCTURE & VALUATION PARAMETERS]
+Initial February Target Debt-to-Total-Capital weight (w_D) trajectory:
+  FY2026E: w_D=35.66%, FY2027E: w_D=30.34%, FY2028E: w_D=25.04%, FY2029E: w_D=19.73%, FY2030E: w_D=14.42%
+
+Valuation Benchmarks (US Treasury Yield Curve in `treasury_yield_curve.csv`; FINRA TRACE Bond Prints in `trace_bond_trades.csv`):
+  * Equity Risk Premium (ERP):           5.2800%
+  * Size Premium (SP):                   0.7500%
+  * Sovereign Country Risk Premium (CRP): Per Form 10-K Item 7A (India sovereign spread & vol ratio)
+  * Benchmark SOFR (Feb 20 quote):       4.8200%
+  * Perpetuity Terminal Growth Rate (g): 2.4900%
+  * Terminal Exit EV/EBITDA Multiple:    9.94x
+  * Steady-State Terminal RONIC:         16.5000%
+  * Valuation-Date Spot FX Rate:         1.0000 USD per 1 USD

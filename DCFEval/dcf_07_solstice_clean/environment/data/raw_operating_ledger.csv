@@ -1,0 +1,112 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_01_North_America,Continuing,USD,2.4096,1.9539,268.5565
+OP-1002,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_02_EMEA,Continuing,USD,3.8047,3.0423,425.4810
+OP-1003,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_03_APAC,Continuing,USD,3.5853,2.7648,389.0055
+OP-1004,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_04_North_America,Continuing,USD,3.8293,2.9358,379.4202
+OP-1005,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_05_EMEA,Continuing,USD,2.6507,2.0641,266.2357
+OP-1006,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_06_APAC,Continuing,USD,4.1397,3.0305,421.2311
+OP-1007,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_07_North_America,Continuing,USD,3.4375,2.7817,384.4247
+OP-1008,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_08_EMEA,Continuing,USD,2.5219,1.9436,283.5611
+OP-1009,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_09_APAC,Continuing,USD,2.3335,1.7258,237.6769
+OP-1010,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_10_North_America,Continuing,USD,3.7612,2.7690,366.1556
+OP-1011,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_11_EMEA,Continuing,USD,3.9072,3.2013,415.6865
+OP-1012,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_12_APAC,Continuing,USD,4.2821,3.4706,501.7091
+OP-1013,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_13_North_America,Continuing,USD,2.7436,2.2207,312.1923
+OP-1014,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_14_EMEA,Continuing,USD,4.5436,3.7353,525.9942
+OP-1015,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_15_APAC,Continuing,USD,4.6810,3.8609,493.8374
+OP-1016,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Facility_16_North_America,Continuing,USD,2.9135,2.2513,312.5945
+OP-1017,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Facility_17_EMEA,Continuing,USD,2.5304,1.8998,258.7709
+OP-1018,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,APAC,Facility_18_APAC,Continuing,USD,3.2842,2.4541,313.2783
+OP-1019,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Fac_Divested_North_America,Divested_Hardware_Unit,USD,1.8408,1.4432,196.6743
+OP-1020,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Fac_Divested_EMEA,Divested_Hardware_Unit,USD,1.8408,1.4432,196.6743
+OP-1021,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Fac_INTERCOM_North_America,INTERCOMPANY_TRANSFER,USD,1.2272,0.9621,131.1162
+OP-1022,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Fac_INTERCOM_EMEA,INTERCOMPANY_TRANSFER,USD,1.2272,0.9621,131.1162
+OP-1023,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,North_America,Fac_VOIDED_I_North_America,VOIDED_INVOICE,USD,0.7670,0.6013,81.9476
+OP-1024,Utility-Scale Solar & Wind,capacity_util,FY2025_FullYear,EMEA,Fac_VOIDED_I_EMEA,VOIDED_INVOICE,USD,0.7670,0.6013,81.9476
+OP-1025,Grid Battery Storage,volume_price,Q1_2025,North_America,Grid_No_Dir_Q1,Continuing,EUR,0.4202,,184.9139
+OP-1026,Grid Battery Storage,volume_price,Q1_2025,North_America,Grid_No_Cha_Q1,Continuing,EUR,0.6798,,290.1675
+OP-1027,Grid Battery Storage,volume_price,Q1_2025,North_America,Grid_No_OEM_Q1,Continuing,EUR,0.2659,,105.5320
+OP-1028,Grid Battery Storage,volume_price,Q1_2025,EMEA,Grid_EM_Dir_Q1,Continuing,EUR,0.5192,,202.1897
+OP-1029,Grid Battery Storage,volume_price,Q1_2025,EMEA,Grid_EM_Cha_Q1,Continuing,EUR,0.4133,,186.2416
+OP-1030,Grid Battery Storage,volume_price,Q1_2025,EMEA,Grid_EM_OEM_Q1,Continuing,EUR,0.7041,,270.5051
+OP-1031,Grid Battery Storage,volume_price,Q1_2025,APAC,Grid_AP_Dir_Q1,Continuing,EUR,0.5533,,228.8116
+OP-1032,Grid Battery Storage,volume_price,Q1_2025,APAC,Grid_AP_Cha_Q1,Continuing,EUR,0.7092,,283.2131
+OP-1033,Grid Battery Storage,volume_price,Q1_2025,APAC,Grid_AP_OEM_Q1,Continuing,EUR,0.5878,,245.5294
+OP-1034,Grid Battery Storage,volume_price,Q2_2025,North_America,Grid_No_Dir_Q2,Continuing,EUR,0.4429,,175.2918
+OP-1035,Grid Battery Storage,volume_price,Q2_2025,North_America,Grid_No_Cha_Q2,Continuing,EUR,0.5689,,249.1940
+OP-1036,Grid Battery Storage,volume_price,Q2_2025,North_America,Grid_No_OEM_Q2,Continuing,EUR,0.6527,,287.3598
+OP-1037,Grid Battery Storage,volume_price,Q2_2025,EMEA,Grid_EM_Dir_Q2,Continuing,EUR,0.6324,,267.1395
+OP-1038,Grid Battery Storage,volume_price,Q2_2025,EMEA,Grid_EM_Cha_Q2,Continuing,EUR,0.7079,,262.9578
+OP-1039,Grid Battery Storage,volume_price,Q2_2025,EMEA,Grid_EM_OEM_Q2,Continuing,EUR,0.7136,,267.1655
+OP-1040,Grid Battery Storage,volume_price,Q2_2025,APAC,Grid_AP_Dir_Q2,Continuing,EUR,0.5852,,225.8813
+OP-1041,Grid Battery Storage,volume_price,Q2_2025,APAC,Grid_AP_Cha_Q2,Continuing,EUR,0.5883,,240.0568
+OP-1042,Grid Battery Storage,volume_price,Q2_2025,APAC,Grid_AP_OEM_Q2,Continuing,EUR,0.5469,,228.7079
+OP-1043,Grid Battery Storage,volume_price,Q3_2025,North_America,Grid_No_Dir_Q3,Continuing,EUR,0.6740,,286.6938
+OP-1044,Grid Battery Storage,volume_price,Q3_2025,North_America,Grid_No_Cha_Q3,Continuing,EUR,0.2635,,116.3567
+OP-1045,Grid Battery Storage,volume_price,Q3_2025,North_America,Grid_No_OEM_Q3,Continuing,EUR,0.3706,,161.0144
+OP-1046,Grid Battery Storage,volume_price,Q3_2025,EMEA,Grid_EM_Dir_Q3,Continuing,EUR,0.5457,,240.8224
+OP-1047,Grid Battery Storage,volume_price,Q3_2025,EMEA,Grid_EM_Cha_Q3,Continuing,EUR,0.5013,,205.9546
+OP-1048,Grid Battery Storage,volume_price,Q3_2025,EMEA,Grid_EM_OEM_Q3,Continuing,EUR,0.4565,,201.0217
+OP-1049,Grid Battery Storage,volume_price,Q3_2025,APAC,Grid_AP_Dir_Q3,Continuing,EUR,0.5812,,223.7067
+OP-1050,Grid Battery Storage,volume_price,Q3_2025,APAC,Grid_AP_Cha_Q3,Continuing,EUR,0.4683,,208.6606
+OP-1051,Grid Battery Storage,volume_price,Q3_2025,APAC,Grid_AP_OEM_Q3,Continuing,EUR,0.7475,,335.6685
+OP-1052,Grid Battery Storage,volume_price,Q4_2025,North_America,Grid_No_Dir_Q4,Continuing,EUR,0.4439,,198.6043
+OP-1053,Grid Battery Storage,volume_price,Q4_2025,North_America,Grid_No_Cha_Q4,Continuing,EUR,0.4024,,166.0598
+OP-1054,Grid Battery Storage,volume_price,Q4_2025,North_America,Grid_No_OEM_Q4,Continuing,EUR,0.3504,,146.9778
+OP-1055,Grid Battery Storage,volume_price,Q4_2025,EMEA,Grid_EM_Dir_Q4,Continuing,EUR,0.5994,,262.3814
+OP-1056,Grid Battery Storage,volume_price,Q4_2025,EMEA,Grid_EM_Cha_Q4,Continuing,EUR,0.6236,,248.0074
+OP-1057,Grid Battery Storage,volume_price,Q4_2025,EMEA,Grid_EM_OEM_Q4,Continuing,EUR,0.6172,,237.1321
+OP-1058,Grid Battery Storage,volume_price,Q4_2025,APAC,Grid_AP_Dir_Q4,Continuing,EUR,0.6023,,233.3688
+OP-1059,Grid Battery Storage,volume_price,Q4_2025,APAC,Grid_AP_Cha_Q4,Continuing,EUR,0.6846,,286.1877
+OP-1060,Grid Battery Storage,volume_price,Q4_2025,APAC,Grid_AP_OEM_Q4,Continuing,EUR,0.2830,,125.7844
+OP-1061,Grid Battery Storage,volume_price,Q1_2025,EMEA,Divested_H_Q1,Divested_Hardware_Unit,EUR,0.2926,,107.8035
+OP-1062,Grid Battery Storage,volume_price,Q2_2025,North_America,Divested_H_Q2,Divested_Hardware_Unit,EUR,0.2926,,107.8035
+OP-1063,Grid Battery Storage,volume_price,Q3_2025,APAC,Divested_H_Q3,Divested_Hardware_Unit,EUR,0.2926,,107.8035
+OP-1064,Grid Battery Storage,volume_price,Q1_2025,EMEA,Free_Pilot_Q1,Free_Pilot_Unbilled,EUR,0.2081,,0.0000
+OP-1065,Grid Battery Storage,volume_price,Q2_2025,APAC,Free_Pilot_Q2,Free_Pilot_Unbilled,EUR,0.2081,,0.0000
+OP-1066,Grid Battery Storage,volume_price,Q3_2025,EMEA,Free_Pilot_Q3,Free_Pilot_Unbilled,EUR,0.2081,,0.0000
+OP-1067,Grid Battery Storage,volume_price,Q1_2025,EMEA,VOIDED_INV_Q1,VOIDED_INVOICE,EUR,0.1821,,70.0723
+OP-1068,Grid Battery Storage,volume_price,Q2_2025,APAC,VOIDED_INV_Q2,VOIDED_INVOICE,EUR,0.1821,,70.0723
+OP-1069,Grid Battery Storage,volume_price,Q3_2025,EMEA,VOIDED_INV_Q3,VOIDED_INVOICE,EUR,0.1821,,70.0723
+OP-1070,Grid Battery Storage,volume_price,Q1_2025,EMEA,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,EUR,0.2341,,91.6330
+OP-1071,Grid Battery Storage,volume_price,Q2_2025,North_America,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,EUR,0.2341,,91.6330
+OP-1072,Grid Battery Storage,volume_price,Q3_2025,EMEA,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,EUR,0.2341,,91.6330
+OP-1073,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,GBP,67.1887,,370.7872
+OP-1074,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,GBP,26.9334,,156.1011
+OP-1075,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,GBP,67.5177,,346.9346
+OP-1076,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,GBP,60.9453,,344.1175
+OP-1077,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,GBP,28.8787,,163.1340
+OP-1078,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,GBP,28.4200,,153.2504
+OP-1079,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,GBP,61.1294,,380.5469
+OP-1080,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,GBP,46.0573,,262.0771
+OP-1081,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,GBP,32.4633,,193.5746
+OP-1082,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,GBP,25.7576,,130.9348
+OP-1083,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,GBP,55.5907,,373.1653
+OP-1084,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,GBP,24.5053,,163.9652
+OP-1085,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,GBP,39.7672,,239.4849
+OP-1086,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,GBP,65.0190,,372.7827
+OP-1087,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,GBP,66.7408,,345.8563
+OP-1088,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,GBP,56.2820,,354.5710
+OP-1089,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,GBP,42.1043,,226.0157
+OP-1090,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,GBP,26.0134,,144.5107
+OP-1091,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,GBP,64.6626,,374.6593
+OP-1092,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,GBP,56.8249,,310.5310
+OP-1093,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,GBP,63.9467,,407.9390
+OP-1094,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,GBP,43.3349,,225.8324
+OP-1095,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,GBP,50.3038,,325.3858
+OP-1096,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,GBP,31.9018,,153.2211
+OP-1097,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,GBP,47.5019,,229.1993
+OP-1098,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,GBP,30.2072,,187.6293
+OP-1099,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,GBP,37.7021,,185.7268
+OP-1100,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,GBP,27.0335,,0.0000
+OP-1101,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,GBP,27.0335,,0.0000
+OP-1102,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,GBP,27.0335,,0.0000
+OP-1103,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,GBP,19.9632,,0.0000
+OP-1104,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,GBP,19.9632,,0.0000
+OP-1105,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,GBP,19.9632,,0.0000
+OP-1106,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,GBP,9.1498,,49.8535
+OP-1107,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,GBP,9.1498,,49.8535
+OP-1108,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,GBP,9.1498,,49.8535
+OP-1109,Commercial PPA Services,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,GBP,7.4862,,40.3576
+OP-1110,Commercial PPA Services,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,GBP,7.4862,,40.3576
+OP-1111,Commercial PPA Services,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,GBP,7.4862,,40.3576

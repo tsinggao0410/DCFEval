@@ -1,0 +1,63 @@
+GL_Code,Account_Name,Currency_Unit,FY2022A,FY2023A,FY2024A,FY2025A
+4010,Product & Hardware Sales - Continuing,CHF Millions,15336.93,14870.81,14951.58,15111.89
+4020,Subscription & Lifecycle Services Revenue - Continuing,CHF Millions,8490.09,8232.06,8276.77,8365.51
+4030,Maintenance & Ancillary Revenue - Continuing,CHF Millions,3560.36,3452.15,3470.90,3508.11
+4910,Discontinued Operations Revenue (Divested Hardware Unit),CHF Millions,0.00,0.00,1789.60,1945.49
+5010,Direct Materials & Components COGS (ex-D&A),CHF Millions,8127.36,8079.80,7854.47,5919.84
+5020,Direct Manufacturing & Fulfillment Labor COGS (ex-D&A),CHF Millions,4364.69,4339.15,4218.14,3179.17
+5030,Factory & Cloud Hosting Overhead COGS (ex-D&A),CHF Millions,2558.62,2543.64,2472.70,1863.65
+5910,Discontinued Operations COGS (ex-D&A),CHF Millions,0.00,0.00,1277.41,1079.53
+6110,R&D Engineering Payroll & Benefits (ex-D&A),CHF Millions,410.81,398.33,400.49,404.78
+6120,R&D Stock-Based Compensation,CHF Millions,109.55,106.22,106.80,107.94
+6130,"R&D Prototyping, Lab & Cloud Compute",CHF Millions,164.32,159.33,160.19,161.92
+6185,One-Time Acquired IPR&D Write-Off & Lab Closure,CHF Millions,0.00,0.00,0.00,557.37
+6190,Discontinued Operations R&D Expense,CHF Millions,0.00,0.00,89.48,97.27
+6210,Sales Force Salaries & Commissions (ex-D&A),CHF Millions,903.78,876.32,881.07,2022.54
+6220,S&M Stock-Based Compensation,CHF Millions,230.05,223.06,224.27,514.83
+6230,Commercial Marketing & Trade Shows,CHF Millions,509.41,493.92,496.61,1139.97
+6285,One-Time Distributor Contract Termination Fee,CHF Millions,0.00,0.00,0.00,257.48
+6290,Discontinued Operations S&M Expense,CHF Millions,0.00,0.00,161.06,175.09
+6310,Corporate G&A Salaries & Executive Comp (ex-D&A),CHF Millions,640.86,621.39,624.76,631.46
+6320,G&A Stock-Based Compensation,CHF Millions,221.84,215.10,216.26,218.58
+6330,"Audit, Legal, IT & Corporate Facilities",CHF Millions,369.73,358.49,360.45,364.31
+6385,One-Time Antitrust Settlement & M&A Advisory Fees,CHF Millions,0.00,0.00,451.90,316.99
+6390,Discontinued Operations G&A Expense,CHF Millions,0.00,0.00,107.38,116.73
+6510,"Depreciation Expense - Property, Plant & Equipment",CHF Millions,1928.82,1990.65,2059.36,2116.89
+6520,Amortization Expense - Finite-Lived Intangibles,CHF Millions,544.03,561.47,580.84,597.07
+7910,Cash Capital Expenditures (Supplemental CFS Memo),CHF Millions,3286.49,3186.60,3203.91,3238.26
+1011,Operating Bank Cash (Unrestricted),CHF Millions,3494.63,3388.42,3406.83,4069.41
+1012,Treasury Money Market Equivalents (Unrestricted),CHF Millions,2530.59,2453.68,2467.01,2946.82
+1020,Restricted Cash (Customs & Customer Escrow),CHF Millions,1040.87,999.19,827.62,910.76
+1030,Short-Term Marketable Investments (91d-12m),CHF Millions,920.12,974.25,1028.38,1082.50
+1110,Trade Accounts Receivable - Gross,CHF Millions,2267.67,2362.25,2210.70,2234.40
+1120,Allowance for Doubtful Accounts (Contra-Asset),CHF Millions,-76.68,-79.88,-74.76,-75.56
+1210,Inventory - Raw Materials,CHF Millions,277.39,278.13,287.87,294.61
+1220,Inventory - Work in Process,CHF Millions,195.80,196.33,203.20,207.96
+1230,Inventory - Finished Goods,CHF Millions,342.65,343.58,355.60,363.92
+1310,Prepaid Operating Expenses,CHF Millions,339.61,329.28,331.07,334.62
+1320,Other Current Operating Assets,CHF Millions,208.14,201.82,202.92,205.09
+1510,"Property, Plant & Equipment - Gross",CHF Millions,28526.70,27659.70,27809.93,28108.11
+1520,Accumulated Depreciation - PP&E (Contra-Asset),CHF Millions,-11546.52,-11195.59,-11256.40,-11377.09
+1610,Finite-Lived Intangibles - Acquired Customer Relationships (Net),CHF Millions,1475.29,1329.84,1184.39,1038.94
+1620,Finite-Lived Intangibles - Developed Core Technology (Net),CHF Millions,1105.05,1020.05,935.04,850.04
+1650,Goodwill,CHF Millions,21077.29,21077.29,21077.29,21077.29
+1710,Equity-Method Investments in Unconsolidated Associates (Book Cost),CHF Millions,1716.14,1716.14,1716.14,1716.14
+1810,Deferred Tax Assets (NOL + Sec 174 + ASC 460 Warranty),CHF Millions,3562.36,3381.22,3200.09,3018.95
+2010,Trade Accounts Payable,CHF Millions,1354.56,1346.63,1309.08,986.64
+2020,Accrued Compensation & Payroll Liabilities,CHF Millions,844.07,612.24,758.98,1355.82
+2030,Other Accrued Operating Liabilities,CHF Millions,663.20,481.05,596.35,1065.28
+2040,Deferred Revenue (Current),CHF Millions,0.00,0.00,0.00,2285.05
+2080,Product Warranty Liability Reserve (ASC 460),CHF Millions,792.00,828.00,864.00,900.00
+2100,Senior Revolving Credit Facility Drawn,CHF Millions,0.00,0.00,0.00,0.00
+2210,Senior Secured Term Loan B - Principal Face Value,CHF Millions,15795.88,15441.81,14784.40,14711.43
+2220,Senior Unsecured Notes - Principal Face Value,CHF Millions,12411.05,12132.85,11616.31,11558.98
+2230,Convertible Senior Notes (Physical Settlement) - Principal Face Value,CHF Millions,9402.30,9191.56,8800.24,8756.80
+2290,Unamortized Debt Issuance Costs & OID (Contra-Liability),CHF Millions,-917.30,-896.74,-858.56,-1017.58
+2310,Finance Lease Liabilities (ASC 842 PV),CHF Millions,1290.61,1290.61,1290.61,1290.61
+2410,Unfunded Defined Benefit Pension Liability (Pre-Tax),CHF Millions,956.08,956.08,956.08,956.08
+2450,Deferred Tax Liabilities (PP&E Book-Tax Timing Diff),CHF Millions,1235.03,1276.19,1317.36,1372.25
+3010,Common Stock (Par Value),CHF Millions,7.73,7.73,7.73,7.73
+3020,Additional Paid-In Capital (APIC),CHF Millions,4017.08,4151.24,4285.40,4464.28
+3100,Retained Earnings,CHF Millions,6757.06,6768.70,7337.19,5465.79
+3200,Preferred Stock (Liquidation Preference),CHF Millions,2084.16,2084.16,2084.16,2084.16
+3300,Non-Controlling Interest (Historical Book Carrying Value),CHF Millions,763.59,763.59,763.59,763.59

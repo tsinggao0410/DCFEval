@@ -1,0 +1,91 @@
+Trade_ID,Trade_Date,CUSIP,Instrument_Name,Rate_Type,Stated_Annual_Coupon,Coupon_Freq,Remaining_Yrs,Trade_Size_Par_K,Side,Status,Accrued_Interest_Pct_Par,Dirty_Price_Pct_Par
+TR-80001,2026-03-25,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,INTERDEALER,SETTLED,2.2078,112.583388
+TR-80002,2026-03-25,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,INTERDEALER,SETTLED,2.2078,112.365645
+TR-80003,2026-03-25,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,BUY,SETTLED,2.2078,112.818447
+TR-80004,2026-03-25,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,SELL,SETTLED,2.2078,112.849970
+TR-80005,2026-03-25,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,INTERDEALER,SETTLED,2.2078,112.442353
+TR-80031,2026-03-25,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,500,BUY,SETTLED,0.5279,96.543539
+TR-80032,2026-03-25,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,50,INTERDEALER,SETTLED,0.5279,96.551097
+TR-80033,2026-03-25,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,INTERDEALER,SETTLED,0.5279,95.987441
+TR-80034,2026-03-25,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,500,SELL,SETTLED,0.5279,96.290034
+TR-80035,2026-03-25,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,SELL,SETTLED,0.5279,96.172855
+TR-80061,2026-03-25,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,SELL,SETTLED,3.2334,110.719857
+TR-80062,2026-03-25,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,3.2334,110.790584
+TR-80063,2026-03-25,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,SELL,SETTLED,3.2334,111.132588
+TR-80064,2026-03-25,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,INTERDEALER,SETTLED,3.2334,111.010494
+TR-80065,2026-03-25,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,INTERDEALER,SETTLED,3.2334,110.367356
+TR-80006,2026-03-26,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,BUY,SETTLED,2.2278,109.617915
+TR-80007,2026-03-26,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,SELL,SETTLED,2.2278,109.688856
+TR-80008,2026-03-26,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,INTERDEALER,SETTLED,2.2278,109.717245
+TR-80009,2026-03-26,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,INTERDEALER,SETTLED,2.2278,109.296352
+TR-80010,2026-03-26,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,SELL,SETTLED,2.2278,109.938441
+TR-80036,2026-03-26,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,BUY,SETTLED,0.5345,93.013794
+TR-80037,2026-03-26,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,500,BUY,SETTLED,0.5345,93.115229
+TR-80038,2026-03-26,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,INTERDEALER,SETTLED,0.5345,92.770380
+TR-80039,2026-03-26,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,50,INTERDEALER,SETTLED,0.5345,93.219077
+TR-80040,2026-03-26,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,BUY,SETTLED,0.5345,93.135469
+TR-80066,2026-03-26,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,BUY,SETTLED,3.2626,112.891604
+TR-80067,2026-03-26,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,SELL,SETTLED,3.2626,113.000529
+TR-80068,2026-03-26,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,3.2626,113.172931
+TR-80069,2026-03-26,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,3.2626,113.509353
+TR-80070,2026-03-26,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,SELL,SETTLED,3.2626,112.924832
+TR-80011,2026-03-27,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,SELL,SETTLED,2.2477,109.695089
+TR-80012,2026-03-27,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,INTERDEALER,SETTLED,2.2477,109.844477
+TR-80013,2026-03-27,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,SELL,SETTLED,2.2477,109.410730
+TR-80014,2026-03-27,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,INTERDEALER,SETTLED,2.2477,109.724798
+TR-80015,2026-03-27,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,INTERDEALER,SETTLED,2.2477,109.839522
+TR-80041,2026-03-27,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,50,SELL,SETTLED,0.5411,92.455366
+TR-80042,2026-03-27,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,SELL,SETTLED,0.5411,92.748741
+TR-80043,2026-03-27,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,INTERDEALER,SETTLED,0.5411,92.831532
+TR-80044,2026-03-27,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,INTERDEALER,SETTLED,0.5411,92.154758
+TR-80045,2026-03-27,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,500,BUY,SETTLED,0.5411,92.343273
+TR-80071,2026-03-27,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,BUY,SETTLED,3.2917,110.583724
+TR-80072,2026-03-27,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,SELL,SETTLED,3.2917,110.718115
+TR-80073,2026-03-27,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,SELL,SETTLED,3.2917,110.651906
+TR-80074,2026-03-27,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,INTERDEALER,SETTLED,3.2917,110.973693
+TR-80075,2026-03-27,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,3.2917,110.434569
+TR-80016,2026-03-30,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,INTERDEALER,SETTLED,2.2677,109.762842
+TR-80017,2026-03-30,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,50,BUY,SETTLED,2.2677,109.305836
+TR-80018,2026-03-30,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,INTERDEALER,SETTLED,2.2677,109.825334
+TR-80019,2026-03-30,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,BUY,SETTLED,2.2677,109.839085
+TR-80020,2026-03-30,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,INTERDEALER,SETTLED,2.2677,109.309609
+TR-80046,2026-03-30,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,INTERDEALER,SETTLED,0.5477,96.445909
+TR-80047,2026-03-30,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,SELL,SETTLED,0.5477,96.605779
+TR-80048,2026-03-30,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1000,BUY,SETTLED,0.5477,96.445444
+TR-80049,2026-03-30,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,SELL,SETTLED,0.5477,96.251045
+TR-80050,2026-03-30,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,50,BUY,SETTLED,0.5477,96.551947
+TR-80076,2026-03-30,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,SELL,SETTLED,3.3209,113.093752
+TR-80077,2026-03-30,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,3.3209,113.066405
+TR-80078,2026-03-30,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,BUY,SETTLED,3.3209,113.441255
+TR-80079,2026-03-30,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,3.3209,113.553885
+TR-80080,2026-03-30,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,SELL,SETTLED,3.3209,113.151711
+TR-80021,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,SELL,SETTLED,2.2877,111.567600
+TR-80022,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,750,BUY,SETTLED,2.2877,111.849100
+TR-80023,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,250,SELL,SETTLED,2.2877,111.546400
+TR-80024,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1000,SELL,SETTLED,2.2877,111.811300
+TR-80025,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,750,BUY,SETTLED,2.2877,111.812700
+TR-80026,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,1500,BUY,SETTLED,2.2877,110.937950
+TR-80027,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,25,BUY,SETTLED,2.2877,109.552100
+TR-80028,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,45,SELL,SETTLED,2.2877,108.652100
+TR-80029,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,2500,SELL,CANCELLED,2.2877,106.752100
+TR-80030,2026-03-31,BOR117A2,Senior Unsecured Notes,fixed,0.0719,2,5.0,500,BUY,CORRECTION_REVERSAL,2.2877,106.752100
+TR-80051,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,2000,BUY,SETTLED,0.5542,94.048600
+TR-80052,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1500,INTERDEALER,SETTLED,0.5542,94.627800
+TR-80053,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,750,BUY,SETTLED,0.5542,94.302800
+TR-80054,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,INTERDEALER,SETTLED,0.5542,94.150400
+TR-80055,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,SELL,SETTLED,0.5542,94.186400
+TR-80056,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,250,BUY,SETTLED,0.5542,94.633200
+TR-80057,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,25,SELL,SETTLED,0.5542,92.351700
+TR-80058,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,15,BUY,SETTLED,0.5542,92.351700
+TR-80059,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,1250,SELL,CANCELLED,0.5542,87.801700
+TR-80060,2026-03-31,BOR134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0237,2,4.0,2500,SELL,CORRECTION_REVERSAL,0.5542,101.451700
+TR-80081,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,2000,SELL,SETTLED,3.3501,112.119400
+TR-80082,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,SELL,SETTLED,3.3501,111.981000
+TR-80083,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1500,SELL,SETTLED,3.3501,112.098200
+TR-80084,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,3.3501,112.085700
+TR-80085,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,SELL,SETTLED,3.3501,112.404500
+TR-80086,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,BUY,SETTLED,3.3501,111.634250
+TR-80087,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,25,SELL,SETTLED,3.3501,110.114100
+TR-80088,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,45,BUY,SETTLED,3.3501,114.414100
+TR-80089,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1250,SELL,CANCELLED,3.3501,119.214100
+TR-80090,2026-03-31,BOR901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,2500,SELL,CORRECTION_REVERSAL,3.3501,119.214100

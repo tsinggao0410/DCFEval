@@ -1,0 +1,127 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,USD,58.6450,,580.0149
+OP-1002,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,USD,80.5514,,767.6682
+OP-1003,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,USD,64.7181,,489.4058
+OP-1004,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,USD,53.7739,,465.9653
+OP-1005,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,USD,98.2703,,771.1721
+OP-1006,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,USD,46.6766,,349.8298
+OP-1007,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,USD,50.3165,,364.0508
+OP-1008,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,USD,83.9808,,597.8707
+OP-1009,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,USD,97.5724,,816.9877
+OP-1010,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,USD,39.6916,,299.3663
+OP-1011,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,USD,104.8156,,1025.3583
+OP-1012,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,USD,81.1272,,629.1684
+OP-1013,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,USD,93.4664,,759.8784
+OP-1014,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,USD,101.8498,,887.3555
+OP-1015,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,USD,40.1366,,352.7933
+OP-1016,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,USD,84.2210,,618.8699
+OP-1017,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,USD,83.6496,,725.9751
+OP-1018,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,USD,91.6267,,895.6503
+OP-1019,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,USD,105.4471,,864.4698
+OP-1020,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,USD,90.3090,,825.1259
+OP-1021,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,USD,52.0572,,383.1650
+OP-1022,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,USD,107.9269,,1055.6767
+OP-1023,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,USD,50.7556,,436.3050
+OP-1024,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,USD,38.2298,,342.6905
+OP-1025,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,USD,64.4879,,604.6644
+OP-1026,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,USD,78.7108,,648.0777
+OP-1027,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,USD,55.2562,,395.6470
+OP-1028,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,USD,43.2959,,0.0000
+OP-1029,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,USD,43.2959,,0.0000
+OP-1030,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,USD,43.2959,,0.0000
+OP-1031,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,USD,31.9723,,0.0000
+OP-1032,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,USD,31.9723,,0.0000
+OP-1033,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,USD,31.9723,,0.0000
+OP-1034,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,USD,14.6540,,118.6724
+OP-1035,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,USD,14.6540,,118.6724
+OP-1036,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,USD,14.6540,,118.6724
+OP-1037,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,USD,11.9896,,96.0681
+OP-1038,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,USD,11.9896,,96.0681
+OP-1039,Core Workflow Cloud,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,USD,11.9896,,96.0681
+OP-1040,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,GBP,35.0886,,213.4405
+OP-1041,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,GBP,86.6419,,536.2740
+OP-1042,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,GBP,65.7716,,505.9843
+OP-1043,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,GBP,72.0838,,527.9501
+OP-1044,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,GBP,82.9254,,626.7018
+OP-1045,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,GBP,76.8782,,588.3442
+OP-1046,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,GBP,67.3318,,500.8963
+OP-1047,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,GBP,31.6150,,209.5297
+OP-1048,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,GBP,60.3845,,430.3516
+OP-1049,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,GBP,87.0677,,698.4820
+OP-1050,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,GBP,85.1790,,672.7818
+OP-1051,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,GBP,58.3598,,417.9049
+OP-1052,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,GBP,78.0835,,572.4705
+OP-1053,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,GBP,33.3713,,259.1006
+OP-1054,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,GBP,32.4403,,220.8939
+OP-1055,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,GBP,34.4492,,231.9798
+OP-1056,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,GBP,40.2206,,335.2059
+OP-1057,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,GBP,72.4178,,585.1569
+OP-1058,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,GBP,49.4870,,343.0423
+OP-1059,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,GBP,40.5855,,330.1972
+OP-1060,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,GBP,31.3764,,197.9656
+OP-1061,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,GBP,43.6717,,259.9402
+OP-1062,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,GBP,75.7572,,523.5718
+OP-1063,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,GBP,47.3801,,310.4797
+OP-1064,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,GBP,56.5939,,370.5877
+OP-1065,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,GBP,60.6808,,449.7040
+OP-1066,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,GBP,55.6774,,439.4967
+OP-1067,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,GBP,33.8329,,0.0000
+OP-1068,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,GBP,33.8329,,0.0000
+OP-1069,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,GBP,33.8329,,0.0000
+OP-1070,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,GBP,24.9843,,0.0000
+OP-1071,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,GBP,24.9843,,0.0000
+OP-1072,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,GBP,24.9843,,0.0000
+OP-1073,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,GBP,11.4511,,79.5090
+OP-1074,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,GBP,11.4511,,79.5090
+OP-1075,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,GBP,11.4511,,79.5090
+OP-1076,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,GBP,9.3691,,64.3645
+OP-1077,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,GBP,9.3691,,64.3645
+OP-1078,Analytics & AI Modules,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,GBP,9.3691,,64.3645
+OP-1079,Enterprise Integration Services,volume_price,Q1_2025,North_America,Enterprise_No_Dir_Q1,Continuing,USD,3.2164,,634.6990
+OP-1080,Enterprise Integration Services,volume_price,Q1_2025,North_America,Enterprise_No_Cha_Q1,Continuing,USD,1.5369,,307.7406
+OP-1081,Enterprise Integration Services,volume_price,Q1_2025,North_America,Enterprise_No_OEM_Q1,Continuing,USD,2.1833,,393.7754
+OP-1082,Enterprise Integration Services,volume_price,Q1_2025,EMEA,Enterprise_EM_Dir_Q1,Continuing,USD,2.2242,,405.2417
+OP-1083,Enterprise Integration Services,volume_price,Q1_2025,EMEA,Enterprise_EM_Cha_Q1,Continuing,USD,1.3904,,261.7249
+OP-1084,Enterprise Integration Services,volume_price,Q1_2025,EMEA,Enterprise_EM_OEM_Q1,Continuing,USD,2.6894,,476.1088
+OP-1085,Enterprise Integration Services,volume_price,Q1_2025,APAC,Enterprise_AP_Dir_Q1,Continuing,USD,1.6365,,280.1816
+OP-1086,Enterprise Integration Services,volume_price,Q1_2025,APAC,Enterprise_AP_Cha_Q1,Continuing,USD,3.5028,,705.6149
+OP-1087,Enterprise Integration Services,volume_price,Q1_2025,APAC,Enterprise_AP_OEM_Q1,Continuing,USD,2.5830,,445.5897
+OP-1088,Enterprise Integration Services,volume_price,Q2_2025,North_America,Enterprise_No_Dir_Q2,Continuing,USD,3.7962,,761.6978
+OP-1089,Enterprise Integration Services,volume_price,Q2_2025,North_America,Enterprise_No_Cha_Q2,Continuing,USD,1.3612,,241.2557
+OP-1090,Enterprise Integration Services,volume_price,Q2_2025,North_America,Enterprise_No_OEM_Q2,Continuing,USD,3.0311,,589.9312
+OP-1091,Enterprise Integration Services,volume_price,Q2_2025,EMEA,Enterprise_EM_Dir_Q2,Continuing,USD,2.1625,,415.6457
+OP-1092,Enterprise Integration Services,volume_price,Q2_2025,EMEA,Enterprise_EM_Cha_Q2,Continuing,USD,2.0972,,384.5320
+OP-1093,Enterprise Integration Services,volume_price,Q2_2025,EMEA,Enterprise_EM_OEM_Q2,Continuing,USD,2.3363,,427.0017
+OP-1094,Enterprise Integration Services,volume_price,Q2_2025,APAC,Enterprise_AP_Dir_Q2,Continuing,USD,2.9010,,492.9777
+OP-1095,Enterprise Integration Services,volume_price,Q2_2025,APAC,Enterprise_AP_Cha_Q2,Continuing,USD,1.3845,,258.3906
+OP-1096,Enterprise Integration Services,volume_price,Q2_2025,APAC,Enterprise_AP_OEM_Q2,Continuing,USD,3.2399,,549.0760
+OP-1097,Enterprise Integration Services,volume_price,Q3_2025,North_America,Enterprise_No_Dir_Q3,Continuing,USD,3.2890,,609.2424
+OP-1098,Enterprise Integration Services,volume_price,Q3_2025,North_America,Enterprise_No_Cha_Q3,Continuing,USD,2.0793,,355.1029
+OP-1099,Enterprise Integration Services,volume_price,Q3_2025,North_America,Enterprise_No_OEM_Q3,Continuing,USD,1.5474,,279.9589
+OP-1100,Enterprise Integration Services,volume_price,Q3_2025,EMEA,Enterprise_EM_Dir_Q3,Continuing,USD,1.2823,,249.0311
+OP-1101,Enterprise Integration Services,volume_price,Q3_2025,EMEA,Enterprise_EM_Cha_Q3,Continuing,USD,3.6855,,735.5322
+OP-1102,Enterprise Integration Services,volume_price,Q3_2025,EMEA,Enterprise_EM_OEM_Q3,Continuing,USD,1.8065,,327.4046
+OP-1103,Enterprise Integration Services,volume_price,Q3_2025,APAC,Enterprise_AP_Dir_Q3,Continuing,USD,1.7028,,329.5674
+OP-1104,Enterprise Integration Services,volume_price,Q3_2025,APAC,Enterprise_AP_Cha_Q3,Continuing,USD,1.3617,,236.9120
+OP-1105,Enterprise Integration Services,volume_price,Q3_2025,APAC,Enterprise_AP_OEM_Q3,Continuing,USD,1.3421,,256.5376
+OP-1106,Enterprise Integration Services,volume_price,Q4_2025,North_America,Enterprise_No_Dir_Q4,Continuing,USD,1.5385,,310.8466
+OP-1107,Enterprise Integration Services,volume_price,Q4_2025,North_America,Enterprise_No_Cha_Q4,Continuing,USD,2.7390,,471.8078
+OP-1108,Enterprise Integration Services,volume_price,Q4_2025,North_America,Enterprise_No_OEM_Q4,Continuing,USD,2.4932,,454.2837
+OP-1109,Enterprise Integration Services,volume_price,Q4_2025,EMEA,Enterprise_EM_Dir_Q4,Continuing,USD,1.4441,,296.6763
+OP-1110,Enterprise Integration Services,volume_price,Q4_2025,EMEA,Enterprise_EM_Cha_Q4,Continuing,USD,3.1368,,643.4836
+OP-1111,Enterprise Integration Services,volume_price,Q4_2025,EMEA,Enterprise_EM_OEM_Q4,Continuing,USD,3.5191,,692.9978
+OP-1112,Enterprise Integration Services,volume_price,Q4_2025,APAC,Enterprise_AP_Dir_Q4,Continuing,USD,3.2786,,562.9859
+OP-1113,Enterprise Integration Services,volume_price,Q4_2025,APAC,Enterprise_AP_Cha_Q4,Continuing,USD,1.3307,,237.4574
+OP-1114,Enterprise Integration Services,volume_price,Q4_2025,APAC,Enterprise_AP_OEM_Q4,Continuing,USD,2.6156,,489.3826
+OP-1115,Enterprise Integration Services,volume_price,Q1_2025,APAC,Divested_H_Q1,Divested_Hardware_Unit,USD,1.2520,,207.6053
+OP-1116,Enterprise Integration Services,volume_price,Q2_2025,APAC,Divested_H_Q2,Divested_Hardware_Unit,USD,1.2520,,207.6053
+OP-1117,Enterprise Integration Services,volume_price,Q3_2025,EMEA,Divested_H_Q3,Divested_Hardware_Unit,USD,1.2520,,207.6053
+OP-1118,Enterprise Integration Services,volume_price,Q1_2025,APAC,Free_Pilot_Q1,Free_Pilot_Unbilled,USD,0.8903,,0.0000
+OP-1119,Enterprise Integration Services,volume_price,Q2_2025,North_America,Free_Pilot_Q2,Free_Pilot_Unbilled,USD,0.8903,,0.0000
+OP-1120,Enterprise Integration Services,volume_price,Q3_2025,EMEA,Free_Pilot_Q3,Free_Pilot_Unbilled,USD,0.8903,,0.0000
+OP-1121,Enterprise Integration Services,volume_price,Q1_2025,APAC,VOIDED_INV_Q1,VOIDED_INVOICE,USD,0.7790,,134.9434
+OP-1122,Enterprise Integration Services,volume_price,Q2_2025,North_America,VOIDED_INV_Q2,VOIDED_INVOICE,USD,0.7790,,134.9434
+OP-1123,Enterprise Integration Services,volume_price,Q3_2025,North_America,VOIDED_INV_Q3,VOIDED_INVOICE,USD,0.7790,,134.9434
+OP-1124,Enterprise Integration Services,volume_price,Q1_2025,APAC,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,USD,1.0016,,176.4645
+OP-1125,Enterprise Integration Services,volume_price,Q2_2025,North_America,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,USD,1.0016,,176.4645
+OP-1126,Enterprise Integration Services,volume_price,Q3_2025,EMEA,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,USD,1.0016,,176.4645

@@ -1,0 +1,175 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Merchant Accommodations,volume_price,Q1_2025,North_America,Merchant_No_Dir_Q1,Continuing,EUR,1.3426,,177.9298
+OP-1002,Merchant Accommodations,volume_price,Q1_2025,North_America,Merchant_No_Cha_Q1,Continuing,EUR,0.6831,,96.3763
+OP-1003,Merchant Accommodations,volume_price,Q1_2025,North_America,Merchant_No_OEM_Q1,Continuing,EUR,0.7950,,111.0203
+OP-1004,Merchant Accommodations,volume_price,Q1_2025,EMEA,Merchant_EM_Dir_Q1,Continuing,EUR,1.0807,,145.2901
+OP-1005,Merchant Accommodations,volume_price,Q1_2025,EMEA,Merchant_EM_Cha_Q1,Continuing,EUR,1.3135,,174.4539
+OP-1006,Merchant Accommodations,volume_price,Q1_2025,EMEA,Merchant_EM_OEM_Q1,Continuing,EUR,0.8017,,106.0956
+OP-1007,Merchant Accommodations,volume_price,Q1_2025,APAC,Merchant_AP_Dir_Q1,Continuing,EUR,1.4136,,213.1362
+OP-1008,Merchant Accommodations,volume_price,Q1_2025,APAC,Merchant_AP_Cha_Q1,Continuing,EUR,1.1431,,175.1647
+OP-1009,Merchant Accommodations,volume_price,Q1_2025,APAC,Merchant_AP_OEM_Q1,Continuing,EUR,0.8748,,121.8527
+OP-1010,Merchant Accommodations,volume_price,Q2_2025,North_America,Merchant_No_Dir_Q2,Continuing,EUR,1.1549,,151.4864
+OP-1011,Merchant Accommodations,volume_price,Q2_2025,North_America,Merchant_No_Cha_Q2,Continuing,EUR,0.5573,,86.0281
+OP-1012,Merchant Accommodations,volume_price,Q2_2025,North_America,Merchant_No_OEM_Q2,Continuing,EUR,0.8036,,110.9741
+OP-1013,Merchant Accommodations,volume_price,Q2_2025,EMEA,Merchant_EM_Dir_Q2,Continuing,EUR,0.9624,,147.0306
+OP-1014,Merchant Accommodations,volume_price,Q2_2025,EMEA,Merchant_EM_Cha_Q2,Continuing,EUR,0.5180,,71.2249
+OP-1015,Merchant Accommodations,volume_price,Q2_2025,EMEA,Merchant_EM_OEM_Q2,Continuing,EUR,0.5315,,72.0423
+OP-1016,Merchant Accommodations,volume_price,Q2_2025,APAC,Merchant_AP_Dir_Q2,Continuing,EUR,0.6255,,97.7527
+OP-1017,Merchant Accommodations,volume_price,Q2_2025,APAC,Merchant_AP_Cha_Q2,Continuing,EUR,0.6654,,101.2996
+OP-1018,Merchant Accommodations,volume_price,Q2_2025,APAC,Merchant_AP_OEM_Q2,Continuing,EUR,1.4110,,194.0521
+OP-1019,Merchant Accommodations,volume_price,Q3_2025,North_America,Merchant_No_Dir_Q3,Continuing,EUR,1.1325,,169.9565
+OP-1020,Merchant Accommodations,volume_price,Q3_2025,North_America,Merchant_No_Cha_Q3,Continuing,EUR,0.8523,,127.6648
+OP-1021,Merchant Accommodations,volume_price,Q3_2025,North_America,Merchant_No_OEM_Q3,Continuing,EUR,0.4590,,64.1787
+OP-1022,Merchant Accommodations,volume_price,Q3_2025,EMEA,Merchant_EM_Dir_Q3,Continuing,EUR,1.2956,,190.3471
+OP-1023,Merchant Accommodations,volume_price,Q3_2025,EMEA,Merchant_EM_Cha_Q3,Continuing,EUR,1.0230,,134.4180
+OP-1024,Merchant Accommodations,volume_price,Q3_2025,EMEA,Merchant_EM_OEM_Q3,Continuing,EUR,1.3317,,185.5289
+OP-1025,Merchant Accommodations,volume_price,Q3_2025,APAC,Merchant_AP_Dir_Q3,Continuing,EUR,0.6801,,104.6873
+OP-1026,Merchant Accommodations,volume_price,Q3_2025,APAC,Merchant_AP_Cha_Q3,Continuing,EUR,1.4060,,190.8919
+OP-1027,Merchant Accommodations,volume_price,Q3_2025,APAC,Merchant_AP_OEM_Q3,Continuing,EUR,1.0952,,155.5662
+OP-1028,Merchant Accommodations,volume_price,Q4_2025,North_America,Merchant_No_Dir_Q4,Continuing,EUR,0.6452,,85.0639
+OP-1029,Merchant Accommodations,volume_price,Q4_2025,North_America,Merchant_No_Cha_Q4,Continuing,EUR,1.2994,,198.6471
+OP-1030,Merchant Accommodations,volume_price,Q4_2025,North_America,Merchant_No_OEM_Q4,Continuing,EUR,1.3277,,189.5935
+OP-1031,Merchant Accommodations,volume_price,Q4_2025,EMEA,Merchant_EM_Dir_Q4,Continuing,EUR,1.0866,,147.4825
+OP-1032,Merchant Accommodations,volume_price,Q4_2025,EMEA,Merchant_EM_Cha_Q4,Continuing,EUR,0.9679,,133.5912
+OP-1033,Merchant Accommodations,volume_price,Q4_2025,EMEA,Merchant_EM_OEM_Q4,Continuing,EUR,1.4209,,190.2267
+OP-1034,Merchant Accommodations,volume_price,Q4_2025,APAC,Merchant_AP_Dir_Q4,Continuing,EUR,1.2028,,182.5565
+OP-1035,Merchant Accommodations,volume_price,Q4_2025,APAC,Merchant_AP_Cha_Q4,Continuing,EUR,0.6124,,90.1096
+OP-1036,Merchant Accommodations,volume_price,Q4_2025,APAC,Merchant_AP_OEM_Q4,Continuing,EUR,0.5820,,79.6658
+OP-1037,Merchant Accommodations,volume_price,Q1_2025,APAC,Divested_H_Q1,Divested_Hardware_Unit,EUR,0.5265,,66.3118
+OP-1038,Merchant Accommodations,volume_price,Q2_2025,APAC,Divested_H_Q2,Divested_Hardware_Unit,EUR,0.5265,,66.3118
+OP-1039,Merchant Accommodations,volume_price,Q3_2025,EMEA,Divested_H_Q3,Divested_Hardware_Unit,EUR,0.5265,,66.3118
+OP-1040,Merchant Accommodations,volume_price,Q1_2025,EMEA,Free_Pilot_Q1,Free_Pilot_Unbilled,EUR,0.3744,,0.0000
+OP-1041,Merchant Accommodations,volume_price,Q2_2025,APAC,Free_Pilot_Q2,Free_Pilot_Unbilled,EUR,0.3744,,0.0000
+OP-1042,Merchant Accommodations,volume_price,Q3_2025,APAC,Free_Pilot_Q3,Free_Pilot_Unbilled,EUR,0.3744,,0.0000
+OP-1043,Merchant Accommodations,volume_price,Q1_2025,APAC,VOIDED_INV_Q1,VOIDED_INVOICE,EUR,0.3276,,43.1027
+OP-1044,Merchant Accommodations,volume_price,Q2_2025,North_America,VOIDED_INV_Q2,VOIDED_INVOICE,EUR,0.3276,,43.1027
+OP-1045,Merchant Accommodations,volume_price,Q3_2025,North_America,VOIDED_INV_Q3,VOIDED_INVOICE,EUR,0.3276,,43.1027
+OP-1046,Merchant Accommodations,volume_price,Q1_2025,EMEA,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,EUR,0.4212,,56.3650
+OP-1047,Merchant Accommodations,volume_price,Q2_2025,EMEA,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,EUR,0.4212,,56.3650
+OP-1048,Merchant Accommodations,volume_price,Q3_2025,North_America,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,EUR,0.4212,,56.3650
+OP-1049,Connected Mobility & Air,volume_price,Q1_2025,North_America,Connected_No_Dir_Q1,Continuing,MXN,25.4195,,4712.1397
+OP-1050,Connected Mobility & Air,volume_price,Q1_2025,North_America,Connected_No_Cha_Q1,Continuing,MXN,17.2296,,3169.0755
+OP-1051,Connected Mobility & Air,volume_price,Q1_2025,North_America,Connected_No_OEM_Q1,Continuing,MXN,18.4423,,3243.8237
+OP-1052,Connected Mobility & Air,volume_price,Q1_2025,EMEA,Connected_EM_Dir_Q1,Continuing,MXN,23.4633,,4425.5976
+OP-1053,Connected Mobility & Air,volume_price,Q1_2025,EMEA,Connected_EM_Cha_Q1,Continuing,MXN,24.8139,,4951.2610
+OP-1054,Connected Mobility & Air,volume_price,Q1_2025,EMEA,Connected_EM_OEM_Q1,Continuing,MXN,24.1045,,4610.3585
+OP-1055,Connected Mobility & Air,volume_price,Q1_2025,APAC,Connected_AP_Dir_Q1,Continuing,MXN,31.4103,,5392.1986
+OP-1056,Connected Mobility & Air,volume_price,Q1_2025,APAC,Connected_AP_Cha_Q1,Continuing,MXN,28.7222,,5632.9849
+OP-1057,Connected Mobility & Air,volume_price,Q1_2025,APAC,Connected_AP_OEM_Q1,Continuing,MXN,14.2412,,2670.2127
+OP-1058,Connected Mobility & Air,volume_price,Q2_2025,North_America,Connected_No_Dir_Q2,Continuing,MXN,28.3939,,4679.6298
+OP-1059,Connected Mobility & Air,volume_price,Q2_2025,North_America,Connected_No_Cha_Q2,Continuing,MXN,37.1553,,7207.8542
+OP-1060,Connected Mobility & Air,volume_price,Q2_2025,North_America,Connected_No_OEM_Q2,Continuing,MXN,14.6803,,2532.3218
+OP-1061,Connected Mobility & Air,volume_price,Q2_2025,EMEA,Connected_EM_Dir_Q2,Continuing,MXN,20.6825,,3882.4240
+OP-1062,Connected Mobility & Air,volume_price,Q2_2025,EMEA,Connected_EM_Cha_Q2,Continuing,MXN,23.9875,,4086.1255
+OP-1063,Connected Mobility & Air,volume_price,Q2_2025,EMEA,Connected_EM_OEM_Q2,Continuing,MXN,26.0295,,4682.9378
+OP-1064,Connected Mobility & Air,volume_price,Q2_2025,APAC,Connected_AP_Dir_Q2,Continuing,MXN,13.3973,,2267.2874
+OP-1065,Connected Mobility & Air,volume_price,Q2_2025,APAC,Connected_AP_Cha_Q2,Continuing,MXN,22.9581,,3796.0874
+OP-1066,Connected Mobility & Air,volume_price,Q2_2025,APAC,Connected_AP_OEM_Q2,Continuing,MXN,27.4214,,5446.4100
+OP-1067,Connected Mobility & Air,volume_price,Q3_2025,North_America,Connected_No_Dir_Q3,Continuing,MXN,24.3093,,4263.0263
+OP-1068,Connected Mobility & Air,volume_price,Q3_2025,North_America,Connected_No_Cha_Q3,Continuing,MXN,15.8000,,2639.8759
+OP-1069,Connected Mobility & Air,volume_price,Q3_2025,North_America,Connected_No_OEM_Q3,Continuing,MXN,18.3892,,3082.1080
+OP-1070,Connected Mobility & Air,volume_price,Q3_2025,EMEA,Connected_EM_Dir_Q3,Continuing,MXN,16.3114,,2712.5179
+OP-1071,Connected Mobility & Air,volume_price,Q3_2025,EMEA,Connected_EM_Cha_Q3,Continuing,MXN,18.9831,,3339.0143
+OP-1072,Connected Mobility & Air,volume_price,Q3_2025,EMEA,Connected_EM_OEM_Q3,Continuing,MXN,24.3825,,4817.9149
+OP-1073,Connected Mobility & Air,volume_price,Q3_2025,APAC,Connected_AP_Dir_Q3,Continuing,MXN,19.8324,,3918.1235
+OP-1074,Connected Mobility & Air,volume_price,Q3_2025,APAC,Connected_AP_Cha_Q3,Continuing,MXN,33.5855,,6291.6904
+OP-1075,Connected Mobility & Air,volume_price,Q3_2025,APAC,Connected_AP_OEM_Q3,Continuing,MXN,34.9631,,5744.2128
+OP-1076,Connected Mobility & Air,volume_price,Q4_2025,North_America,Connected_No_Dir_Q4,Continuing,MXN,24.1584,,4197.6581
+OP-1077,Connected Mobility & Air,volume_price,Q4_2025,North_America,Connected_No_Cha_Q4,Continuing,MXN,17.6951,,3426.4587
+OP-1078,Connected Mobility & Air,volume_price,Q4_2025,North_America,Connected_No_OEM_Q4,Continuing,MXN,38.6153,,6353.5965
+OP-1079,Connected Mobility & Air,volume_price,Q4_2025,EMEA,Connected_EM_Dir_Q4,Continuing,MXN,20.5004,,3529.3388
+OP-1080,Connected Mobility & Air,volume_price,Q4_2025,EMEA,Connected_EM_Cha_Q4,Continuing,MXN,25.4354,,4364.9577
+OP-1081,Connected Mobility & Air,volume_price,Q4_2025,EMEA,Connected_EM_OEM_Q4,Continuing,MXN,26.9032,,4954.0546
+OP-1082,Connected Mobility & Air,volume_price,Q4_2025,APAC,Connected_AP_Dir_Q4,Continuing,MXN,21.3087,,3700.1864
+OP-1083,Connected Mobility & Air,volume_price,Q4_2025,APAC,Connected_AP_Cha_Q4,Continuing,MXN,24.7325,,4522.0889
+OP-1084,Connected Mobility & Air,volume_price,Q4_2025,APAC,Connected_AP_OEM_Q4,Continuing,MXN,19.0109,,3790.3982
+OP-1085,Connected Mobility & Air,volume_price,Q1_2025,APAC,Divested_H_Q1,Divested_Hardware_Unit,MXN,12.7120,,2040.4794
+OP-1086,Connected Mobility & Air,volume_price,Q2_2025,North_America,Divested_H_Q2,Divested_Hardware_Unit,MXN,12.7120,,2040.4794
+OP-1087,Connected Mobility & Air,volume_price,Q3_2025,North_America,Divested_H_Q3,Divested_Hardware_Unit,MXN,12.7120,,2040.4794
+OP-1088,Connected Mobility & Air,volume_price,Q1_2025,APAC,Free_Pilot_Q1,Free_Pilot_Unbilled,MXN,9.0397,,0.0000
+OP-1089,Connected Mobility & Air,volume_price,Q2_2025,EMEA,Free_Pilot_Q2,Free_Pilot_Unbilled,MXN,9.0397,,0.0000
+OP-1090,Connected Mobility & Air,volume_price,Q3_2025,APAC,Free_Pilot_Q3,Free_Pilot_Unbilled,MXN,9.0397,,0.0000
+OP-1091,Connected Mobility & Air,volume_price,Q1_2025,EMEA,VOIDED_INV_Q1,VOIDED_INVOICE,MXN,7.9097,,1326.3116
+OP-1092,Connected Mobility & Air,volume_price,Q2_2025,APAC,VOIDED_INV_Q2,VOIDED_INVOICE,MXN,7.9097,,1326.3116
+OP-1093,Connected Mobility & Air,volume_price,Q3_2025,EMEA,VOIDED_INV_Q3,VOIDED_INVOICE,MXN,7.9097,,1326.3116
+OP-1094,Connected Mobility & Air,volume_price,Q1_2025,APAC,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,MXN,10.1696,,1734.4075
+OP-1095,Connected Mobility & Air,volume_price,Q2_2025,EMEA,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,MXN,10.1696,,1734.4075
+OP-1096,Connected Mobility & Air,volume_price,Q3_2025,EMEA,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,MXN,10.1696,,1734.4075
+OP-1097,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,USD,19.1943,,312.5658
+OP-1098,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,USD,26.8807,,429.7805
+OP-1099,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,USD,23.7203,,382.3955
+OP-1100,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,USD,17.4532,,255.0225
+OP-1101,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,USD,30.0405,,439.7559
+OP-1102,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,USD,12.3767,,147.0889
+OP-1103,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,USD,30.5081,,431.8644
+OP-1104,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,USD,22.9147,,270.7545
+OP-1105,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,USD,23.1743,,295.7846
+OP-1106,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,USD,17.6787,,245.0252
+OP-1107,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,USD,20.9317,,249.0852
+OP-1108,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,USD,15.9886,,212.3998
+OP-1109,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,USD,20.2420,,292.9672
+OP-1110,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,USD,18.4737,,273.7241
+OP-1111,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,USD,22.3018,,297.4007
+OP-1112,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,USD,12.6877,,192.2979
+OP-1113,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,USD,13.1382,,205.8490
+OP-1114,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,USD,21.2231,,275.2361
+OP-1115,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,USD,16.4103,,183.8188
+OP-1116,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,USD,20.5030,,243.6352
+OP-1117,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,USD,29.1710,,414.5471
+OP-1118,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,USD,18.7862,,248.8986
+OP-1119,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,USD,17.7194,,280.0022
+OP-1120,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,USD,18.0135,,245.6044
+OP-1121,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,USD,13.0206,,163.7331
+OP-1122,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,USD,18.5077,,295.2549
+OP-1123,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,USD,20.6700,,314.8422
+OP-1124,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,USD,11.7375,,0.0000
+OP-1125,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,USD,11.7375,,0.0000
+OP-1126,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,USD,11.7375,,0.0000
+OP-1127,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,USD,8.6677,,0.0000
+OP-1128,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,USD,8.6677,,0.0000
+OP-1129,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,USD,8.6677,,0.0000
+OP-1130,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,USD,3.9727,,53.1953
+OP-1131,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,USD,3.9727,,53.1953
+OP-1132,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,USD,3.9727,,53.1953
+OP-1133,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,USD,3.2504,,43.0629
+OP-1134,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,USD,3.2504,,43.0629
+OP-1135,Partner SaaS Tools,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,USD,3.2504,,43.0629
+OP-1136,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,EUR,30.2625,,119.7835
+OP-1137,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,EUR,57.9787,,214.3840
+OP-1138,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,EUR,25.5994,,94.3661
+OP-1139,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,EUR,41.8178,,197.7066
+OP-1140,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,EUR,25.1567,,119.5902
+OP-1141,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,EUR,35.5986,,157.9556
+OP-1142,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,EUR,37.0234,,129.9527
+OP-1143,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,EUR,57.2519,,255.8400
+OP-1144,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,EUR,37.6489,,163.7735
+OP-1145,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,EUR,64.3641,,280.6783
+OP-1146,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,EUR,25.8850,,116.5052
+OP-1147,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,EUR,59.9922,,229.9022
+OP-1148,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,EUR,56.3346,,223.4077
+OP-1149,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,EUR,40.5251,,142.2345
+OP-1150,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,EUR,61.5482,,210.0950
+OP-1151,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,EUR,26.8687,,110.0996
+OP-1152,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,EUR,47.6225,,194.0113
+OP-1153,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,EUR,25.2832,,85.7294
+OP-1154,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,EUR,50.0783,,184.6421
+OP-1155,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,EUR,26.4309,,90.4642
+OP-1156,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,EUR,52.8072,,183.7703
+OP-1157,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,EUR,60.9338,,237.7425
+OP-1158,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,EUR,51.3172,,226.0046
+OP-1159,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,EUR,47.1020,,192.3762
+OP-1160,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,EUR,27.7966,,123.3084
+OP-1161,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,EUR,26.5816,,126.3636
+OP-1162,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,EUR,65.7709,,264.3026
+OP-1163,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,EUR,25.2542,,0.0000
+OP-1164,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,EUR,25.2542,,0.0000
+OP-1165,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,EUR,25.2542,,0.0000
+OP-1166,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,EUR,18.6493,,0.0000
+OP-1167,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,EUR,18.6493,,0.0000
+OP-1168,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,EUR,18.6493,,0.0000
+OP-1169,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,EUR,8.5476,,32.7249
+OP-1170,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,EUR,8.5476,,32.7249
+OP-1171,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,EUR,8.5476,,32.7249
+OP-1172,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,EUR,6.9935,,26.4916
+OP-1173,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,EUR,6.9935,,26.4916
+OP-1174,Emerging Specialty Platform,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,EUR,6.9935,,26.4916

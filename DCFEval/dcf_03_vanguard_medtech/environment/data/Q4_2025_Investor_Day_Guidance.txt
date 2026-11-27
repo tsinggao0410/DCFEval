@@ -1,0 +1,97 @@
+TRANSCRIPT -- VANGUARD SURGICAL TECHNOLOGIES INC. (VANM) Q4 2025 RESULTS & ANNUAL INVESTOR DAY
+Date: February 20, 2026 | Currency: USD (millions unless stated)
+==========================================================================================
+
+[CEO PREPARED REMARKS -- MULTI-YEAR OPERATING PLAN]
+"Entering FY2026E, our continuing Parent platform is well-positioned for durable top-line
+compounding alongside our newly closed January 1 acquisition of QuantumGrid MedTech Solutions Inc.. Audited FY2025
+granular shipment, customer cohort, and facility utilization baselines for our Parent segments
+are published in `raw_operating_ledger.csv` (continuing status records only), and our Parent
+multi-year segment operating framework (volume/customer/capacity drivers, pricing, margins, and
+forward FX curves) is tabulated in Appendix A below. Standalone financial projections for
+QuantumGrid MedTech Solutions Inc. are disclosed in our SEC Form 8-K Item 2.01 filing (as subsequently amended)."
+
+[APPENDIX A -- PARENT SEGMENT MULTI-YEAR OPERATING FRAMEWORK (FEB 20 INVESTOR DAY BASELINE)]
+  (All rates shown as decimals unless noted; Gross Margin reflects initial Feb 20 deck prior to
+   subsequent Q1/H1 supplier contract updates.)
+
+  Segment 1: Orthopedic Implants | Driver: volume_price | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.0821 |    0.0682 |    0.0594 |    0.0491 |    0.0453
+  ASP Growth (decimal)                         |    0.0207 |    0.0221 |    0.0145 |    0.0176 |    0.0266
+  Segment Gross Margin - Feb Deck (decimal)    |    0.6674 |    0.6753 |    0.6831 |    0.6862 |    0.6893
+
+  Segment 2: Robotic Surgical Consoles | Driver: volume_price | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Unconstrained Demand Volume Growth (dec)     |    0.1194 |    0.1098 |    0.1025 |    0.0927 |    0.0836
+  ASP Growth (decimal)                         |    0.0235 |    0.0253 |    0.0275 |    0.0187 |    0.0238
+  Segment Gross Margin - Feb Deck (decimal)    |    0.6347 |    0.6383 |    0.6418 |    0.6453 |    0.6489
+
+  Segment 3: Connected Monitoring Subscriptions | Driver: customer_arpu | Billing Ccy: USD
+  Metric                                       |   FY2026E |   FY2027E |   FY2028E |   FY2029E |   FY2030E
+  ----------------------------------------------------------------------------------------------------------
+  Annual Retention Rate (decimal)              |    0.9328 |    0.9353 |    0.9378 |    0.9403 |    0.9428
+  New Customer Additions (Thousands)           |    533.65 |    529.66 |    474.83 |    505.70 |    508.72
+  ARPU Growth (decimal)                        |    0.0448 |    0.0448 |    0.0256 |    0.0265 |    0.0299
+  Segment Gross Margin - Feb Deck (decimal)    |    0.6332 |    0.6342 |    0.6352 |    0.6363 |    0.6373
+
+[CFO PREPARED REMARKS -- PARENT OPEX LEVERAGE, CAPEX & WORKING CAPITAL GUIDANCE]
+"For Parent operating expenses, anchor on FY2025A Continuing Adjusted OpEx ratios (excluding
+Discontinued Operations and One-Time charges in Form 10-K Notes 4 and 15). Sequential annual
+Parent OpEx margin steps below apply to Parent Continuing Revenue (excluding TargetCo, whose
+standalone OpEx, phased cost synergies, and FY2026E integration cost are modeled separately per
+Form 8-K Item 2.01 and any subsequent Form 8-K/A amendments):"
+
+  Year       | Parent R&D YoY | Parent S&M YoY | Parent G&A YoY
+  -----------+----------------+----------------+---------------
+  FY2026E    |      -25.0 bps |      -35.0 bps |      -15.0 bps
+  FY2027E    |      -25.0 bps |      -20.0 bps |      -10.0 bps
+  FY2028E    |      -20.0 bps |      -30.0 bps |      -15.0 bps
+  FY2029E    |       +0.0 bps |      -30.0 bps |       +0.0 bps
+  FY2030E    |       +0.0 bps |       +0.0 bps |       +0.0 bps
+
+"Parent Capital Expenditures (initial February budget): Maintenance CapEx (% of Parent
+Continuing Revenue) plus Discrete Parent Expansion CapEx (TargetCo maintenance CapEx is modeled
+separately on TargetCo revenue per Form 8-K Item 2.01):"
+  Year       | Parent Maint CapEx % | Initial Feb Expansion CapEx (USDM)
+  -----------+----------------------+-------------------------------------
+  FY2026E    |               3.03% |                                0.00
+  FY2027E    |               2.93% |                            2,180.25
+  FY2028E    |               2.83% |                            1,054.64
+  FY2029E    |               2.73% |                                0.00
+  FY2030E    |               2.63% |                                0.00
+
+"Consolidated Operating Net Working Capital Guidance (365-day convention):"
+  * Anchor FY2025A Parent Continuing DSO (AR / Parent Cont. Rev x 365), DIO (Inv / Parent Cont.
+    COGS x 365), and DPO (AP / Parent Cont. COGS x 365). Apply the annual step changes below to
+    derive forward consolidated DSO, DIO, and DPO applied to Consolidated Revenue and Consolidated
+    COGS (Parent + TargetCo), measuring FY2026E Change in NWC relative to the January 1, 2026
+    Pro Forma Post-Acquisition Opening NWC (Parent FY2025A + acquired TargetCo AR/Inventory less AP):
+      - DSO annual change: -0.75 days/yr (floor 15.0 days).
+      - DIO annual change: -0.50 days/yr (if FY2025A DIO <= 5.0 days, hold constant; floor 0.0 days).
+      - DPO annual change: +0.50 days/yr (floor 15.0 days).
+  * Other Current Operating Assets %, Accrued Operating Liabilities %, and Deferred Revenue %
+    below apply to Consolidated Revenue (Parent + TargetCo):
+  Year       | Other_CA% | Accrued% | DefRev%
+  -----------+-----------+----------+--------
+  FY2026E    |    0.0520 |   0.0992 |  0.0000
+  FY2027E    |    0.0520 |   0.0992 |  0.0000
+  FY2028E    |    0.0520 |   0.0992 |  0.0000
+  FY2029E    |    0.0520 |   0.0992 |  0.0000
+  FY2030E    |    0.0520 |   0.0992 |  0.0000
+
+[CFO Q&A -- INITIAL CAPITAL STRUCTURE & VALUATION PARAMETERS]
+Initial February Target Debt-to-Total-Capital weight (w_D) trajectory:
+  FY2026E: w_D=16.11%, FY2027E: w_D=16.99%, FY2028E: w_D=17.86%, FY2029E: w_D=18.73%, FY2030E: w_D=19.61%
+
+Valuation Benchmarks (US Treasury Yield Curve in `treasury_yield_curve.csv`; FINRA TRACE Bond Prints in `trace_bond_trades.csv`):
+  * Equity Risk Premium (ERP):           5.6600%
+  * Size Premium (SP):                   1.0000%
+  * Country Risk Premium (CRP):          0.0000% (100% domestic US operations)
+  * Benchmark SOFR (Feb 20 quote):       4.8000%
+  * Perpetuity Terminal Growth Rate (g): 2.6900%
+  * Terminal Exit EV/EBITDA Multiple:    6.66x
+  * Steady-State Terminal RONIC:         15.9200%
+  * Valuation-Date Spot FX Rate:         1.0000 USD per 1 USD

@@ -1,0 +1,91 @@
+Trade_ID,Trade_Date,CUSIP,Instrument_Name,Rate_Type,Stated_Annual_Coupon,Coupon_Freq,Remaining_Yrs,Trade_Size_Par_K,Side,Status,Accrued_Interest_Pct_Par,Dirty_Price_Pct_Par
+TR-80001,2026-03-25,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,BUY,SETTLED,1.8545,112.599971
+TR-80002,2026-03-25,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,INTERDEALER,SETTLED,1.8545,112.097993
+TR-80003,2026-03-25,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,SELL,SETTLED,1.8545,112.385517
+TR-80004,2026-03-25,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,250,INTERDEALER,SETTLED,1.8545,112.616361
+TR-80005,2026-03-25,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,INTERDEALER,SETTLED,1.8545,112.719866
+TR-80031,2026-03-25,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,INTERDEALER,SETTLED,0.7534,95.938523
+TR-80032,2026-03-25,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,500,BUY,SETTLED,0.7534,96.017665
+TR-80033,2026-03-25,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,SELL,SETTLED,0.7534,95.583007
+TR-80034,2026-03-25,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,250,BUY,SETTLED,0.7534,95.825414
+TR-80035,2026-03-25,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,BUY,SETTLED,0.7534,95.589778
+TR-80061,2026-03-25,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,50,BUY,SETTLED,3.1450,98.283068
+TR-80062,2026-03-25,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,50,BUY,SETTLED,3.1450,98.343847
+TR-80063,2026-03-25,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,500,SELL,SETTLED,3.1450,97.961396
+TR-80064,2026-03-25,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,50,BUY,SETTLED,3.1450,98.300459
+TR-80065,2026-03-25,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,INTERDEALER,SETTLED,3.1450,98.218760
+TR-80006,2026-03-26,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1000,SELL,SETTLED,1.8728,109.444003
+TR-80007,2026-03-26,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,SELL,SETTLED,1.8728,108.904256
+TR-80008,2026-03-26,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,SELL,SETTLED,1.8728,109.181061
+TR-80009,2026-03-26,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,SELL,SETTLED,1.8728,109.124683
+TR-80010,2026-03-26,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1000,INTERDEALER,SETTLED,1.8728,109.543664
+TR-80036,2026-03-26,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,SELL,SETTLED,0.7595,92.215944
+TR-80037,2026-03-26,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,500,BUY,SETTLED,0.7595,91.718251
+TR-80038,2026-03-26,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,INTERDEALER,SETTLED,0.7595,91.708143
+TR-80039,2026-03-26,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,SELL,SETTLED,0.7595,91.713437
+TR-80040,2026-03-26,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,SELL,SETTLED,0.7595,92.171900
+TR-80066,2026-03-26,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,BUY,SETTLED,3.1714,98.199133
+TR-80067,2026-03-26,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,500,BUY,SETTLED,3.1714,97.899922
+TR-80068,2026-03-26,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,SELL,SETTLED,3.1714,97.968063
+TR-80069,2026-03-26,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,BUY,SETTLED,3.1714,98.478203
+TR-80070,2026-03-26,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,50,SELL,SETTLED,3.1714,97.873016
+TR-80011,2026-03-27,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,SELL,SETTLED,1.8910,112.157203
+TR-80012,2026-03-27,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,INTERDEALER,SETTLED,1.8910,112.098106
+TR-80013,2026-03-27,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,SELL,SETTLED,1.8910,112.136862
+TR-80014,2026-03-27,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,INTERDEALER,SETTLED,1.8910,112.435505
+TR-80015,2026-03-27,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,250,SELL,SETTLED,1.8910,112.015220
+TR-80041,2026-03-27,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,250,SELL,SETTLED,0.7657,92.634821
+TR-80042,2026-03-27,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,INTERDEALER,SETTLED,0.7657,92.746589
+TR-80043,2026-03-27,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,INTERDEALER,SETTLED,0.7657,92.900296
+TR-80044,2026-03-27,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,500,BUY,SETTLED,0.7657,92.563420
+TR-80045,2026-03-27,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,250,BUY,SETTLED,0.7657,92.966180
+TR-80071,2026-03-27,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,INTERDEALER,SETTLED,3.1978,100.542332
+TR-80072,2026-03-27,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,500,BUY,SETTLED,3.1978,100.623528
+TR-80073,2026-03-27,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,50,BUY,SETTLED,3.1978,100.882211
+TR-80074,2026-03-27,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,BUY,SETTLED,3.1978,100.773732
+TR-80075,2026-03-27,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,INTERDEALER,SETTLED,3.1978,100.311474
+TR-80016,2026-03-30,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,250,INTERDEALER,SETTLED,1.9093,112.264281
+TR-80017,2026-03-30,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,INTERDEALER,SETTLED,1.9093,112.615310
+TR-80018,2026-03-30,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,500,SELL,SETTLED,1.9093,112.356749
+TR-80019,2026-03-30,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,250,INTERDEALER,SETTLED,1.9093,112.276208
+TR-80020,2026-03-30,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,50,BUY,SETTLED,1.9093,112.436704
+TR-80046,2026-03-30,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,50,SELL,SETTLED,0.7718,96.166810
+TR-80047,2026-03-30,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,500,SELL,SETTLED,0.7718,95.841697
+TR-80048,2026-03-30,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,BUY,SETTLED,0.7718,95.474490
+TR-80049,2026-03-30,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,INTERDEALER,SETTLED,0.7718,96.119609
+TR-80050,2026-03-30,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,250,BUY,SETTLED,0.7718,95.739421
+TR-80076,2026-03-30,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,500,SELL,SETTLED,3.2242,98.534897
+TR-80077,2026-03-30,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,SELL,SETTLED,3.2242,98.489293
+TR-80078,2026-03-30,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,500,INTERDEALER,SETTLED,3.2242,97.827419
+TR-80079,2026-03-30,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,250,SELL,SETTLED,3.2242,98.488828
+TR-80080,2026-03-30,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,INTERDEALER,SETTLED,3.2242,98.102730
+TR-80021,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1000,SELL,SETTLED,1.9275,110.424700
+TR-80022,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1000,BUY,SETTLED,1.9275,110.626100
+TR-80023,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,750,SELL,SETTLED,1.9275,110.241200
+TR-80024,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,250,SELL,SETTLED,1.9275,110.138100
+TR-80025,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,750,BUY,SETTLED,1.9275,110.678900
+TR-80026,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1500,INTERDEALER,SETTLED,1.9275,110.399450
+TR-80027,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,25,BUY,SETTLED,1.9275,107.602300
+TR-80028,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,75,SELL,SETTLED,1.9275,108.502300
+TR-80029,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,1250,SELL,CANCELLED,1.9275,103.952300
+TR-80030,2026-03-31,HEL117A2,Senior Unsecured Notes,fixed,0.0657,2,5.0,2500,BUY,CORRECTION_REVERSAL,1.9275,103.952300
+TR-80051,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1000,BUY,SETTLED,0.7780,94.152100
+TR-80052,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,2000,BUY,SETTLED,0.7780,93.902300
+TR-80053,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,1500,SELL,SETTLED,0.7780,93.984900
+TR-80054,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,250,SELL,SETTLED,0.7780,93.572900
+TR-80055,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,750,SELL,SETTLED,0.7780,94.053000
+TR-80056,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,750,INTERDEALER,SETTLED,0.7780,92.804800
+TR-80057,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,25,BUY,SETTLED,0.7780,96.935300
+TR-80058,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,75,SELL,SETTLED,0.7780,91.885300
+TR-80059,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,2500,BUY,CANCELLED,0.7780,89.085300
+TR-80060,2026-03-31,HEL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0221,2,4.0,500,BUY,CORRECTION_REVERSAL,0.7780,100.985300
+TR-80081,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,INTERDEALER,SETTLED,3.2506,99.327700
+TR-80082,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,2000,BUY,SETTLED,3.2506,99.226800
+TR-80083,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1500,BUY,SETTLED,3.2506,99.581400
+TR-80084,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,BUY,SETTLED,3.2506,99.293800
+TR-80085,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,2000,BUY,SETTLED,3.2506,99.184900
+TR-80086,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1000,SELL,SETTLED,3.2506,100.380500
+TR-80087,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,15,BUY,SETTLED,3.2506,96.585000
+TR-80088,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,25,BUY,SETTLED,3.2506,102.535000
+TR-80089,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,2500,BUY,CANCELLED,3.2506,92.935000
+TR-80090,2026-03-31,HEL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0950,2,6.0,1250,SELL,CORRECTION_REVERSAL,3.2506,92.935000

@@ -1,0 +1,91 @@
+Trade_ID,Trade_Date,CUSIP,Instrument_Name,Rate_Type,Stated_Annual_Coupon,Coupon_Freq,Remaining_Yrs,Trade_Size_Par_K,Side,Status,Accrued_Interest_Pct_Par,Dirty_Price_Pct_Par
+TR-80001,2026-03-25,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,INTERDEALER,SETTLED,1.0954,107.741876
+TR-80002,2026-03-25,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,SELL,SETTLED,1.0954,108.264582
+TR-80003,2026-03-25,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,50,INTERDEALER,SETTLED,1.0954,108.007321
+TR-80004,2026-03-25,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,50,INTERDEALER,SETTLED,1.0954,108.104419
+TR-80005,2026-03-25,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,INTERDEALER,SETTLED,1.0954,107.990689
+TR-80031,2026-03-25,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,INTERDEALER,SETTLED,0.8042,93.126286
+TR-80032,2026-03-25,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,BUY,SETTLED,0.8042,92.797630
+TR-80033,2026-03-25,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,SELL,SETTLED,0.8042,92.665333
+TR-80034,2026-03-25,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,50,INTERDEALER,SETTLED,0.8042,92.720687
+TR-80035,2026-03-25,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,INTERDEALER,SETTLED,0.8042,93.309088
+TR-80061,2026-03-25,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,SELL,SETTLED,2.2145,98.885625
+TR-80062,2026-03-25,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,SELL,SETTLED,2.2145,98.767889
+TR-80063,2026-03-25,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,INTERDEALER,SETTLED,2.2145,99.058392
+TR-80064,2026-03-25,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,2.2145,99.106375
+TR-80065,2026-03-25,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,2.2145,99.445562
+TR-80006,2026-03-26,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,50,INTERDEALER,SETTLED,1.1139,110.696679
+TR-80007,2026-03-26,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,INTERDEALER,SETTLED,1.1139,110.197706
+TR-80008,2026-03-26,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,50,BUY,SETTLED,1.1139,110.796520
+TR-80009,2026-03-26,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,INTERDEALER,SETTLED,1.1139,110.630174
+TR-80010,2026-03-26,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,50,SELL,SETTLED,1.1139,110.395631
+TR-80036,2026-03-26,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,BUY,SETTLED,0.8112,92.962103
+TR-80037,2026-03-26,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,INTERDEALER,SETTLED,0.8112,93.006599
+TR-80038,2026-03-26,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,INTERDEALER,SETTLED,0.8112,92.696323
+TR-80039,2026-03-26,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,SELL,SETTLED,0.8112,93.309197
+TR-80040,2026-03-26,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,50,INTERDEALER,SETTLED,0.8112,93.174012
+TR-80066,2026-03-26,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,2.2437,95.846244
+TR-80067,2026-03-26,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,INTERDEALER,SETTLED,2.2437,95.626800
+TR-80068,2026-03-26,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,BUY,SETTLED,2.2437,95.888315
+TR-80069,2026-03-26,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,INTERDEALER,SETTLED,2.2437,96.350607
+TR-80070,2026-03-26,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,SELL,SETTLED,2.2437,95.943357
+TR-80011,2026-03-27,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,BUY,SETTLED,1.1324,108.313178
+TR-80012,2026-03-27,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,500,INTERDEALER,SETTLED,1.1324,108.347461
+TR-80013,2026-03-27,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,INTERDEALER,SETTLED,1.1324,108.110178
+TR-80014,2026-03-27,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,BUY,SETTLED,1.1324,108.380541
+TR-80015,2026-03-27,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,500,SELL,SETTLED,1.1324,107.738715
+TR-80041,2026-03-27,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,INTERDEALER,SETTLED,0.8182,96.142892
+TR-80042,2026-03-27,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,50,INTERDEALER,SETTLED,0.8182,96.232843
+TR-80043,2026-03-27,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,50,INTERDEALER,SETTLED,0.8182,96.202627
+TR-80044,2026-03-27,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,BUY,SETTLED,0.8182,96.271414
+TR-80045,2026-03-27,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,50,INTERDEALER,SETTLED,0.8182,95.642543
+TR-80071,2026-03-27,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,SELL,SETTLED,2.2728,95.697244
+TR-80072,2026-03-27,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,INTERDEALER,SETTLED,2.2728,95.107300
+TR-80073,2026-03-27,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,BUY,SETTLED,2.2728,95.398641
+TR-80074,2026-03-27,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,2.2728,95.164791
+TR-80075,2026-03-27,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,INTERDEALER,SETTLED,2.2728,95.633191
+TR-80016,2026-03-30,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,BUY,SETTLED,1.1509,110.893258
+TR-80017,2026-03-30,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,INTERDEALER,SETTLED,1.1509,111.378519
+TR-80018,2026-03-30,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,SELL,SETTLED,1.1509,111.304396
+TR-80019,2026-03-30,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,INTERDEALER,SETTLED,1.1509,111.409118
+TR-80020,2026-03-30,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,SELL,SETTLED,1.1509,111.413496
+TR-80046,2026-03-30,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,SELL,SETTLED,0.8252,96.123520
+TR-80047,2026-03-30,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,SELL,SETTLED,0.8252,95.830545
+TR-80048,2026-03-30,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,BUY,SETTLED,0.8252,95.820790
+TR-80049,2026-03-30,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,INTERDEALER,SETTLED,0.8252,96.064981
+TR-80050,2026-03-30,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,SELL,SETTLED,0.8252,95.939012
+TR-80076,2026-03-30,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,50,BUY,SETTLED,2.3020,95.043880
+TR-80077,2026-03-30,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,INTERDEALER,SETTLED,2.3020,95.678619
+TR-80078,2026-03-30,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,INTERDEALER,SETTLED,2.3020,95.550441
+TR-80079,2026-03-30,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,INTERDEALER,SETTLED,2.3020,95.226051
+TR-80080,2026-03-30,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,INTERDEALER,SETTLED,2.3020,95.535439
+TR-80021,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,500,INTERDEALER,SETTLED,1.1694,109.638100
+TR-80022,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,BUY,SETTLED,1.1694,109.160000
+TR-80023,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,BUY,SETTLED,1.1694,109.143900
+TR-80024,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,250,INTERDEALER,SETTLED,1.1694,109.178900
+TR-80025,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,1000,BUY,SETTLED,1.1694,109.283600
+TR-80026,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,2000,INTERDEALER,SETTLED,1.1694,109.340575
+TR-80027,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,75,BUY,SETTLED,1.1694,107.354900
+TR-80028,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,75,SELL,SETTLED,1.1694,111.654900
+TR-80029,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,2500,SELL,CANCELLED,1.1694,104.554900
+TR-80030,2026-03-31,VAN117A2,Senior Unsecured Notes,fixed,0.0666,2,5.0,500,SELL,CORRECTION_REVERSAL,1.1694,104.554900
+TR-80051,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,INTERDEALER,SETTLED,0.8322,95.012600
+TR-80052,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,1000,INTERDEALER,SETTLED,0.8322,94.579900
+TR-80053,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,250,BUY,SETTLED,0.8322,95.004600
+TR-80054,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,2000,BUY,SETTLED,0.8322,95.132700
+TR-80055,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,INTERDEALER,SETTLED,0.8322,94.834900
+TR-80056,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,INTERDEALER,SETTLED,0.8322,93.662200
+TR-80057,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,25,BUY,SETTLED,0.8322,92.860800
+TR-80058,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,75,SELL,SETTLED,0.8322,97.160800
+TR-80059,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,SELL,CANCELLED,0.8322,101.960800
+TR-80060,2026-03-31,VAN134A3,Convertible Senior Notes (Physical Settlement),convertible_physical,0.0252,2,4.0,500,SELL,CORRECTION_REVERSAL,0.8322,88.310800
+TR-80081,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,BUY,SETTLED,2.3312,97.582400
+TR-80082,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,1000,SELL,SETTLED,2.3312,97.452700
+TR-80083,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,INTERDEALER,SETTLED,2.3312,97.438200
+TR-80084,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,250,SELL,SETTLED,2.3312,97.233900
+TR-80085,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,2000,INTERDEALER,SETTLED,2.3312,97.185700
+TR-80086,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,500,BUY,SETTLED,2.3312,97.206350
+TR-80087,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,45,SELL,SETTLED,2.3312,99.650100
+TR-80088,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,45,SELL,SETTLED,2.3312,94.450100
+TR-80089,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,2500,SELL,CANCELLED,2.3312,102.500100
+TR-80090,2026-03-31,VAN901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.1050,2,6.0,2500,BUY,CORRECTION_REVERSAL,2.3312,90.800100

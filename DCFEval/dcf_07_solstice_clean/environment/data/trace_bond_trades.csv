@@ -1,0 +1,91 @@
+Trade_ID,Trade_Date,CUSIP,Instrument_Name,Rate_Type,Stated_Annual_Coupon,Coupon_Freq,Remaining_Yrs,Trade_Size_Par_K,Side,Status,Accrued_Interest_Pct_Par,Dirty_Price_Pct_Par
+TR-80001,2026-06-24,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,50,BUY,SETTLED,1.4296,110.428525
+TR-80002,2026-06-24,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,50,BUY,SETTLED,1.4296,110.746790
+TR-80003,2026-06-24,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,BUY,SETTLED,1.4296,110.753669
+TR-80004,2026-06-24,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,INTERDEALER,SETTLED,1.4296,110.273408
+TR-80005,2026-06-24,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,50,SELL,SETTLED,1.4296,110.818128
+TR-80031,2026-06-24,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1000,SELL,SETTLED,0.8501,95.524871
+TR-80032,2026-06-24,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,SELL,SETTLED,0.8501,96.009517
+TR-80033,2026-06-24,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,SELL,SETTLED,0.8501,95.348387
+TR-80034,2026-06-24,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,BUY,SETTLED,0.8501,95.697828
+TR-80035,2026-06-24,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,INTERDEALER,SETTLED,0.8501,96.054215
+TR-80061,2026-06-24,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,50,BUY,SETTLED,1.4267,96.846368
+TR-80062,2026-06-24,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,INTERDEALER,SETTLED,1.4267,96.401819
+TR-80063,2026-06-24,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,BUY,SETTLED,1.4267,96.701540
+TR-80064,2026-06-24,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,INTERDEALER,SETTLED,1.4267,96.431390
+TR-80065,2026-06-24,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,SELL,SETTLED,1.4267,96.440957
+TR-80006,2026-06-25,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1000,SELL,SETTLED,1.4484,109.846868
+TR-80007,2026-06-25,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,BUY,SETTLED,1.4484,109.688515
+TR-80008,2026-06-25,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1000,INTERDEALER,SETTLED,1.4484,109.856785
+TR-80009,2026-06-25,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,BUY,SETTLED,1.4484,109.865091
+TR-80010,2026-06-25,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,INTERDEALER,SETTLED,1.4484,109.897912
+TR-80036,2026-06-25,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,INTERDEALER,SETTLED,0.8584,94.592580
+TR-80037,2026-06-25,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,INTERDEALER,SETTLED,0.8584,94.839006
+TR-80038,2026-06-25,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,250,SELL,SETTLED,0.8584,95.325133
+TR-80039,2026-06-25,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,250,BUY,SETTLED,0.8584,95.207774
+TR-80040,2026-06-25,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1000,INTERDEALER,SETTLED,0.8584,94.609563
+TR-80066,2026-06-25,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,50,SELL,SETTLED,1.4503,96.955788
+TR-80067,2026-06-25,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,50,BUY,SETTLED,1.4503,97.526477
+TR-80068,2026-06-25,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,INTERDEALER,SETTLED,1.4503,97.518441
+TR-80069,2026-06-25,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,SELL,SETTLED,1.4503,97.428342
+TR-80070,2026-06-25,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1000,INTERDEALER,SETTLED,1.4503,97.689581
+TR-80011,2026-06-26,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1000,BUY,SETTLED,1.4671,107.706228
+TR-80012,2026-06-26,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,BUY,SETTLED,1.4671,107.263798
+TR-80013,2026-06-26,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,SELL,SETTLED,1.4671,107.698123
+TR-80014,2026-06-26,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,50,BUY,SETTLED,1.4671,107.012639
+TR-80015,2026-06-26,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,INTERDEALER,SETTLED,1.4671,107.637094
+TR-80041,2026-06-26,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,BUY,SETTLED,0.8667,92.435039
+TR-80042,2026-06-26,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,SELL,SETTLED,0.8667,92.569273
+TR-80043,2026-06-26,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1000,SELL,SETTLED,0.8667,92.425474
+TR-80044,2026-06-26,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,INTERDEALER,SETTLED,0.8667,92.421266
+TR-80045,2026-06-26,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,INTERDEALER,SETTLED,0.8667,92.885026
+TR-80071,2026-06-26,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,50,BUY,SETTLED,1.4739,93.926847
+TR-80072,2026-06-26,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,BUY,SETTLED,1.4739,93.839077
+TR-80073,2026-06-26,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,SELL,SETTLED,1.4739,94.128092
+TR-80074,2026-06-26,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,BUY,SETTLED,1.4739,93.872540
+TR-80075,2026-06-26,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,INTERDEALER,SETTLED,1.4739,94.559585
+TR-80016,2026-06-29,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,SELL,SETTLED,1.4858,106.521229
+TR-80017,2026-06-29,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1000,INTERDEALER,SETTLED,1.4858,106.505493
+TR-80018,2026-06-29,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,SELL,SETTLED,1.4858,106.993541
+TR-80019,2026-06-29,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1000,BUY,SETTLED,1.4858,106.762919
+TR-80020,2026-06-29,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,SELL,SETTLED,1.4858,106.651648
+TR-80046,2026-06-29,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,SELL,SETTLED,0.8750,94.818529
+TR-80047,2026-06-29,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,BUY,SETTLED,0.8750,94.905254
+TR-80048,2026-06-29,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,BUY,SETTLED,0.8750,94.582687
+TR-80049,2026-06-29,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,SELL,SETTLED,0.8750,94.750341
+TR-80050,2026-06-29,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,50,BUY,SETTLED,0.8750,94.580577
+TR-80076,2026-06-29,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1000,SELL,SETTLED,1.4975,97.083029
+TR-80077,2026-06-29,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,INTERDEALER,SETTLED,1.4975,97.032133
+TR-80078,2026-06-29,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,50,INTERDEALER,SETTLED,1.4975,96.965125
+TR-80079,2026-06-29,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1000,SELL,SETTLED,1.4975,97.744912
+TR-80080,2026-06-29,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,BUY,SETTLED,1.4975,97.670652
+TR-80021,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,2000,INTERDEALER,SETTLED,1.5046,108.807100
+TR-80022,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,BUY,SETTLED,1.5046,108.692800
+TR-80023,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,SELL,SETTLED,1.5046,108.249500
+TR-80024,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,2000,BUY,SETTLED,1.5046,108.790700
+TR-80025,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,2000,SELL,SETTLED,1.5046,108.721000
+TR-80026,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,250,SELL,SETTLED,1.5046,104.095000
+TR-80027,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,75,BUY,SETTLED,1.5046,105.720000
+TR-80028,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,15,SELL,SETTLED,1.5046,105.720000
+TR-80029,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,500,BUY,CANCELLED,1.5046,113.770000
+TR-80030,2026-06-30,SOL117A2,Senior Unsecured Notes,fixed,0.0675,2,5.0,1250,SELL,CORRECTION_REVERSAL,1.5046,115.720000
+TR-80051,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1500,SELL,SETTLED,0.8833,93.671100
+TR-80052,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,250,BUY,SETTLED,0.8833,93.847900
+TR-80053,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1500,INTERDEALER,SETTLED,0.8833,93.937600
+TR-80054,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,250,INTERDEALER,SETTLED,0.8833,93.669100
+TR-80055,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,2000,BUY,SETTLED,0.8833,93.890900
+TR-80056,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,SELL,SETTLED,0.8833,93.628200
+TR-80057,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,15,BUY,SETTLED,0.8833,96.914700
+TR-80058,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,15,BUY,SETTLED,0.8833,96.914700
+TR-80059,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,1250,BUY,CANCELLED,0.8833,89.064700
+TR-80060,2026-06-30,SOL134A3,Convertible Senior Notes (Net Share Settled),convertible_nss,0.0299,2,4.0,500,BUY,CORRECTION_REVERSAL,0.8833,99.014700
+TR-80081,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,SELL,SETTLED,1.5211,95.474300
+TR-80082,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,SELL,SETTLED,1.5211,95.644000
+TR-80083,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1000,INTERDEALER,SETTLED,1.5211,95.110600
+TR-80084,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,250,INTERDEALER,SETTLED,1.5211,95.157500
+TR-80085,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1500,SELL,SETTLED,1.5211,95.615400
+TR-80086,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,500,SELL,SETTLED,1.5211,95.392700
+TR-80087,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,25,SELL,SETTLED,1.5211,92.577500
+TR-80088,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,25,BUY,SETTLED,1.5211,97.777500
+TR-80089,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1250,SELL,CANCELLED,1.5211,90.677500
+TR-80090,2026-06-30,SOL901P1,Acquisition Senior Subordinated PIK Mezzanine Note,pik_mezzanine,0.0850,2,6.0,1250,BUY,CORRECTION_REVERSAL,1.5211,88.927500

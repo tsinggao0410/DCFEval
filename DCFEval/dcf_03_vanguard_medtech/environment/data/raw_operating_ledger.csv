@@ -1,0 +1,136 @@
+Record_ID,Segment,Driver_Type,Period,Region,SKU_or_Cohort,Status,Local_Currency,Primary_Volume_or_Customers_or_Cap,Utilized_Units_M,Local_Revenue_or_ARR_M
+OP-1001,Orthopedic Implants,volume_price,Q1_2025,North_America,Orthopedic_No_Dir_Q1,Continuing,USD,4.2642,,375.7809
+OP-1002,Orthopedic Implants,volume_price,Q1_2025,North_America,Orthopedic_No_Cha_Q1,Continuing,USD,5.7929,,518.1976
+OP-1003,Orthopedic Implants,volume_price,Q1_2025,North_America,Orthopedic_No_OEM_Q1,Continuing,USD,6.0757,,497.9349
+OP-1004,Orthopedic Implants,volume_price,Q1_2025,EMEA,Orthopedic_EM_Dir_Q1,Continuing,USD,6.3510,,506.8894
+OP-1005,Orthopedic Implants,volume_price,Q1_2025,EMEA,Orthopedic_EM_Cha_Q1,Continuing,USD,3.5883,,298.1992
+OP-1006,Orthopedic Implants,volume_price,Q1_2025,EMEA,Orthopedic_EM_OEM_Q1,Continuing,USD,5.7987,,516.9856
+OP-1007,Orthopedic Implants,volume_price,Q1_2025,APAC,Orthopedic_AP_Dir_Q1,Continuing,USD,3.2839,,283.3059
+OP-1008,Orthopedic Implants,volume_price,Q1_2025,APAC,Orthopedic_AP_Cha_Q1,Continuing,USD,3.1065,,279.1586
+OP-1009,Orthopedic Implants,volume_price,Q1_2025,APAC,Orthopedic_AP_OEM_Q1,Continuing,USD,2.2177,,181.1958
+OP-1010,Orthopedic Implants,volume_price,Q2_2025,North_America,Orthopedic_No_Dir_Q2,Continuing,USD,2.9818,,221.8431
+OP-1011,Orthopedic Implants,volume_price,Q2_2025,North_America,Orthopedic_No_Cha_Q2,Continuing,USD,6.7732,,580.1379
+OP-1012,Orthopedic Implants,volume_price,Q2_2025,North_America,Orthopedic_No_OEM_Q2,Continuing,USD,5.5005,,464.6815
+OP-1013,Orthopedic Implants,volume_price,Q2_2025,EMEA,Orthopedic_EM_Dir_Q2,Continuing,USD,4.0074,,321.8369
+OP-1014,Orthopedic Implants,volume_price,Q2_2025,EMEA,Orthopedic_EM_Cha_Q2,Continuing,USD,3.8538,,289.3238
+OP-1015,Orthopedic Implants,volume_price,Q2_2025,EMEA,Orthopedic_EM_OEM_Q2,Continuing,USD,4.6427,,381.5241
+OP-1016,Orthopedic Implants,volume_price,Q2_2025,APAC,Orthopedic_AP_Dir_Q2,Continuing,USD,6.7536,,593.9608
+OP-1017,Orthopedic Implants,volume_price,Q2_2025,APAC,Orthopedic_AP_Cha_Q2,Continuing,USD,4.9002,,406.0581
+OP-1018,Orthopedic Implants,volume_price,Q2_2025,APAC,Orthopedic_AP_OEM_Q2,Continuing,USD,5.8031,,498.0671
+OP-1019,Orthopedic Implants,volume_price,Q3_2025,North_America,Orthopedic_No_Dir_Q3,Continuing,USD,3.2268,,283.7044
+OP-1020,Orthopedic Implants,volume_price,Q3_2025,North_America,Orthopedic_No_Cha_Q3,Continuing,USD,4.2362,,359.6899
+OP-1021,Orthopedic Implants,volume_price,Q3_2025,North_America,Orthopedic_No_OEM_Q3,Continuing,USD,2.6556,,212.1777
+OP-1022,Orthopedic Implants,volume_price,Q3_2025,EMEA,Orthopedic_EM_Dir_Q3,Continuing,USD,3.5905,,281.6670
+OP-1023,Orthopedic Implants,volume_price,Q3_2025,EMEA,Orthopedic_EM_Cha_Q3,Continuing,USD,6.2262,,529.0549
+OP-1024,Orthopedic Implants,volume_price,Q3_2025,EMEA,Orthopedic_EM_OEM_Q3,Continuing,USD,6.0118,,493.5569
+OP-1025,Orthopedic Implants,volume_price,Q3_2025,APAC,Orthopedic_AP_Dir_Q3,Continuing,USD,4.9740,,375.7349
+OP-1026,Orthopedic Implants,volume_price,Q3_2025,APAC,Orthopedic_AP_Cha_Q3,Continuing,USD,4.1939,,326.4925
+OP-1027,Orthopedic Implants,volume_price,Q3_2025,APAC,Orthopedic_AP_OEM_Q3,Continuing,USD,6.8642,,538.5791
+OP-1028,Orthopedic Implants,volume_price,Q4_2025,North_America,Orthopedic_No_Dir_Q4,Continuing,USD,5.2458,,417.1547
+OP-1029,Orthopedic Implants,volume_price,Q4_2025,North_America,Orthopedic_No_Cha_Q4,Continuing,USD,6.1274,,461.8395
+OP-1030,Orthopedic Implants,volume_price,Q4_2025,North_America,Orthopedic_No_OEM_Q4,Continuing,USD,6.7731,,520.6417
+OP-1031,Orthopedic Implants,volume_price,Q4_2025,EMEA,Orthopedic_EM_Dir_Q4,Continuing,USD,6.9224,,568.9224
+OP-1032,Orthopedic Implants,volume_price,Q4_2025,EMEA,Orthopedic_EM_Cha_Q4,Continuing,USD,5.6867,,504.1539
+OP-1033,Orthopedic Implants,volume_price,Q4_2025,EMEA,Orthopedic_EM_OEM_Q4,Continuing,USD,3.2027,,263.4190
+OP-1034,Orthopedic Implants,volume_price,Q4_2025,APAC,Orthopedic_AP_Dir_Q4,Continuing,USD,6.0909,,521.0537
+OP-1035,Orthopedic Implants,volume_price,Q4_2025,APAC,Orthopedic_AP_Cha_Q4,Continuing,USD,5.2155,,441.8493
+OP-1036,Orthopedic Implants,volume_price,Q4_2025,APAC,Orthopedic_AP_OEM_Q4,Continuing,USD,5.0201,,434.4692
+OP-1037,Orthopedic Implants,volume_price,Q1_2025,EMEA,Divested_H_Q1,Divested_Hardware_Unit,USD,2.6694,,196.6566
+OP-1038,Orthopedic Implants,volume_price,Q2_2025,APAC,Divested_H_Q2,Divested_Hardware_Unit,USD,2.6694,,196.6566
+OP-1039,Orthopedic Implants,volume_price,Q3_2025,APAC,Divested_H_Q3,Divested_Hardware_Unit,USD,2.6694,,196.6566
+OP-1040,Orthopedic Implants,volume_price,Q1_2025,APAC,Free_Pilot_Q1,Free_Pilot_Unbilled,USD,1.8982,,0.0000
+OP-1041,Orthopedic Implants,volume_price,Q2_2025,EMEA,Free_Pilot_Q2,Free_Pilot_Unbilled,USD,1.8982,,0.0000
+OP-1042,Orthopedic Implants,volume_price,Q3_2025,EMEA,Free_Pilot_Q3,Free_Pilot_Unbilled,USD,1.8982,,0.0000
+OP-1043,Orthopedic Implants,volume_price,Q1_2025,North_America,VOIDED_INV_Q1,VOIDED_INVOICE,USD,1.6610,,127.8268
+OP-1044,Orthopedic Implants,volume_price,Q2_2025,APAC,VOIDED_INV_Q2,VOIDED_INVOICE,USD,1.6610,,127.8268
+OP-1045,Orthopedic Implants,volume_price,Q3_2025,North_America,VOIDED_INV_Q3,VOIDED_INVOICE,USD,1.6610,,127.8268
+OP-1046,Orthopedic Implants,volume_price,Q1_2025,APAC,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,USD,2.1355,,167.1581
+OP-1047,Orthopedic Implants,volume_price,Q2_2025,EMEA,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,USD,2.1355,,167.1581
+OP-1048,Orthopedic Implants,volume_price,Q3_2025,EMEA,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,USD,2.1355,,167.1581
+OP-1049,Robotic Surgical Consoles,volume_price,Q1_2025,North_America,Robotic_No_Dir_Q1,Continuing,USD,0.5221,,258.9249
+OP-1050,Robotic Surgical Consoles,volume_price,Q1_2025,North_America,Robotic_No_Cha_Q1,Continuing,USD,0.6503,,369.5247
+OP-1051,Robotic Surgical Consoles,volume_price,Q1_2025,North_America,Robotic_No_OEM_Q1,Continuing,USD,0.4634,,267.1264
+OP-1052,Robotic Surgical Consoles,volume_price,Q1_2025,EMEA,Robotic_EM_Dir_Q1,Continuing,USD,0.5689,,322.6937
+OP-1053,Robotic Surgical Consoles,volume_price,Q1_2025,EMEA,Robotic_EM_Cha_Q1,Continuing,USD,0.7962,,469.1131
+OP-1054,Robotic Surgical Consoles,volume_price,Q1_2025,EMEA,Robotic_EM_OEM_Q1,Continuing,USD,0.9122,,509.3054
+OP-1055,Robotic Surgical Consoles,volume_price,Q1_2025,APAC,Robotic_AP_Dir_Q1,Continuing,USD,0.6946,,391.5193
+OP-1056,Robotic Surgical Consoles,volume_price,Q1_2025,APAC,Robotic_AP_Cha_Q1,Continuing,USD,0.6400,,329.6614
+OP-1057,Robotic Surgical Consoles,volume_price,Q1_2025,APAC,Robotic_AP_OEM_Q1,Continuing,USD,0.3156,,168.4372
+OP-1058,Robotic Surgical Consoles,volume_price,Q2_2025,North_America,Robotic_No_Dir_Q2,Continuing,USD,0.4312,,251.7191
+OP-1059,Robotic Surgical Consoles,volume_price,Q2_2025,North_America,Robotic_No_Cha_Q2,Continuing,USD,0.8017,,466.7973
+OP-1060,Robotic Surgical Consoles,volume_price,Q2_2025,North_America,Robotic_No_OEM_Q2,Continuing,USD,0.6259,,369.6568
+OP-1061,Robotic Surgical Consoles,volume_price,Q2_2025,EMEA,Robotic_EM_Dir_Q2,Continuing,USD,0.5316,,303.3533
+OP-1062,Robotic Surgical Consoles,volume_price,Q2_2025,EMEA,Robotic_EM_Cha_Q2,Continuing,USD,0.4279,,234.8805
+OP-1063,Robotic Surgical Consoles,volume_price,Q2_2025,EMEA,Robotic_EM_OEM_Q2,Continuing,USD,0.9233,,484.0108
+OP-1064,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,Robotic_AP_Dir_Q2,Continuing,USD,0.4303,,239.1574
+OP-1065,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,Robotic_AP_Cha_Q2,Continuing,USD,0.4642,,250.2825
+OP-1066,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,Robotic_AP_OEM_Q2,Continuing,USD,0.7084,,404.7541
+OP-1067,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,Robotic_No_Dir_Q3,Continuing,USD,0.3092,,154.8291
+OP-1068,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,Robotic_No_Cha_Q3,Continuing,USD,0.3802,,203.9232
+OP-1069,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,Robotic_No_OEM_Q3,Continuing,USD,0.6761,,385.3535
+OP-1070,Robotic Surgical Consoles,volume_price,Q3_2025,EMEA,Robotic_EM_Dir_Q3,Continuing,USD,0.4330,,242.7150
+OP-1071,Robotic Surgical Consoles,volume_price,Q3_2025,EMEA,Robotic_EM_Cha_Q3,Continuing,USD,0.5463,,268.4592
+OP-1072,Robotic Surgical Consoles,volume_price,Q3_2025,EMEA,Robotic_EM_OEM_Q3,Continuing,USD,0.4907,,276.2725
+OP-1073,Robotic Surgical Consoles,volume_price,Q3_2025,APAC,Robotic_AP_Dir_Q3,Continuing,USD,0.7356,,398.8117
+OP-1074,Robotic Surgical Consoles,volume_price,Q3_2025,APAC,Robotic_AP_Cha_Q3,Continuing,USD,0.6597,,329.5093
+OP-1075,Robotic Surgical Consoles,volume_price,Q3_2025,APAC,Robotic_AP_OEM_Q3,Continuing,USD,0.8424,,424.9399
+OP-1076,Robotic Surgical Consoles,volume_price,Q4_2025,North_America,Robotic_No_Dir_Q4,Continuing,USD,0.9153,,462.8781
+OP-1077,Robotic Surgical Consoles,volume_price,Q4_2025,North_America,Robotic_No_Cha_Q4,Continuing,USD,0.9042,,529.1342
+OP-1078,Robotic Surgical Consoles,volume_price,Q4_2025,North_America,Robotic_No_OEM_Q4,Continuing,USD,0.6528,,372.3690
+OP-1079,Robotic Surgical Consoles,volume_price,Q4_2025,EMEA,Robotic_EM_Dir_Q4,Continuing,USD,0.5823,,314.9271
+OP-1080,Robotic Surgical Consoles,volume_price,Q4_2025,EMEA,Robotic_EM_Cha_Q4,Continuing,USD,0.7157,,356.5740
+OP-1081,Robotic Surgical Consoles,volume_price,Q4_2025,EMEA,Robotic_EM_OEM_Q4,Continuing,USD,0.8853,,515.4834
+OP-1082,Robotic Surgical Consoles,volume_price,Q4_2025,APAC,Robotic_AP_Dir_Q4,Continuing,USD,0.5315,,286.0890
+OP-1083,Robotic Surgical Consoles,volume_price,Q4_2025,APAC,Robotic_AP_Cha_Q4,Continuing,USD,0.4180,,239.0751
+OP-1084,Robotic Surgical Consoles,volume_price,Q4_2025,APAC,Robotic_AP_OEM_Q4,Continuing,USD,0.4759,,257.5706
+OP-1085,Robotic Surgical Consoles,volume_price,Q1_2025,EMEA,Divested_H_Q1,Divested_Hardware_Unit,USD,0.3309,,161.4644
+OP-1086,Robotic Surgical Consoles,volume_price,Q2_2025,North_America,Divested_H_Q2,Divested_Hardware_Unit,USD,0.3309,,161.4644
+OP-1087,Robotic Surgical Consoles,volume_price,Q3_2025,APAC,Divested_H_Q3,Divested_Hardware_Unit,USD,0.3309,,161.4644
+OP-1088,Robotic Surgical Consoles,volume_price,Q1_2025,North_America,Free_Pilot_Q1,Free_Pilot_Unbilled,USD,0.2353,,0.0000
+OP-1089,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,Free_Pilot_Q2,Free_Pilot_Unbilled,USD,0.2353,,0.0000
+OP-1090,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,Free_Pilot_Q3,Free_Pilot_Unbilled,USD,0.2353,,0.0000
+OP-1091,Robotic Surgical Consoles,volume_price,Q1_2025,North_America,VOIDED_INV_Q1,VOIDED_INVOICE,USD,0.2059,,104.9519
+OP-1092,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,VOIDED_INV_Q2,VOIDED_INVOICE,USD,0.2059,,104.9519
+OP-1093,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,VOIDED_INV_Q3,VOIDED_INVOICE,USD,0.2059,,104.9519
+OP-1094,Robotic Surgical Consoles,volume_price,Q1_2025,EMEA,INTERCOMPA_Q1,INTERCOMPANY_TRANSFER,USD,0.2647,,137.2448
+OP-1095,Robotic Surgical Consoles,volume_price,Q2_2025,APAC,INTERCOMPA_Q2,INTERCOMPANY_TRANSFER,USD,0.2647,,137.2448
+OP-1096,Robotic Surgical Consoles,volume_price,Q3_2025,North_America,INTERCOMPA_Q3,INTERCOMPANY_TRANSFER,USD,0.2647,,137.2448
+OP-1097,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Core,Continuing,USD,92.3035,,399.2503
+OP-1098,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Regulated,Continuing,USD,120.9117,,479.7737
+OP-1099,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Enterprise_North_America_Strategic,Continuing,USD,108.0482,,483.0527
+OP-1100,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Core,Continuing,USD,101.0762,,470.6421
+OP-1101,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Regulated,Continuing,USD,114.5695,,618.7737
+OP-1102,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Enterprise_EMEA_Strategic,Continuing,USD,90.7080,,455.1133
+OP-1103,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Core,Continuing,USD,106.5657,,432.1822
+OP-1104,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Regulated,Continuing,USD,148.8522,,858.7399
+OP-1105,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Enterprise_APAC_Strategic,Continuing,USD,93.9936,,507.5344
+OP-1106,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Core,Continuing,USD,137.3787,,556.3817
+OP-1107,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Regulated,Continuing,USD,91.7806,,403.8828
+OP-1108,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Mid_Market_North_America_Strategic,Continuing,USD,169.2572,,766.8537
+OP-1109,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Core,Continuing,USD,104.3231,,505.9739
+OP-1110,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Regulated,Continuing,USD,97.7320,,453.1844
+OP-1111,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Mid_Market_EMEA_Strategic,Continuing,USD,82.6802,,361.5564
+OP-1112,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Core,Continuing,USD,109.4901,,493.6632
+OP-1113,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Regulated,Continuing,USD,150.2886,,720.3563
+OP-1114,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Mid_Market_APAC_Strategic,Continuing,USD,148.5186,,730.4102
+OP-1115,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Core,Continuing,USD,74.4184,,337.8943
+OP-1116,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Regulated,Continuing,USD,127.6985,,586.2145
+OP-1117,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Commercial_North_America_Strategic,Continuing,USD,104.5935,,440.4220
+OP-1118,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Core,Continuing,USD,121.4647,,573.5604
+OP-1119,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Regulated,Continuing,USD,154.6974,,702.5200
+OP-1120,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Commercial_EMEA_Strategic,Continuing,USD,106.4261,,498.9693
+OP-1121,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Core,Continuing,USD,88.1765,,448.4699
+OP-1122,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Regulated,Continuing,USD,164.2509,,677.1515
+OP-1123,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Commercial_APAC_Strategic,Continuing,USD,140.0763,,751.6750
+OP-1124,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Free_Pilot_North_America,Free_Pilot_Unbilled,USD,68.2561,,0.0000
+OP-1125,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Free_Pilot_EMEA,Free_Pilot_Unbilled,USD,68.2561,,0.0000
+OP-1126,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Free_Pilot_APAC,Free_Pilot_Unbilled,USD,68.2561,,0.0000
+OP-1127,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,Churned_Pr_North_America,Churned_Prior_Year,USD,50.4045,,0.0000
+OP-1128,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,Churned_Pr_EMEA,Churned_Prior_Year,USD,50.4045,,0.0000
+OP-1129,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,Churned_Pr_APAC,Churned_Prior_Year,USD,50.4045,,0.0000
+OP-1130,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,VOIDED_INV_North_America,VOIDED_INVOICE,USD,23.1021,,102.9994
+OP-1131,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,VOIDED_INV_EMEA,VOIDED_INVOICE,USD,23.1021,,102.9994
+OP-1132,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,VOIDED_INV_APAC,VOIDED_INVOICE,USD,23.1021,,102.9994
+OP-1133,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,North_America,INTERCOMPA_North_America,INTERCOMPANY_TRANSFER,USD,18.9017,,83.3805
+OP-1134,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,EMEA,INTERCOMPA_EMEA,INTERCOMPANY_TRANSFER,USD,18.9017,,83.3805
+OP-1135,Connected Monitoring Subscriptions,customer_arpu,Q4_2025_Ending,APAC,INTERCOMPA_APAC,INTERCOMPANY_TRANSFER,USD,18.9017,,83.3805

@@ -1,0 +1,136 @@
+EARNINGS CALL TRANSCRIPT -- BOREAL BIOSCIENCES CORP. (BORC) Q1 2026 RESULTS & GUIDANCE UPDATE
+Date: May 5, 2026 | Reporting Period Ended: 2026-03-31 | Currency: USDM
+Participants: Chief Executive Officer (CEO), Chief Financial Officer (CFO), VP Investor Relations (IR)
+==============================================================================================
+
+[OPERATOR & SAFE HARBOR]
+Operator: Good afternoon, and welcome to the Boreal BioSciences Corp. Q1 2026 Financial Results
+Conference Call. All lines have been placed on listen-only mode until the Q&A session. I will
+now turn the call over to Investor Relations.
+
+IR: Thank you, Operator. Today's remarks contain forward-looking statements subject to risks
+outlined in our FY2025 Form 10-K, Form 8-K, and Q1 2026 Form 10-Q filed this morning.
+
+[CEO PREPARED REMARKS]
+CEO: Good afternoon, everyone. We delivered a disciplined start to FY2026 with Q1 2026
+consolidated continuing revenue of 5,030.53 USDM and EBITDA of 2,971.78 USDM, reflecting
+our first interim reporting period consolidating Cortexa Commercial Solutions Inc. following our January 1 close.
+Customer reception to our combined product roadmap has been highly constructive across both
+North America and Europe. Integration teams completed ERP chart-of-accounts mapping and
+procurement consolidation ahead of schedule, keeping our multi-year synergy plan squarely on track.
+
+Across our legacy Parent divisions, enterprise order backlogs remained healthy despite mixed
+macro headlines. Service attachment on newly deployed units exceeded 64%, reinforcing recurring
+annuity visibility. As reflected in this morning's Form 10-Q, scheduled first-half plant
+turnarounds and seasonal receivables/inventory build weighed on early-year free cash flow,
+consistent with historical patterns. Let me turn the call over to our CFO for financial updates.
+
+[CFO PREPARED REMARKS]
+CFO: Thank you. Consolidated Q1 2026 EBIT reached 1,920.48 USDM after 1,051.30 USDM of
+consolidated depreciation and amortization (which now reflects non-tax-deductible ASC 805 PPA
+step-up amortization on Cortexa Commercial Solutions Inc.).
+
+Looking at the full-year outlook, our core volume, customer retention, pricing, FX translation,
+Parent OpEx leverage steps, TargetCo standalone operating plan and synergy phasing, working
+capital day trajectories, tax assumptions, ERP, TGR, Exit Multiple, and steady-state RONIC from
+our February Investor Day and Form 8-K remain unchanged. However, we have three targeted updates
+arising from April supplier contract finalizations, capital equipment delivery schedules, and
+recent interest-rate and capital-structure board reviews, which I will detail during Q&A.
+
+[QUESTION AND ANSWER SESSION]
+
+Q1 -- Thomas Meyer (UBS): "Congratulations on closing the TargetCo deal smoothly. Could you
+unpack regional demand trends across North America, EMEA, and APAC during the quarter?"
+A1 (CEO): "Sure, Thomas. North America industrial and enterprise accounts tracked slightly ahead
+of internal bookings targets, led by modernization upgrades. EMEA remained steady despite soft
+manufacturing PMI readings, particularly in regulated infrastructure verticals where replacement
+cycles are non-discretionary. APAC order intake rebounded sequentially in March as distributor
+inventories normalized. Overall cancellation rates remained below 1.2%, right in line with plan."
+
+Q2 -- Elena Rostova (Barclays): "Following the January 1 close of TargetCo, how is day-one
+commercial cross-selling progressing, and is there any change to the integration budget or
+cost-synergy phase-in since your March 26 Form 8-K/A filing?"
+A2 (CFO): "Integration execution is tracking right on our finalized March 26 Form 8-K/A plan.
+Both the finalized FY2026E integration restructuring budget and the phased realization of our
+revised run-rate cost synergies (alongside the finalized ASC 805 purchase price allocation
+appraisal reported in our March 26 Form 8-K/A) remain completely intact, as does TargetCo's
+standalone revenue and margin schedule from our March 10 Form 8-K. We have already actioned
+duplicate corporate IT licenses and regional warehouse leases, and we have not layered
+speculative revenue synergies into our baseline plan."
+
+Q3 -- Priya Nair (Bernstein): "On software and AI-assisted telemetry modules, what attach rates
+are you observing on new shipments, and does R&D need to step up above Investor Day guidance?"
+A3 (CEO): "Attach rates on new enterprise shipments surpassed 62%, up from 54% a year ago. All
+AI inference and edge-diagnostics development is fully funded within our guided R&D OpEx
+envelope by reallocating engineering headcount from legacy sustaining projects."
+
+Q4 -- Sarah Lin (Morgan Stanley): "Digging into gross margins for `Immunology Biologics`, how did April
+supplier contract renewals and component tariff adjustments affect your February Investor Day
+Appendix A segment margin assumptions?"
+A4 (CFO): "Good question, Sarah. Following final supplier renegotiations and tariff mitigation
+agreements signed in April, we are revising `Immunology Biologics` gross margin relative to the February
+Investor Day Appendix A deck by exactly -85 basis points in FY2026E and by
+exactly -43 basis points in FY2027E. Once our regional dual-sourcing qualification completes
+by the end of FY2027E, gross margins for `Immunology Biologics` in FY2028E and beyond -- as well as all
+other Parent segments and TargetCo -- remain completely unchanged from the February deck."
+
+Q5 -- Julian Mercer (Jefferies): "Can you comment on customer payment behavior and whether
+macro tightening has caused any unusual bad-debt write-offs or elongated receivables?"
+A5 (CFO): "Credit quality across our enterprise receivables book remains pristine, with aged
+balances over 90 days below 2.1% of gross AR. The working capital build you see in the Form 10-Q
+cash flow statement reflects normal seasonal billing and pre-shipment inventory staging, not
+collection stress. Our multi-year DSO, DIO, and DPO step targets remain unchanged."
+
+Q6 -- Hannah Lindqvist (Nordea / Deutsche Bank): "What competitive pricing dynamics are you
+seeing from lower-cost regional entrants in Europe and Southeast Asia?"
+A6 (CEO): "In mission-critical deployments where downtime costs exceed equipment price by an
+order of magnitude, customers prioritize lifecycle reliability and local certified technicians.
+We have held net realized pricing firmly in line with our Investor Day ASP curves without
+resorting to defensive discounting."
+
+Q7 -- Marcus Vance (Goldman Sachs): "Turning to capital expenditures, have long-lead equipment
+vendors hit every milestone on your discrete expansion program, or is spending shifting?"
+A7 (CFO): "Total multi-year discrete expansion CapEx and the commercial commissioning year are
+completely unchanged, Marcus. However, specialized tooling vendor delivery schedules have shifted
+exactly 322.51 USDM of discrete Parent expansion CapEx out of FY2027E and into FY2028E
+relative to our February Investor Day CapEx table. All other years' discrete expansion CapEx and
+all Parent and TargetCo maintenance CapEx percentages remain unchanged."
+
+Q8 -- Victor Morales (Wells Fargo): "Could you comment on supplier ESG compliance audits and
+scope-2 renewable electricity procurement milestones across your North American plants?"
+A8 (CEO): "We completed third-party environmental audits across 94% of tier-one component
+suppliers during the quarter with zero critical findings. Scope-2 renewable power sourcing
+reached 68% across North American assembly sites, keeping us ahead of our 2028 target with no
+incremental capital expenditures beyond our existing maintenance budget."
+
+Q9 -- David Chen (J.P. Morgan): "Following your completed Form 8-K capital actions and current
+money-market rates, what benchmark SOFR and updated target capital structure schedule should
+analysts incorporate into valuation and debt models?"
+A9 (CFO): "Two formal updates here, David. First, benchmark SOFR has reset from our February 20
+draft quote to exactly 4.5300% as of our valuation date -- please apply 4.5300% for both
+our Term Loan B leverage pricing grid and our Revolving Credit Facility. Second, following the
+TargetCo closing and Q1 deleveraging review, the Board approved an updated target Debt-to-Total-
+Capital (w_D) trajectory superseding the February Investor Day schedule:"
+  FY2026E: w_D=33.32%, FY2027E: w_D=29.40%, FY2028E: w_D=25.48%, FY2029E: w_D=21.56%, FY2030E: w_D=17.64%
+
+Q10 -- Rachel Kim (Bank of America): "How are labor inflation and engineering hiring trends
+affecting your R&D and field-service headcount plans for the second half?"
+A10 (CEO): "Wage inflation has moderated to roughly 3.5% annually, down from 6% two years ago.
+We are expanding lower-cost engineering centers of excellence in Eastern Europe and India, which
+underpins the sequential OpEx margin leverage embedded in our February guidance."
+
+Q11 -- Olivier Dubois (BNP Paribas): "With energy prices fluctuating in Europe, are factory
+utility costs creating any unexpected overhead drag on gross margins?"
+A11 (CFO): "Approximately 75% of our European manufacturing electricity requirements are locked
+under fixed-price renewable power purchase agreements through 2028, insulating factory overhead
+from spot power spikes."
+
+Q12 -- Kevin Patel (Citigroup): "Last one from me: beyond the completed TargetCo acquisition and
+Form 8-K capital actions, are any additional unannounced M&A deals or special dividends planned?"
+A12 (CFO): "No additional M&A or special dividends are contemplated. Free cash flow allocation
+remains strictly anchored to our 15% Net Income common dividend policy and our 50%
+excess cash sweep directed toward voluntary Term Loan B debt reduction."
+
+[CLOSING REMARKS]
+CEO: Thank you all for joining our Q1 2026 call. We look forward to updating you next quarter.
+Operator: This concludes today's conference call. You may now disconnect.
