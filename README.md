@@ -1,5 +1,6 @@
 # DCFEval: From-Scratch Institutional DCF & Integrated 3-Statement Financial Modeling Benchmark (Harbor Format)
 
+[![DCFEval CI](https://github.com/tsinggao0410/DCFEval/actions/workflows/ci.yml/badge.svg)](https://github.com/tsinggao0410/DCFEval/actions/workflows/ci.yml)
 [![Harbor Verified](https://img.shields.io/badge/Harbor-12%2F12%20Lint%20Passed-brightgreen)](#4-完整复现与运行命令)
 [![Oracle Score](https://img.shields.io/badge/Oracle%20Baseline-100.00%2F100%20(12%2F12)-brightgreen)](#3-模型实测分数表)
 [![Claude Opus 5.5](https://img.shields.io/badge/Claude%20Opus%205.5-75.18%2F100%20(12%2F12)-blue)](#3-模型实测分数表)
@@ -21,7 +22,7 @@
 | **Nop 基线** | 无模型输出为 0.0 | **`0.00 / 100`**（0 异常，31s） | PASS |
 | **前沿模型区分度** | 最强模型平均分 `<= 80 / 100` | **`anthropic/claude-opus-5-5` = `75.18 / 100`**（12/12 完成，**0 超时、0 异常**，范围 `60.35–100.00`） | PASS |
 | **可解性与零歧义证明** | 区分度来自真实金融错误而非题干缺陷 | 全量 12/12 题 `WACC 中间项 = 5/5`、`运营预测 = 100%`、`L3 公式与平衡 = 100%`；Tier 3 复杂题 `dcf_11` 实测 **`100.00 / 100`** | PASS |
-| **防作弊抗对抗** | 拒绝硬编码、公式缺失、假链接、不平表 | 5 项对抗回归测试（`scripts/test_anticheat.py`）**5/5 通过** | PASS |
+| **防作弊与工程验证** | 拒绝硬编码、公式缺失、假链接、不平表 | 5 项对抗测试（`test_anticheat.py`）**5/5 通过** + **18 项金融恒等式单元测试（`pytest`）全绿** + GitHub Actions CI 自动验证 | PASS |
 | **自动化 Scaling 能力** | 纯代码程序化批量扩展，零人工干预 | `scripts/test_scaling.py 50` 实测 **`3.78s` 零人工生成 50 道独立 Harbor 任务** | PASS |
 
 ---
@@ -52,16 +53,22 @@ DCFEval-Project/
 │   ├── dcf_01_helios_industrial/      # Tier 1 | Industrial Automation | 5Y | USD | Gordon
 │   ├── ...                            # 每题包含 instruction.md, task.toml, environment/, solution/, tests/
 │   └── dcf_12_cinder_precision/       # Tier 3 | Precision Diagnostics | 7Y | USD | McKinsey
+├── .github/workflows/ci.yml           # GitHub Actions CI（pytest + LibreOffice 防作弊 + Scaling + 取证核验）
+├── assets/charts/                     # 由 scripts/generate_charts.py 程序化生成的 4 张论文级可视化分析图
+├── tests/
+│   └── test_generator.py              # 18 项金融恒等式、税会因果、扰动单调性与 Harbor 打包完整性单元测试
 ├── results/                           # 完整可核验的评测汇总报告（Tracked JSON）
 │   ├── oracle_final_summary.json      # Oracle 全量 12/12 = 100.00%
 │   ├── nop_final_summary.json         # Nop 基线 = 0.00%
 │   ├── claude_opus_5_5_final_summary.json  # Claude Opus 5.5 全量 12/12 = 75.18%
 │   └── calibration_history/           # v2–v10 实证难度校准历史快照（完整呈现迭代轨迹）
-└── scripts/                           # 运维、验证与评测脚本
+└── scripts/                           # 运维、验证、取证与绘图脚本
     ├── run_oracle.sh                  # Harbor Oracle 全量验证脚本
     ├── run_eval_claude.sh             # 前沿模型安全串行评测脚本（支持断点续跑与瞬态网络重试）
     ├── summarize_results.py           # Harbor 任务结果聚合器
-    ├── test_anticheat.py              # 5 项防作弊回归测试套件
+    ├── forensic_audit.py              # 自动化取证脚本（一键复现 5 类失败模式归因与公式级审计）
+    ├── generate_charts.py             # 基于 Tracked JSON 一键复现全部 4 张可视化图表
+    ├── test_anticheat.py              # 5 项防作弊回归测试套件（LibreOffice 动态重算）
     └── test_scaling.py                # N=50 纯程序化批量造题压力测试脚本
 ```
 
@@ -166,6 +173,8 @@ SEC EDGAR XBRL 真实历史财务基线 (12 家跨行业龙头: HON, CRM, SYK, T
 
 我们并非凭空堆砌难度，而是坚持**“发现瓶颈 → 真实华尔街机制升级 → 逐格审计排除任何题干歧义 → 实证复测”**的严谨科学闭环。以下为 `v1 → v11` 完整演进轨迹（所有历史快照均留存于 [results/calibration_history/](results/calibration_history/)）：
 
+![DCFEval Empirical Calibration Trajectory v2 to v11](assets/charts/01_calibration_curve.png)
+
 | 版本 | 关键机制升级与公平性审计修订 | Claude Opus 5.5 实测均值 | 核心发现与工程决策 |
 | :--- | :--- | :---: | :--- |
 | **v1–v2** | 完整 3 表、10-K/A、8-K PPA、TRACE、CapIQ、157 周 Beta、§163(j)、SubCo NCI、NSS Capped Call | `100.00` (pilot) | 单轮 Python+LibreOffice 即可完美破解常规教材级 DCF |
@@ -201,6 +210,8 @@ DCFEval 并非手工编写的 12 道固定题目，而是一套**参数化、组
 
 ### 3.2 `anthropic/claude-opus-5-5` 全量 12 题逐题实测明细
 
+![Claude Opus 5.5 Per-Task Weighted Score Decomposition](assets/charts/02_task_score_breakdown.png)
+
 | 任务 ID | 梯队 | 行业（EDGAR 基线） | 预测/币种 | 终值法 | 特性开关 (`OpL/R&D/LIFO/Conv`) | 总分 | L1 估值 | L2a DCF | L2b 三表 | L3 (错/式/平) | L4 扰动 | 总耗时 |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `dcf_01_helios_industrial` | T1 | Industrial Automation (`HON`) | 5Y `USD` | Gordon | `1 / 1 / 1 / NSS+CC` | **62.55** | 31.8% | 69.5% | 74.8% | 100% | 83.3% | 14.7m |
@@ -235,7 +246,7 @@ DCFEval 并非手工编写的 12 道固定题目，而是一套**参数化、组
 # 1. 创建虚拟环境并安装项目依赖
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -e .
+pip install -e ".[dev]"
 
 # 2. 校验全部 12 道 Harbor 任务静态格式（预期 12/12 PASSED）
 for d in DCFEval/dcf_*; do
@@ -278,17 +289,28 @@ bash scripts/run_eval_claude.sh anthropic/claude-opus-5-5 25 claude_opus_5_5_eva
 
 > **安全说明**：本仓库严禁提交任何明文 API Key / OAuth Token。若使用 Claude Max/Pro OAuth，请将 `export CLAUDE_CODE_OAUTH_TOKEN=...` 存放于仓库外部受限文件 `~/.config/dcfeval/claude_oauth.env`（`chmod 600`），`scripts/run_eval_claude.sh` 会自动读取并在严格串行 `-n 1` + `25s` 冷却间隔下执行。
 
-### 4.4 一键重新造题、50 题 Scaling 压测与防作弊回归测试
+### 4.4 单元测试、防作弊回归、自动化取证与 50 题 Scaling 压测
 
 ```bash
-# 1. 从头重新程序化生成全部 12 道任务并执行本地 LibreOffice Oracle 全量自检
-.venv/bin/python -m generator.build_dataset --n 12 --seed 2026 --out DCFEval
+# 1. 运行 18 项金融恒等式、税会因果、扰动单调性与 Harbor 打包单元测试（< 1s）
+.venv/bin/pytest -v tests/
 
-# 2. 纯程序化 Scaling 压力测试（实测 3.78s 零人工生成 50 道独立 Harbor 任务）
+# 2. 5 项防作弊对抗回归测试（硬编码作弊 / #DIV/0! / 脱离锚点 / 不平表，预期 5/5 PASSED）
+.venv/bin/python scripts/test_anticheat.py
+
+# 3. 纯程序化 Scaling 压力测试（实测 3.78s 零人工生成 50 道独立 Harbor 任务）
 .venv/bin/python scripts/test_scaling.py 50
 
-# 3. 5 项防作弊对抗回归测试（硬编码作弊 / #DIV/0! / 脱离锚点 / 不平表，预期 5/5 PASSED）
-.venv/bin/python scripts/test_anticheat.py
+# 4. 一键复现全量 12 题失败模式归因报告（克隆仓库即可直接运行，无需本地 jobs/）
+.venv/bin/python scripts/forensic_audit.py --summary-only
+# 若本地保留了 Harbor 评测产物，可追加 --job-dir 对 12 份 output.xlsx 做公式级反编译审计：
+# .venv/bin/python scripts/forensic_audit.py --job-dir jobs/claude_opus_5_5_v11
+
+# 5. 一键从 Tracked JSON 复现全部 4 张可视化图表
+.venv/bin/python scripts/generate_charts.py
+
+# 6. 从头重新程序化生成全部 12 道任务并执行本地 LibreOffice Oracle 全量自检
+.venv/bin/python -m generator.build_dataset --n 12 --seed 2026 --out DCFEval
 ```
 
 ---
@@ -301,6 +323,8 @@ bash scripts/run_eval_claude.sh anthropic/claude-opus-5-5 25 claude_opus_5_5_eva
 
 ### 5.1 全量 12 题错误根因定量分布
 
+![Forensic Failure-Mode Matrix](assets/charts/03_failure_mode_heatmap.png)
+
 | 编号 | 失败模式（Genuine Institutional Modeling Error） | 触发频次 | 影响任务 | 核心扣分层级 | 典型经济后果 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **FM-1** | **ASC 740 分析性资本化递延税负债（DTL）系统性漏计**<br>（将 Damodaran R&D 研究资产与 LIFO 储备 100% 税前计入留存收益，漏记期初 `DTL = Asset × t` 及逐年 `ΔDTL_RD`） | **11 / 12**<br>（含 R&D 或 LIFO 题 **100%** 触发！） | 除 `dcf_11` 外全部 11 题 | `L2b`、`L4 terminal_dtl` | 期末 DTL 少计 `184M–3,685M`，虚增净利润与分红，扭曲期末现金与衰退期债务；**唯一无 R&D/LIFO 的 `dcf_11` 直接满分 100.00 构成严格对照证明** |
@@ -312,6 +336,8 @@ bash scripts/run_eval_claude.sh anthropic/claude-opus-5-5 25 claude_opus_5_5_eva
 ---
 
 ### 5.2 五大代表性深度取证 Case
+
+![Nonlinear Error Amplification Case Studies](assets/charts/04_nonlinear_amplification.png)
 
 #### Case 1：`dcf_07_solstice_clean`（全库最低分 `60.35`｜`L1=27.3%`, `L4=83.3%`）— 经营租赁税盾误差经高杠杆 Capped Call 与衰退分红瀑布的「三重级联雪崩」
 

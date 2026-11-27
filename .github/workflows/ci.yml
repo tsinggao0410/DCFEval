@@ -1,0 +1,48 @@
+name: DCFEval CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-benchmark:
+    name: Financial Invariants, Anti-Cheat & Scaling CI
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install LibreOffice Calc (for dynamic Excel recalculation)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-calc
+
+      - name: Install project and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Run financial, accounting, tax & packaging unit tests (pytest)
+        run: pytest -v tests/
+
+      - name: Run 5-case anti-cheat adversarial verifier regression (LibreOffice)
+        run: python scripts/test_anticheat.py
+
+      - name: Run programmatic scaling test (20 unique Harbor tasks, 0 manual steps)
+        run: python scripts/test_scaling.py 20
+
+      - name: Run automated forensic audit verification
+        run: python scripts/forensic_audit.py --summary-only
+
+      - name: Verify evaluation charts reproduce cleanly
+        run: python scripts/generate_charts.py
